@@ -138,7 +138,7 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont"
 Description: "Example for a CH ELM Patient - full name"
-* gender = #female
+* gender = #male
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567866"
 * name.family = "Dupont"
@@ -161,7 +161,7 @@ InstanceOf: ChElmPatientInitials
 Usage: #example
 Title: "Pat - AD"
 Description: "Example for a CH ELM Patient - initials (Antoine Dupont)"
-* gender = #female
+* gender = #male
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567866"
 * name.family = "D"
@@ -179,7 +179,7 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (unknown birthdate)"
 Description: "Example for a CH ELM Patient - unknown birthdate"
-* gender = #female
+* gender = #male
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567866"
 * name.family = "Dupont"
@@ -203,7 +203,7 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (partial birthdate)"
 Description: "Example for a CH ELM Patient - partial birthdate"
-* gender = #female
+* gender = #male
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567866"
 * name.family = "Dupont"
@@ -226,7 +226,7 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (unknown name)"
 Description: "Example for a CH ELM Patient - unknown name"
-* gender = #female
+* gender = #male
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567866"
 * name.family.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"

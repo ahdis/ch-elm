@@ -2,7 +2,7 @@ Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated
 InstanceOf: Bundle
 Usage: #example
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:1301332d-6012-443f-9690-929132b2e155"
+* identifier.value = "urn:uuid:45d12e87-7fc8-44ad-9742-890bd4033834"
 * type = #document
 * timestamp = "2023-08-05T11:30:00+02:00"
 * entry[0].fullUrl = "http://test.fhir.ch/r4/Composition/2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp"
@@ -19,19 +19,19 @@ Usage: #example
 * entry[=].resource = 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR
 * entry[+].fullUrl = "http://test.fhir.ch/r4/Organization/Org-SanLab"
 * entry[=].resource = Org-SanLab
-* entry[+].fullUrl = "http://test.fhir.ch/r4/PractitionerRole/PR-PeterHauser-3"
-* entry[=].resource = PR-PeterHauser-3
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Practitioner/Pract-PeterHauser-3"
-* entry[=].resource = Pract-PeterHauser-3
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Organization/Org-PraxisDrHauser"
-* entry[=].resource = Org-PraxisDrHauser
+* entry[+].fullUrl = "http://test.fhir.ch/r4/PractitionerRole/PR-PeterHauser"
+* entry[=].resource = PR-PeterHauser
+* entry[+].fullUrl = "http://test.fhir.ch/r4/Practitioner/Pract-PeterHauser"
+* entry[=].resource = Pract-PeterHauser
+* entry[+].fullUrl = "http://test.fhir.ch/r4/Organization/Org-PeterHauser"
+* entry[=].resource = Org-PeterHauser
 
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp
 InstanceOf: Composition
 Usage: #inline
 * language = #de-CH
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:1301332d-6012-443f-9690-929132b2e155"
+* identifier.value = "urn:uuid:45d12e87-7fc8-44ad-9742-890bd4033834"
 * status = #final
 * type.coding[0].version = "http://snomed.info/sct/2011000195101"
 * type.coding[=] = $sct#4241000179101 "Laborbericht"
@@ -54,7 +54,7 @@ Usage: #inline
 * extension.valueReference = Reference(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp)
 * extension.valueReference.type = "Composition"
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:1301332d-6012-443f-9690-929132b2e155"
+* identifier.value = "urn:uuid:45d12e87-7fc8-44ad-9742-890bd4033834"
 * basedOn = Reference(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR)
 * basedOn.type = "ServiceRequest"
 * status = #final
@@ -101,7 +101,7 @@ Usage: #inline
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
 * subject = Reference(Pat-2Doc-ChlamydiaTrachomatis-Vct-Deprecated)
 * subject.type = "Patient"
-* requester = Reference(PR-PeterHauser-3)
+* requester = Reference(PR-PeterHauser)
 * requester.type = "PractitionerRole"
 * specimen = Reference(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec)
 * specimen.type = "Specimen"

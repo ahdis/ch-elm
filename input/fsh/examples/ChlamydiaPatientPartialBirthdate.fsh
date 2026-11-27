@@ -2,7 +2,7 @@ Instance: ChlamydiaPatientPartialBirthdate
 InstanceOf: Bundle
 Usage: #example
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
+* identifier.value = "urn:uuid:09389231-1de1-4aa5-9997-853fd04facfb"
 * type = #document
 * timestamp = "2026-03-15T13:49:29+00:00"
 * entry[0].fullUrl = "http://test.fhir.ch/r4/Composition/ChlamydiaPatientPartialBirthdate-Comp"
@@ -31,7 +31,7 @@ Usage: #inline
 * meta.profile[+] = "http://hl7.eu/fhir/laboratory/StructureDefinition/Composition-eu-lab"
 * language = #de-CH
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
+* identifier.value = "urn:uuid:09389231-1de1-4aa5-9997-853fd04facfb"
 * status = #final
 * type.coding[0].version = "http://snomed.info/sct/2011000195101"
 * type.coding[=] = $sct#4241000179101 "Laborbericht"
@@ -51,7 +51,7 @@ Usage: #inline
 * extension.url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition"
 * extension.valueReference = Reference(ChlamydiaPatientPartialBirthdate-Comp)
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
+* identifier.value = "urn:uuid:09389231-1de1-4aa5-9997-853fd04facfb"
 * basedOn = Reference(ChlamydiaPatientPartialBirthdate-SR)
 * status = #final
 * code = $loinc#11502-2 "Laborbericht"
