@@ -13,3 +13,71 @@ Description: "Example for a CH ELM Organization: Orderer"
 * identifier[UIDB].value = "CHE109322551"
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
 * identifier[BER].value = "A62088168"
+
+Instance: Org-HopitalRegionalSoleil
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* identifier[BER].system = "urn:oid:2.16.756.5.45"
+* identifier[BER].value = "A99086638"
+* name = "hôpital régional soleil"
+* address.line = "rue des alpes 35"
+* address.line.extension[streetName].valueString = "rue des alpes"
+* address.line.extension[houseNumber].valueString = "35"
+* address.city = "Genève"
+* address.postalCode = "1202"
+
+Instance: Org-KantonsspitalABC
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* identifier[BER].system = "urn:oid:2.16.756.5.45"
+* identifier[BER].value = "A99684215"
+* name = "Kantonsspital ABC"
+* address.line = "Aortastrasse 22"
+* address.line.extension[streetName].valueString = "Aortastrasse"
+* address.line.extension[houseNumber].valueString = "22"
+* address.line.extension[postOfficeBoxNumber].valueString = "Postfach 18"
+* address.city = "Bern"
+* address.postalCode = "3000"
+
+Instance: Org-LaboratoryJJ
+InstanceOf: ChElmOrganizationLab
+Usage: #inline
+* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-organization-lab"
+* identifier[GLN].system = "urn:oid:2.51.1.3"
+* identifier[GLN].value = "7601000435903"
+* name = "Laboratory JJ"
+* telecom[0].system = #phone
+* telecom[=].value = "+41 00 111 11 00"
+* telecom[+].system = #email
+* telecom[=].value = "info@abc.ch"
+* address.use = #work
+* address.line = "Lab-Road 14"
+* address.city = "Testikon"
+* address.postalCode = "3100"
+* address.country = "CH"
+
+Instance: Org-NationalesZentrumFurMeningokokken
+InstanceOf: ChElmOrganizationLab
+Usage: #inline
+* identifier[GLN].system = "urn:oid:2.51.1.3"
+* identifier[GLN].value = "7601002131193"
+* name = "Nationales Zentrum für Meningokokken"
+
+Instance: Org-SanLabFribourg
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* identifier[BER].system = "urn:oid:2.16.756.5.45"
+* identifier[BER].value = "A99179004"
+* name = "SanLab"
+* address.line = "rue de l'église 10"
+* address.line.extension[streetName].valueString = "rue de l'église"
+* address.line.extension[houseNumber].valueString = "10"
+* address.city = "Fribourg"
+* address.postalCode = "1700"
+
+Instance: Org-SanLab
+InstanceOf: ChElmOrganizationLab
+Usage: #inline
+* identifier[GLN].system = "urn:oid:2.51.1.3"
+* identifier[GLN].value = "7601002331470"
+* name = "SanLab"
