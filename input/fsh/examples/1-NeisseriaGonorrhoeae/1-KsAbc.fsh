@@ -1,11 +1,20 @@
+Alias: $1PR-KsAbc = urn:uuid:e0267553-8d97-4836-bdcd-23a6f5c17d68
 Instance: 1PR-KsAbc
+InstanceOf: ChElmPractitionerRoleOrderer
+Usage: #inline
+* practitioner = Reference($1Pract-KsAbc)
+* organization = Reference($1Org-KsAbc)
+
+Instance: 1PR-KsAbc-Standalone
 InstanceOf: ChElmPractitionerRoleOrderer
 Usage: #example
 Title: "1PR - Monika Giacometti @ Kantonsspital ABC"
 Description: "Example for a CH ELM PractitionerRole: Orderer"
+* id = "1PR-KsAbc"
 * practitioner = Reference(1Pract-KsAbc)
 * organization = Reference(1Org-KsAbc)
 
+Alias: $1Pract-KsAbc = urn:uuid:8338f987-8880-4587-97a1-bf5c3730ee90
 Instance: 1Pract-KsAbc
 InstanceOf: ChElmPractitionerOrderer
 Usage: #example
@@ -24,6 +33,7 @@ Description: "Example for a CH ELM Practitioner: Orderer"
 
 
 
+Alias: $1Org-KsAbc = urn:uuid:90e51747-adc0-486f-9dc0-0fd0c61574d4
 Instance: 1Org-KsAbc
 InstanceOf: ChElmOrganizationOrderer
 Usage: #example

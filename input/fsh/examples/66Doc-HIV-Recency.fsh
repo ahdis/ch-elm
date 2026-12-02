@@ -7,27 +7,18 @@ Description: "Example document for HIV Recency"
 * identifier.value = "urn:uuid:b9a8b9ee-9157-44af-b46e-8c683c69d6bd"
 * type = #document
 * timestamp = "2025-03-17T12:00:00+02:00"
-* entry[0].fullUrl = "http://test.fhir.ch/r4/Composition/66Comp-HivRecency"
-* entry[=].resource = 66Comp-HivRecency
-* entry[+].fullUrl = "http://test.fhir.ch/r4/DiagnosticReport/66DR-HivRecency"
-* entry[=].resource = 66DR-HivRecency
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Patient/66Pat"
-* entry[=].resource = 66Pat
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Observation/66Obs-HivRecency"
-* entry[=].resource = 66Obs-HivRecency
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Specimen/66Spec-HivRecency"
-* entry[=].resource = 66Spec-HivRecency
-* entry[+].fullUrl = "http://test.fhir.ch/r4/ServiceRequest/66SR-HivRecency"
-* entry[=].resource = 66SR-HivRecency
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Organization/1Org-Labor"
-* entry[=].resource = 1Org-Labor
-* entry[+].fullUrl = "http://test.fhir.ch/r4/PractitionerRole/PR-PeterHauser"
-* entry[=].resource = PR-PeterHauser
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Practitioner/Pract-PeterHauser"
-* entry[=].resource = Pract-PeterHauser
-* entry[+].fullUrl = "http://test.fhir.ch/r4/Organization/Org-PeterHauser"
-* entry[=].resource = Org-PeterHauser
+* insert Entry(66Comp-HivRecency)
+* insert Entry(66DR-HivRecency)
+* insert Entry(66Pat)
+* insert Entry(66Obs-HivRecency)
+* insert Entry(66Spec-HivRecency)
+* insert Entry(66SR-HivRecency)
+* insert Entry(1Org-Labor)
+* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-PeterHauser)
+* insert Entry(Org-PeterHauser)
 
+Alias: $66Pat = urn:uuid:64ab24ae-6919-4393-9614-e476421cb240
 Instance: 66Pat
 InstanceOf: ChElmPatientHIV
 Usage: #inline
@@ -48,6 +39,7 @@ Usage: #inline
 * address.country = "CH"
 * address.country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
+Alias: $66Comp-HivRecency = urn:uuid:bc059835-3a4d-4982-9bd9-c0e5ab1181a7
 Instance: 66Comp-HivRecency
 InstanceOf: ChElmComposition
 Usage: #inline
@@ -58,29 +50,31 @@ Usage: #inline
 * type.coding[0].version = "http://snomed.info/sct/2011000195101"
 * type.coding[=] = $sct#4241000179101 "Laborbericht"
 * type.coding[+] = $loinc#11502-2 "Laboratory report"
-* subject = Reference(66Pat)
+* subject = Reference($66Pat)
 * date = "2025-03-17T12:00:00+02:00"
-* author = Reference(1Org-Labor)
+* author = Reference($1Org-Labor)
 * title = "Laborbericht vom 17.03.2025"
 * section[lab-sero].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-sero].code = $loinc#18727-8 "Serology studies (set)"
-* section[lab-sero].entry = Reference(66Obs-HivRecency)
+* section[lab-sero].entry = Reference($66Obs-HivRecency)
 
+Alias: $66DR-HivRecency = urn:uuid:edea8770-a2f5-4132-90ba-3395b306e34d
 Instance: 66DR-HivRecency
 InstanceOf: ChElmDiagnosticReport
 Usage: #inline
 * extension[DiagnosticReportCompositionR5].url = "http://hl7.org/fhir/5.0/StructureDefinition/extension-DiagnosticReport.composition"
-* extension[DiagnosticReportCompositionR5].valueReference = Reference(Composition/66Comp-HivRecency)
+* extension[DiagnosticReportCompositionR5].valueReference = Reference($66Comp-HivRecency)
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:b9a8b9ee-9157-44af-b46e-8c683c69d6bd"
-* basedOn = Reference(66SR-HivRecency)
+* basedOn = Reference($66SR-HivRecency)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference(66Pat)
-* performer = Reference(1Org-Labor)
-* specimen = Reference(66Spec-HivRecency)
-* result = Reference(66Obs-HivRecency)
+* subject = Reference($66Pat)
+* performer = Reference($1Org-Labor)
+* specimen = Reference($66Spec-HivRecency)
+* result = Reference($66Obs-HivRecency)
 
+Alias: $66SR-HivRecency = urn:uuid:926a300d-4095-48e0-b829-587752ce286c
 Instance: 66SR-HivRecency
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
@@ -88,26 +82,28 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#77685-6 "HIV 1 and 2 IgG Ab [Identifier] in Serum or Plasma by Immunoblot"
-* subject = Reference(66Pat)
-* requester = Reference(PR-PeterHauser)
-* specimen = Reference(66Spec-HivRecency)
+* subject = Reference($66Pat)
+* requester = Reference($PR-PeterHauser)
+* specimen = Reference($66Spec-HivRecency)
 
+Alias: $66Spec-HivRecency = urn:uuid:73eb6963-a3c8-48c6-b937-3939a9a09005
 Instance: 66Spec-HivRecency
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference(66Pat)
+* subject = Reference($66Pat)
 * collection.collectedDateTime = "2025-03-15T14:20:00+02:00"
 
+Alias: $66Obs-HivRecency = urn:uuid:d4374703-81c5-47d1-b69c-99c77cea8203
 Instance: 66Obs-HivRecency
 InstanceOf: ChLabObservationResultsLaboratory
 Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#77685-6 "HIV 1 and 2 IgG Ab [Identifier] in Serum or Plasma by Immunoblot"
-* subject = Reference(66Pat)
+* subject = Reference($66Pat)
 * effectiveDateTime = "2025-03-15T14:20:00+02:00"
-* performer = Reference(1Org-Labor)
-* specimen = Reference(66Spec-HivRecency)
+* performer = Reference($1Org-Labor)
+* specimen = Reference($66Spec-HivRecency)
 
 * component[0].code = $sct#118040000 "Measurement of Human immunodeficiency virus 1 glycoprotein 120 antibody (procedure)"
 * component[=].valueQuantity.value = 1 

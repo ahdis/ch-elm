@@ -14,6 +14,7 @@ Description: "Example for a CH ELM Organization: Orderer"
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
 * identifier[BER].value = "A62088168"
 
+Alias: $Org-HopitalRegionalSoleil = urn:uuid:b9ccfb84-0f86-43db-9794-35a8f72394b0
 Instance: Org-HopitalRegionalSoleil
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
@@ -26,6 +27,7 @@ Usage: #inline
 * address.city = "Genève"
 * address.postalCode = "1202"
 
+Alias: $Org-KantonsspitalABC = urn:uuid:c00f16e0-c90d-447d-853d-7da323e5a992
 Instance: Org-KantonsspitalABC
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
@@ -39,6 +41,7 @@ Usage: #inline
 * address.city = "Bern"
 * address.postalCode = "3000"
 
+Alias: $Org-LaboratoryJJ = urn:uuid:1a3029c7-e7ee-43de-8be7-51cc8ab2e4f6
 Instance: Org-LaboratoryJJ
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
@@ -56,6 +59,7 @@ Usage: #inline
 * address.postalCode = "3100"
 * address.country = "CH"
 
+Alias: $Org-NationalesZentrumFurMeningokokken = urn:uuid:2d001bb7-f207-4074-aae5-572df1e7160b
 Instance: Org-NationalesZentrumFurMeningokokken
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
@@ -63,6 +67,7 @@ Usage: #inline
 * identifier[GLN].value = "7601002131193"
 * name = "Nationales Zentrum für Meningokokken"
 
+Alias: $Org-SanLabFribourg = urn:uuid:f3ef665e-e095-4b56-b5f2-c759c1650ad1
 Instance: Org-SanLabFribourg
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
@@ -75,6 +80,7 @@ Usage: #inline
 * address.city = "Fribourg"
 * address.postalCode = "1700"
 
+Alias: $Org-SanLab = urn:uuid:c233dd0e-7536-4b5f-91ac-407277f40742
 Instance: Org-SanLab
 InstanceOf: ChElmOrganizationLab
 Usage: #inline

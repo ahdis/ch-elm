@@ -1,5 +1,5 @@
-RuleSet: Entry(type, name)
-* entry[+].fullUrl = "http://test.fhir.ch/r4/{type}/{name}"
+RuleSet: Entry(name)
+* entry[+].fullUrl = ${name}
 * entry[=].resource = {name}
 
 RuleSet: LabReportCompositionType

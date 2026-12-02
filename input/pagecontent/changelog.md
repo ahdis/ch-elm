@@ -2,7 +2,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 
 ### 1.16.1 2026/xx/xx
 
-* [#243](https://github.com/ahdis/ch-elm/issues/243) examples converted from XML and JSON to FSH for maintainability and reusability
+* [#243](https://github.com/ahdis/ch-elm/issues/243) examples converted from XML and JSON to FSH for maintainability and reusability, fullUrls and references in all example documents as urn:uuid
 
 ### 1.16.0 2026/11/30
 
