@@ -31,6 +31,19 @@ ELM_CERT=~/.certs/infreport-client.cer ELM_KEY=~/.certs/infreport-client.key tes
 
 Files where only the version date changed are skipped, `--all` rewrites them anyway. `--date 2027-01-01` downloads the terminology as it will be on that date, for example when a code's validity ends before a release. The script header explains how to extract the certificate and key from a `.p12` file.
 
+## Examples
+
+The example document Bundles of the IG are FSH instances in [`input/fsh/examples/`](input/fsh/examples/). Patients, organizations, practitioners and practitioner roles used by several Bundles are in [`patient.fsh`](input/fsh/examples/patient.fsh), [`organization.fsh`](input/fsh/examples/organization.fsh) and [`practitioner.fsh`](input/fsh/examples/practitioner.fsh) in the same folder.
+
+### New example
+
+1. Copy the FSH file of a similar example, e.g. [`input/fsh/examples/3Doc-CPE.fsh`](input/fsh/examples/3Doc-CPE.fsh), and adapt it. Resources that only belong to this Bundle get the id `<bundle id>-<type>`, e.g. `3Doc-CPE-Obs`, with the types `Comp` (Composition), `Obs` (Observation), `Spec` (Specimen), `SR` (ServiceRequest) and `DR` (DiagnosticReport). Each of them gets a new UUID (`uuidgen | tr A-Z a-z`) as alias above the instance, e.g. `Alias: $3Doc-CPE-Obs = urn:uuid:...`. The Bundle adds them with `insert Entry(3Doc-CPE-Obs)`, which uses the alias as fullUrl, and references use the alias too, e.g. `Reference($3Doc-CPE-Obs)`. A resource that is also a standalone example with its own page, like [`1Obs-NeisseriaGonorrhoeae`](input/fsh/examples/1-NeisseriaGonorrhoeae/1Obs-NeisseriaGonorrhoeae.fsh), has a second instance `<name>-Standalone` with the same `id` and relative references, the shared rules are in the RuleSet `<name>-Content`.
+2. Give the Bundle instance a `Title` and `Description`. SUSHI uses them as name and description of the example in the IG.
+3. Add the example in [`input/pagecontent/document.md`](input/pagecontent/document.md) for the xml and json versions.
+4. Run the IG Publisher and check that no errors have been created.
+5. If the example causes new warnings that are intended, add them to [`input/ignoreWarnings.txt`](input/ignoreWarnings.txt). Copy them from `output/qa.txt` instead of `qa.html`.
+6. Add/Update [Changelog](input/pagecontent/changelog.md).
+
 ## Releasing
 
 Releases are published on [fhir.ch](https://fhir.ch) with the [Build IG and publish](https://github.com/hl7ch/hl7ch.github.io/actions/workflows/BuildIG_publish.yaml) workflow of [hl7ch/hl7ch.github.io](https://github.com/hl7ch/hl7ch.github.io#publish-an-ig). For CH ELM:
