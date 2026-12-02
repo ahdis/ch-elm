@@ -8,12 +8,12 @@ Description: "Example Document for Hepatite C"
 * type = #document
 * timestamp = "2024-04-17T08:30:00+02:00"
 * insert Entry(9Doc-HepatiteC-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(9Doc-HepatiteC-Obs)
 * insert Entry(Pract-JeanneMoreau)
-* insert Entry(Org-HopitalRegionalSoleil)
-* insert Entry(PR-JeanneMoreau-HopitalRegionalSoleil)
+* insert Entry(Org-Hospital-B)
+* insert Entry(PR-JeanneMoreau-Hospital-B)
 * insert Entry(9Doc-HepatiteC-Spec)
 * insert Entry(9Doc-HepatiteC-SR)
 * insert Entry(9Doc-HepatiteC-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:1901862d-6012-443f-9690-9291adb2aa34"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-04-17T08:30:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Rapport de laboratoire du 17.04.2024"
 * section[lab-no-subsections].title = "Résultats de l'analyse microbiologique"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#5199-5
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-04-17T08:30:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#10828004 "Positive (qualifier value)"
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($9Doc-HepatiteC-Spec)
@@ -54,7 +54,7 @@ Instance: 9Doc-HepatiteC-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-04-15"
 
 Alias: $9Doc-HepatiteC-SR = urn:uuid:a15a5e4c-6920-4496-a200-2a2d98a89d3e
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#5199-5
-* subject = Reference($Pat-AntoineDupont)
-* requester = Reference($PR-JeanneMoreau-HopitalRegionalSoleil)
+* subject = Reference($Pat-Default)
+* requester = Reference($PR-JeanneMoreau-Hospital-B)
 * specimen = Reference($9Doc-HepatiteC-Spec)
 
 Alias: $9Doc-HepatiteC-DR = urn:uuid:700c06e2-d701-4e4b-8bbd-f4797a98be62
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($9Doc-HepatiteC-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($9Doc-HepatiteC-Spec)
 * result = Reference($9Doc-HepatiteC-Obs)

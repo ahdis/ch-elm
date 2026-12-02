@@ -8,12 +8,12 @@ Description: "Example Document Dengue with high IgG Ab-Titer"
 * type = #document
 * timestamp = "2024-07-25T08:30:00+02:00"
 * insert Entry(16Doc-Dengue-Titer-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(16Doc-Dengue-Titer-Obs)
 * insert Entry(Pract-JeanneMoreau)
-* insert Entry(Org-HopitalRegionalSoleil)
-* insert Entry(PR-JeanneMoreau-HopitalRegionalSoleil)
+* insert Entry(Org-Hospital-B)
+* insert Entry(PR-JeanneMoreau-Hospital-B)
 * insert Entry(16Doc-Dengue-Titer-Spec)
 * insert Entry(16Doc-Dengue-Titer-SR)
 * insert Entry(16Doc-Dengue-Titer-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:ae659833-0162-47b7-a2f9-41a7d90f3f9d"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-07-25T08:30:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Rapport de laboratoire du 25.7.2024"
 * section[lab-no-subsections].title = "Résultats de l'analyse microbiologique"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#6811-4
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-07-24T07:40:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#U
 * specimen = Reference($16Doc-Dengue-Titer-Spec)
@@ -54,7 +54,7 @@ Instance: 16Doc-Dengue-Titer-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-07-22T07:40:00+02:00"
 
 Alias: $16Doc-Dengue-Titer-SR = urn:uuid:ea16c47f-7f89-4c23-b45e-9f9e09faa74e
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#6811-4
-* subject = Reference($Pat-AntoineDupont)
-* requester = Reference($PR-JeanneMoreau-HopitalRegionalSoleil)
+* subject = Reference($Pat-Default)
+* requester = Reference($PR-JeanneMoreau-Hospital-B)
 * specimen = Reference($16Doc-Dengue-Titer-Spec)
 
 Alias: $16Doc-Dengue-Titer-DR = urn:uuid:193e382c-db95-4b56-9373-5250ef8f4dc6
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($16Doc-Dengue-Titer-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($16Doc-Dengue-Titer-Spec)
 * result = Reference($16Doc-Dengue-Titer-Obs)

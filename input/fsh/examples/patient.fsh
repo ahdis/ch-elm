@@ -268,8 +268,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-AntoineDupont-Initials = urn:uuid:6364a7b1-39f1-4866-8872-4af10abeaba1
-Instance: Pat-AntoineDupont-Initials
+Alias: $Pat-Default-Initials = urn:uuid:6364a7b1-39f1-4866-8872-4af10abeaba1
+Instance: Pat-Default-Initials
 InstanceOf: ChElmPatientInitials
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -285,8 +285,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-AntoineDupont-Phone = urn:uuid:107c6fe4-77be-4ac3-b772-cfb1432ac1a5
-Instance: Pat-AntoineDupont-Phone
+Alias: $Pat-Default-Phone = urn:uuid:107c6fe4-77be-4ac3-b772-cfb1432ac1a5
+Instance: Pat-Default-Phone
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -307,8 +307,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-AntoineDupont-EmergingPathogen = urn:uuid:22baf118-fffd-42d6-a688-2c1eed5bae4f
-Instance: Pat-AntoineDupont-EmergingPathogen
+Alias: $Pat-Default-EmergingPathogen = urn:uuid:22baf118-fffd-42d6-a688-2c1eed5bae4f
+Instance: Pat-Default-EmergingPathogen
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -329,8 +329,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-AntoineDupont = urn:uuid:2261e399-02ca-429e-a60e-a3f171e70aa8
-Instance: Pat-AntoineDupont
+Alias: $Pat-Default = urn:uuid:2261e399-02ca-429e-a60e-a3f171e70aa8
+Instance: Pat-Default
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -349,8 +349,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-MonikaDelemat = urn:uuid:c07ce70e-d507-4a4a-a557-dc8425711aad
-Instance: Pat-MonikaDelemat
+Alias: $Pat-B = urn:uuid:c07ce70e-d507-4a4a-a557-dc8425711aad
+Instance: Pat-B
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -367,8 +367,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-MonikaDelemat-Initials = urn:uuid:36210d57-c2af-4081-8965-f099ab9ed729
-Instance: Pat-MonikaDelemat-Initials
+Alias: $Pat-B-Initials = urn:uuid:36210d57-c2af-4081-8965-f099ab9ed729
+Instance: Pat-B-Initials
 InstanceOf: ChElmPatientInitials
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -384,8 +384,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-HerberFrimousse = urn:uuid:bcdd7c8f-1f8e-4efa-90c3-e8dff02e6ad0
-Instance: Pat-HerberFrimousse
+Alias: $Pat-E = urn:uuid:bcdd7c8f-1f8e-4efa-90c3-e8dff02e6ad0
+Instance: Pat-E
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -402,8 +402,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-FridaHildetter-Initials = urn:uuid:c087e573-4b0e-4d07-a51a-6cd1280fc1c5
-Instance: Pat-FridaHildetter-Initials
+Alias: $Pat-C-Initials = urn:uuid:c087e573-4b0e-4d07-a51a-6cd1280fc1c5
+Instance: Pat-C-Initials
 InstanceOf: ChElmPatientInitials
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -419,8 +419,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-FridaHildetter = urn:uuid:f8454a2f-f5bd-4c11-a1c7-26b6de481c31
-Instance: Pat-FridaHildetter
+Alias: $Pat-C = urn:uuid:f8454a2f-f5bd-4c11-a1c7-26b6de481c31
+Instance: Pat-C
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -437,8 +437,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-DonnaMeier = urn:uuid:e61eaeee-4af9-4057-a524-02b3552b2761
-Instance: Pat-DonnaMeier
+Alias: $Pat-D = urn:uuid:e61eaeee-4af9-4057-a524-02b3552b2761
+Instance: Pat-D
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -478,8 +478,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-VCT-Deprecated-Derendingen = urn:uuid:4d6d1079-078a-4f89-935e-79361947af56
-Instance: Pat-VCT-Deprecated-Derendingen
+Alias: $Pat-VCT-Deprecated-B = urn:uuid:4d6d1079-078a-4f89-935e-79361947af56
+Instance: Pat-VCT-Deprecated-B
 InstanceOf: ChElmPatientVCT
 Usage: #inline
 * name.extension[vctcode].valueString = "kste12345"
@@ -496,8 +496,8 @@ Usage: #inline
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
-Alias: $Pat-B-UnknownGivenName = urn:uuid:f3292538-08ec-4851-9bc5-f1fa0f5d584c
-Instance: Pat-B-UnknownGivenName
+Alias: $Pat-F-UnknownGivenName = urn:uuid:f3292538-08ec-4851-9bc5-f1fa0f5d584c
+Instance: Pat-F-UnknownGivenName
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -513,8 +513,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-QB-UnknownBirthDate = urn:uuid:f7f4a26e-ffd8-40bc-97e1-a4897c8117e5
-Instance: Pat-QB-UnknownBirthDate
+Alias: $Pat-F-UnknownBirthDate = urn:uuid:f7f4a26e-ffd8-40bc-97e1-a4897c8117e5
+Instance: Pat-F-UnknownBirthDate
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
@@ -530,8 +530,8 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-Alias: $Pat-QB-PartialBirthDate = urn:uuid:56882cfb-aee1-4c0f-9519-ae7509df9926
-Instance: Pat-QB-PartialBirthDate
+Alias: $Pat-F-PartialBirthDate = urn:uuid:56882cfb-aee1-4c0f-9519-ae7509df9926
+Instance: Pat-F-PartialBirthDate
 InstanceOf: ChElmPatient
 Usage: #inline
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"

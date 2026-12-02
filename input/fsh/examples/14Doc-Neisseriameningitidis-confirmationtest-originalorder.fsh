@@ -8,15 +8,15 @@ Description: "Example Document for a confirmation test of Neisseria meningitidis
 * type = #document
 * timestamp = "2024-08-04T11:00:00+02:00"
 * insert Entry(14Doc-Neisseriameningitidis-confirmationtest-originalorder-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-NationalesZentrumFurMeningokokken)
+* insert Entry(Pat-Default)
+* insert Entry(Org-ReferenceLab)
 * insert Entry(14Doc-Neisseriameningitidis-confirmationtest-originalorder-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Pract-AndreaGasser)
-* insert Entry(Org-SanLabFribourg)
-* insert Entry(PR-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-AndreaGasser)
+* insert Entry(Pract-Orderer)
+* insert Entry(Pract-Orderer-B)
+* insert Entry(Org-Orderer-Lab)
+* insert Entry(PR-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer-B)
 * insert Entry(14Doc-Neisseriameningitidis-confirmationtest-originalorder-Spec)
 * insert Entry(14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR1)
 * insert Entry(14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR2)
@@ -31,9 +31,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:74804773-3ab0-410e-9c94-3f888e3a5bee"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-08-04T11:00:00+02:00"
-* author = Reference($Org-NationalesZentrumFurMeningokokken)
+* author = Reference($Org-ReferenceLab)
 * title = "Laborbericht vom 4.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -46,9 +46,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#86581-6
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-08-04T09:15:00+02:00"
-* performer = Reference($Org-NationalesZentrumFurMeningokokken)
+* performer = Reference($Org-ReferenceLab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($14Doc-Neisseriameningitidis-confirmationtest-originalorder-Spec)
@@ -58,7 +58,7 @@ Instance: 14Doc-Neisseriameningitidis-confirmationtest-originalorder-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-08-02T09:15:00+02:00"
 
 Alias: $14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR1 = urn:uuid:3c687088-8199-47f5-9811-404638824f00
@@ -68,8 +68,8 @@ Usage: #inline
 * identifier.value = "50002610"
 * status = #completed
 * intent = #order
-* subject = Reference($Pat-AntoineDupont)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-Default)
+* requester = Reference($PR-Orderer)
 
 Alias: $14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR2 = urn:uuid:387dccad-4d8a-4906-8805-2ffcf71237cc
 Instance: 14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR2
@@ -80,8 +80,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#86581-6
-* subject = Reference($Pat-AntoineDupont)
-* requester = Reference($PR-AndreaGasser)
+* subject = Reference($Pat-Default)
+* requester = Reference($PR-Orderer-B)
 * specimen = Reference($14Doc-Neisseriameningitidis-confirmationtest-originalorder-Spec)
 
 Alias: $14Doc-Neisseriameningitidis-confirmationtest-originalorder-DR = urn:uuid:a8921dd1-0572-4fbd-a0b7-bec45a2f7841
@@ -94,7 +94,7 @@ Usage: #inline
 * basedOn = Reference($14Doc-Neisseriameningitidis-confirmationtest-originalorder-SR2)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-NationalesZentrumFurMeningokokken)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-ReferenceLab)
 * specimen = Reference($14Doc-Neisseriameningitidis-confirmationtest-originalorder-Spec)
 * result = Reference($14Doc-Neisseriameningitidis-confirmationtest-originalorder-Obs)

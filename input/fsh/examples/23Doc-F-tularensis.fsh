@@ -8,12 +8,12 @@ Description: "Example Document for Francisella tularensis with organism specific
 * type = #document
 * timestamp = "2024-08-14T11:00:00+02:00"
 * insert Entry(23Doc-F-tularensis-Comp)
-* insert Entry(Pat-MonikaDelemat-Initials)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-B-Initials)
+* insert Entry(Org-Lab)
 * insert Entry(23Doc-F-tularensis-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(23Doc-F-tularensis-Spec)
 * insert Entry(23Doc-F-tularensis-SR)
 * insert Entry(23Doc-F-tularensis-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:09038b23-9211-425c-8c8c-277b16b4fc67"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * date = "2024-08-14T11:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 14.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#31828-7
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#91508008
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($23Doc-F-tularensis-Spec)
@@ -54,7 +54,7 @@ Instance: 23Doc-F-tularensis-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * collection.collectedDateTime = "2024-08-10T09:15:00+02:00"
 
 Alias: $23Doc-F-tularensis-SR = urn:uuid:aab54e57-21a6-43f0-9e2c-f9a7e65d70ce
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#31828-7
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-B-Initials)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($23Doc-F-tularensis-Spec)
 
 Alias: $23Doc-F-tularensis-DR = urn:uuid:dbf70608-52d2-45b4-a2f1-cf4f0ae936a4
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($23Doc-F-tularensis-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-B-Initials)
+* performer = Reference($Org-Lab)
 * specimen = Reference($23Doc-F-tularensis-Spec)
 * result = Reference($23Doc-F-tularensis-Obs)

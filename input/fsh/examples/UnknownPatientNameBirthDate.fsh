@@ -9,11 +9,11 @@ Description: "Laboratory Report where patient name and birthdate are unknown"
 * timestamp = "2024-07-25T08:30:00+02:00"
 * insert Entry(UnknownPatientNameBirthDate-Comp)
 * insert Entry(Pat-UnknownNameBirthDate)
-* insert Entry(Org-SanLab)
+* insert Entry(Org-Lab)
 * insert Entry(UnknownPatientNameBirthDate-Obs)
 * insert Entry(Pract-JeanneMoreau)
-* insert Entry(Org-HopitalRegionalSoleil)
-* insert Entry(PR-JeanneMoreau-HopitalRegionalSoleil)
+* insert Entry(Org-Hospital-B)
+* insert Entry(PR-JeanneMoreau-Hospital-B)
 * insert Entry(UnknownPatientNameBirthDate-Spec)
 * insert Entry(UnknownPatientNameBirthDate-SR)
 * insert Entry(UnknownPatientNameBirthDate-DR)
@@ -29,7 +29,7 @@ Usage: #inline
 * insert LabReportCompositionType
 * subject = Reference($Pat-UnknownNameBirthDate)
 * date = "2024-07-25T08:30:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Rapport de laboratoire du 25.7.2024"
 * section[lab-no-subsections].title = "Résultats de l'analyse microbiologique"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -44,7 +44,7 @@ Usage: #inline
 * code = $loinc#6811-4
 * subject = Reference($Pat-UnknownNameBirthDate)
 * effectiveDateTime = "2024-07-24T07:40:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#U
 * specimen = Reference($UnknownPatientNameBirthDate-Spec)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#6811-4
 * subject = Reference($Pat-UnknownNameBirthDate)
-* requester = Reference($PR-JeanneMoreau-HopitalRegionalSoleil)
+* requester = Reference($PR-JeanneMoreau-Hospital-B)
 * specimen = Reference($UnknownPatientNameBirthDate-Spec)
 
 Alias: $UnknownPatientNameBirthDate-DR = urn:uuid:751788f0-22fb-4e61-a363-5ef662b4547f
@@ -80,6 +80,6 @@ Usage: #inline
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
 * subject = Reference($Pat-UnknownNameBirthDate)
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * specimen = Reference($UnknownPatientNameBirthDate-Spec)
 * result = Reference($UnknownPatientNameBirthDate-Obs)

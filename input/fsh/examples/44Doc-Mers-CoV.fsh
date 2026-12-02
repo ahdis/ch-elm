@@ -8,8 +8,8 @@ Description: "Example Document for MERS coronavirus"
 * type = #document
 * timestamp = "2024-10-20T12:00:00+02:00"
 * insert Entry(44Doc-Mers-CoV-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(44Doc-Mers-CoV-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:132e9944-25b4-43ff-bba0-c699e0c521b7"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-10-20T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.10.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#94501-4
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-10-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($44Doc-Mers-CoV-Spec)
@@ -54,7 +54,7 @@ Instance: 44Doc-Mers-CoV-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-10-15T14:20:00+02:00"
 
 Alias: $44Doc-Mers-CoV-SR = urn:uuid:46fd2aa5-6098-4484-b591-13d20f1af880
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#94501-4
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($44Doc-Mers-CoV-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($44Doc-Mers-CoV-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($44Doc-Mers-CoV-Spec)
 * result = Reference($44Doc-Mers-CoV-Obs)

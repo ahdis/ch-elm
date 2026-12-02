@@ -8,12 +8,12 @@ Description: "Example Document for Legionella"
 * type = #document
 * timestamp = "2023-09-20T07:35:00+02:00"
 * insert Entry(10Doc-Legionella-Comp)
-* insert Entry(Pat-HerberFrimousse)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-E)
+* insert Entry(Org-Lab)
 * insert Entry(10Doc-Legionella-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(10Doc-Legionella-Spec)
 * insert Entry(10Doc-Legionella-SR)
 * insert Entry(10Doc-Legionella-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:1991332d-6012-443f-9690-9291d0b2cb3b"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-HerberFrimousse)
+* subject = Reference($Pat-E)
 * date = "2023-09-20T07:35:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.09.2023"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#32781-7
-* subject = Reference($Pat-HerberFrimousse)
+* subject = Reference($Pat-E)
 * effectiveDateTime = "2023-09-20T17:50:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#103448007
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($10Doc-Legionella-Spec)
@@ -54,7 +54,7 @@ Instance: 10Doc-Legionella-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-HerberFrimousse)
+* subject = Reference($Pat-E)
 * collection.collectedDateTime = "2023-09-18"
 
 Alias: $10Doc-Legionella-SR = urn:uuid:585e3f36-e49e-48a0-b2e1-2982904b3da7
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#32781-7
-* subject = Reference($Pat-HerberFrimousse)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-E)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($10Doc-Legionella-Spec)
 
 Alias: $10Doc-Legionella-DR = urn:uuid:c9146147-ca00-402b-a1eb-a0c3f6b05077
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($10Doc-Legionella-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-HerberFrimousse)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-E)
+* performer = Reference($Org-Lab)
 * specimen = Reference($10Doc-Legionella-Spec)
 * result = Reference($10Doc-Legionella-Obs)

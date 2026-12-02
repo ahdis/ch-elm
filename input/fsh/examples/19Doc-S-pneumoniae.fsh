@@ -8,12 +8,12 @@ Description: "Example Document for Streptococcus pneumoniae"
 * type = #document
 * timestamp = "2024-08-14T11:00:00+02:00"
 * insert Entry(19Doc-S-pneumoniae-Comp)
-* insert Entry(Pat-MonikaDelemat-Initials)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-B-Initials)
+* insert Entry(Org-Lab)
 * insert Entry(19Doc-S-pneumoniae-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(19Doc-S-pneumoniae-Spec)
 * insert Entry(19Doc-S-pneumoniae-SR)
 * insert Entry(19Doc-S-pneumoniae-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:b175e5c9-c3a6-484a-af15-4998efcca123"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * date = "2024-08-14T11:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 14.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#20489-1
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($19Doc-S-pneumoniae-Spec)
@@ -54,7 +54,7 @@ Instance: 19Doc-S-pneumoniae-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * collection.collectedDateTime = "2024-08-10T09:15:00+02:00"
 
 Alias: $19Doc-S-pneumoniae-SR = urn:uuid:a83c06cb-d584-47d4-8c1b-da752c30cfdc
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#20489-1
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-B-Initials)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($19Doc-S-pneumoniae-Spec)
 
 Alias: $19Doc-S-pneumoniae-DR = urn:uuid:df207584-65dd-4e46-a1f5-72d3685f4acd
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($19Doc-S-pneumoniae-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-B-Initials)
+* performer = Reference($Org-Lab)
 * specimen = Reference($19Doc-S-pneumoniae-Spec)
 * result = Reference($19Doc-S-pneumoniae-Obs)

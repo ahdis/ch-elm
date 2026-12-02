@@ -8,12 +8,12 @@ Description: "Example Document for Haemophilus influenzae"
 * type = #document
 * timestamp = "2024-08-14T11:00:00+02:00"
 * insert Entry(22Doc-H-influenzae-Comp)
-* insert Entry(Pat-MonikaDelemat-Initials)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-B-Initials)
+* insert Entry(Org-Lab)
 * insert Entry(22Doc-H-influenzae-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(22Doc-H-influenzae-Spec)
 * insert Entry(22Doc-H-influenzae-SR)
 * insert Entry(22Doc-H-influenzae-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:3a3ac360-c247-4f41-bde1-81b3c4d1da9c"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * date = "2024-08-14T11:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 14.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#53607-8
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($22Doc-H-influenzae-Spec)
@@ -54,7 +54,7 @@ Instance: 22Doc-H-influenzae-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * collection.collectedDateTime = "2024-08-10T09:15:00+02:00"
 
 Alias: $22Doc-H-influenzae-SR = urn:uuid:e419b565-5341-47f6-8ba0-edeabd682334
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#53607-8
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-B-Initials)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($22Doc-H-influenzae-Spec)
 
 Alias: $22Doc-H-influenzae-DR = urn:uuid:a8609f3d-da80-4fed-8ea9-b6249a28f489
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($22Doc-H-influenzae-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-B-Initials)
+* performer = Reference($Org-Lab)
 * specimen = Reference($22Doc-H-influenzae-Spec)
 * result = Reference($22Doc-H-influenzae-Obs)

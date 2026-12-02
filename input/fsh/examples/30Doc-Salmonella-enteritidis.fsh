@@ -8,8 +8,8 @@ Description: "Example Document for Salmonella enteritidis"
 * type = #document
 * timestamp = "2024-09-05T12:00:00+02:00"
 * insert Entry(30Doc-Salmonella-enteritidis-Comp)
-* insert Entry(Pat-AntoineDupont-Phone)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default-Phone)
+* insert Entry(Org-Lab)
 * insert Entry(30Doc-Salmonella-enteritidis-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:7a436403-3567-4216-a26e-d829e703aed3"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont-Phone)
+* subject = Reference($Pat-Default-Phone)
 * date = "2024-09-05T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 2.9.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#49612-5
-* subject = Reference($Pat-AntoineDupont-Phone)
+* subject = Reference($Pat-Default-Phone)
 * effectiveDateTime = "2024-07-25T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#73525009
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($30Doc-Salmonella-enteritidis-Spec)
@@ -53,7 +53,7 @@ Alias: $30Doc-Salmonella-enteritidis-Spec = urn:uuid:ba08ce9c-fa68-475c-ba38-cee
 Instance: 30Doc-Salmonella-enteritidis-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-AntoineDupont-Phone)
+* subject = Reference($Pat-Default-Phone)
 * collection.collectedDateTime = "2024-07-23T14:20:00+02:00"
 
 Alias: $30Doc-Salmonella-enteritidis-SR = urn:uuid:99766f27-de03-4c14-b718-325cfce45b2a
@@ -64,7 +64,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#49612-5
-* subject = Reference($Pat-AntoineDupont-Phone)
+* subject = Reference($Pat-Default-Phone)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($30Doc-Salmonella-enteritidis-Spec)
 
@@ -78,7 +78,7 @@ Usage: #inline
 * basedOn = Reference($30Doc-Salmonella-enteritidis-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont-Phone)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default-Phone)
+* performer = Reference($Org-Lab)
 * specimen = Reference($30Doc-Salmonella-enteritidis-Spec)
 * result = Reference($30Doc-Salmonella-enteritidis-Obs)

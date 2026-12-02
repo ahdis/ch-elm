@@ -8,12 +8,12 @@ Description: "Example Document for Shigella"
 * type = #document
 * timestamp = "2024-04-20T07:35:00+02:00"
 * insert Entry(13Doc-Shigella-Comp)
-* insert Entry(Pat-DonnaMeier)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-D)
+* insert Entry(Org-Lab)
 * insert Entry(13Doc-Shigella-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(13Doc-Shigella-Spec)
 * insert Entry(13Doc-Shigella-SR)
 * insert Entry(13Doc-Shigella-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:1901332d-6012-413f-9690-9291adb2cb3b"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-DonnaMeier)
+* subject = Reference($Pat-D)
 * date = "2024-04-20T07:35:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.04.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#46454-5
-* subject = Reference($Pat-DonnaMeier)
+* subject = Reference($Pat-D)
 * effectiveDateTime = "2024-04-20T07:35:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#125020009
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($13Doc-Shigella-Spec)
@@ -54,7 +54,7 @@ Instance: 13Doc-Shigella-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-DonnaMeier)
+* subject = Reference($Pat-D)
 * collection.collectedDateTime = "2024-04-18"
 
 Alias: $13Doc-Shigella-SR = urn:uuid:26eeda57-9b1c-4436-8f50-075b24810190
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#46454-5
-* subject = Reference($Pat-DonnaMeier)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-D)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($13Doc-Shigella-Spec)
 
 Alias: $13Doc-Shigella-DR = urn:uuid:6bed202f-0e88-4a29-9d7f-f10bdcaab543
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($13Doc-Shigella-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-DonnaMeier)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-D)
+* performer = Reference($Org-Lab)
 * specimen = Reference($13Doc-Shigella-Spec)
 * result = Reference($13Doc-Shigella-Obs)

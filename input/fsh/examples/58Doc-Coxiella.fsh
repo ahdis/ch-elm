@@ -8,8 +8,8 @@ Description: "Example Document for reporting titer ratio"
 * type = #document
 * timestamp = "2025-01-20T12:00:00+02:00"
 * insert Entry(58Doc-Coxiella-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(58Doc-Coxiella-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:a55cb56b-12f2-4b59-9316-f6f0ff27d89d"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2025-01-20T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.01.2025"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#9709-7
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2025-01-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueRatio.numerator = 1 '1'
 * valueRatio.denominator = 200 '1'
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
@@ -54,7 +54,7 @@ Alias: $58Doc-Coxiella-Spec = urn:uuid:00a015ef-2f15-4c5a-af8b-c6cfe387ee57
 Instance: 58Doc-Coxiella-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2025-01-15T14:20:00+02:00"
 
 Alias: $58Doc-Coxiella-SR = urn:uuid:192cc837-38e6-4a72-92cb-bbf277df2193
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#9709-7
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($58Doc-Coxiella-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($58Doc-Coxiella-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($58Doc-Coxiella-Spec)
 * result = Reference($58Doc-Coxiella-Obs)

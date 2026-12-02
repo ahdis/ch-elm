@@ -8,8 +8,8 @@ Description: "Example Document for Hanta-virus"
 * type = #document
 * timestamp = "2024-09-05T12:00:00+02:00"
 * insert Entry(52Doc-Hantavirus-Comp)
-* insert Entry(Pat-AntoineDupont-Initials)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default-Initials)
+* insert Entry(Org-Lab)
 * insert Entry(52Doc-Hantavirus-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:8a1d658b-f470-40fe-97f3-82b2a83a9b59"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont-Initials)
+* subject = Reference($Pat-Default-Initials)
 * date = "2024-09-05T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 2.9.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#86520-4
-* subject = Reference($Pat-AntoineDupont-Initials)
+* subject = Reference($Pat-Default-Initials)
 * effectiveDateTime = "2024-08-28T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#40754006
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($52Doc-Hantavirus-Spec)
@@ -54,7 +54,7 @@ Instance: 52Doc-Hantavirus-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont-Initials)
+* subject = Reference($Pat-Default-Initials)
 * collection.collectedDateTime = "2024-08-26T14:20:00+02:00"
 
 Alias: $52Doc-Hantavirus-SR = urn:uuid:e37b84f1-f599-48ee-b615-6a92e87585c8
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#86520-4
-* subject = Reference($Pat-AntoineDupont-Initials)
+* subject = Reference($Pat-Default-Initials)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($52Doc-Hantavirus-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($52Doc-Hantavirus-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont-Initials)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default-Initials)
+* performer = Reference($Org-Lab)
 * specimen = Reference($52Doc-Hantavirus-Spec)
 * result = Reference($52Doc-Hantavirus-Obs)

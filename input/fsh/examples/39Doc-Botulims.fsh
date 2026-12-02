@@ -8,8 +8,8 @@ Description: "Example Document for Clostridium botulinum"
 * type = #document
 * timestamp = "2024-10-20T12:00:00+02:00"
 * insert Entry(39Doc-Botulims-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(39Doc-Botulims-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:d790458b-560f-47aa-8220-b9bdb44b7479"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-10-20T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.10.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#33696-6
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-10-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($39Doc-Botulims-Spec)
@@ -54,7 +54,7 @@ Instance: 39Doc-Botulims-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-10-15T14:20:00+02:00"
 
 Alias: $39Doc-Botulims-SR = urn:uuid:c76358cf-daa4-4971-8c75-c97f348ed6ce
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#33696-6
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($39Doc-Botulims-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($39Doc-Botulims-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($39Doc-Botulims-Spec)
 * result = Reference($39Doc-Botulims-Obs)

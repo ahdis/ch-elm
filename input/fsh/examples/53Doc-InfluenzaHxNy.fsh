@@ -8,8 +8,8 @@ Description: "Example Document for Influenza A virus reporting a specific subtyp
 * type = #document
 * timestamp = "2024-09-05T12:00:00+02:00"
 * insert Entry(53Doc-InfluenzaHxNy-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(53Doc-InfluenzaHxNy-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:44c4f804-ee10-47e6-9df8-4bf7d2b28d94"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-09-05T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 2.9.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#59423-4
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-08-28T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#700349009
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($53Doc-InfluenzaHxNy-Spec)
@@ -54,7 +54,7 @@ Instance: 53Doc-InfluenzaHxNy-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-08-26T14:20:00+02:00"
 
 Alias: $53Doc-InfluenzaHxNy-SR = urn:uuid:ed759928-9be1-4109-8364-84945008f974
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#59423-4
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($53Doc-InfluenzaHxNy-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($53Doc-InfluenzaHxNy-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($53Doc-InfluenzaHxNy-Spec)
 * result = Reference($53Doc-InfluenzaHxNy-Obs)

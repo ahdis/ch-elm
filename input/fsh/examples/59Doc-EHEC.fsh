@@ -8,8 +8,8 @@ Description: "Example Document for reporting EHEC toxin"
 * type = #document
 * timestamp = "2025-01-20T12:00:00+02:00"
 * insert Entry(59Doc-EHEC-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(59Doc-EHEC-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:82f99df7-24c8-4e0e-8240-74f9d6e030d0"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2025-01-20T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.01.2025"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#51940-5
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2025-01-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($59Doc-EHEC-Spec)
@@ -53,7 +53,7 @@ Alias: $59Doc-EHEC-Spec = urn:uuid:a982a840-4875-4381-aa82-abbfe989e76b
 Instance: 59Doc-EHEC-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2025-01-15T14:20:00+02:00"
 
 Alias: $59Doc-EHEC-SR = urn:uuid:cfe67efe-c4d4-4f1d-a791-8492860e9fe5
@@ -64,7 +64,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#51940-5
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($59Doc-EHEC-Spec)
 
@@ -78,7 +78,7 @@ Usage: #inline
 * basedOn = Reference($59Doc-EHEC-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($59Doc-EHEC-Spec)
 * result = Reference($59Doc-EHEC-Obs)

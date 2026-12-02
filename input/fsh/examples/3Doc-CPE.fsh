@@ -8,8 +8,8 @@ Description: "Example Document for reporting Carbapenemase-producing Enterobacte
 * type = #document
 * timestamp = "2025-01-20T12:00:00+02:00"
 * insert Entry(3Doc-CPE-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(3Doc-CPE-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:54013a2d-6012-443f-9a90-6331adb23aab"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2025-01-20T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.01.2025"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $sct#734351004
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2025-01-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($3Doc-CPE-Spec)
@@ -53,7 +53,7 @@ Alias: $3Doc-CPE-Spec = urn:uuid:ebfbe6a5-d325-4045-b9cb-fa933f64ce29
 Instance: 3Doc-CPE-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2025-01-15T14:20:00+02:00"
 
 Alias: $3Doc-CPE-SR = urn:uuid:897b01e3-5394-4714-b5ef-d9b2efb22547
@@ -64,7 +64,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $sct#734351004
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($3Doc-CPE-Spec)
 
@@ -78,7 +78,7 @@ Usage: #inline
 * basedOn = Reference($3Doc-CPE-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($3Doc-CPE-Spec)
 * result = Reference($3Doc-CPE-Obs)

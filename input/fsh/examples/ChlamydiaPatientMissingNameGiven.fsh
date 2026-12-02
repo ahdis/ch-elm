@@ -9,13 +9,13 @@ Description: "Example document for Chlamydiosis where patient name.given is miss
 * timestamp = "2026-03-15T13:49:29+00:00"
 * insert Entry(ChlamydiaPatientMissingNameGiven-Comp)
 * insert Entry(ChlamydiaPatientMissingNameGiven-DR)
-* insert Entry(Pat-B-UnknownGivenName)
+* insert Entry(Pat-F-UnknownGivenName)
 * insert Entry(ChlamydiaPatientMissingNameGiven-Obs)
 * insert Entry(ChlamydiaPatientMissingNameGiven-Spec)
 * insert Entry(ChlamydiaPatientMissingNameGiven-SR)
-* insert Entry(Org-LaboratoryJJ)
-* insert Entry(Pract-MusterTestArztName)
-* insert Entry(PR-MusterTestArztName)
+* insert Entry(Org-Lab-B)
+* insert Entry(Pract-Orderer-C)
+* insert Entry(PR-Orderer-C)
 
 Alias: $ChlamydiaPatientMissingNameGiven-Comp = urn:uuid:372ebc48-576d-4c66-940c-23489508ee06
 Instance: ChlamydiaPatientMissingNameGiven-Comp
@@ -30,9 +30,9 @@ Usage: #inline
 * type.coding[0].version = "http://snomed.info/sct/2011000195101"
 * type.coding[=] = $sct#4241000179101 "Laborbericht"
 * type.coding[+] = $loinc#11502-2 "Laborbericht"
-* subject = Reference($Pat-B-UnknownGivenName)
+* subject = Reference($Pat-F-UnknownGivenName)
 * date = "2026-03-15T13:49:29+00:00"
-* author = Reference($Org-LaboratoryJJ)
+* author = Reference($Org-Lab-B)
 * title = "Laborbericht vom 07-11-2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -49,8 +49,8 @@ Usage: #inline
 * basedOn = Reference($ChlamydiaPatientMissingNameGiven-SR)
 * status = #final
 * code = $loinc#11502-2 "Laborbericht"
-* subject = Reference($Pat-B-UnknownGivenName)
-* performer = Reference($Org-LaboratoryJJ)
+* subject = Reference($Pat-F-UnknownGivenName)
+* performer = Reference($Org-Lab-B)
 * specimen = Reference($ChlamydiaPatientMissingNameGiven-Spec)
 * result = Reference($ChlamydiaPatientMissingNameGiven-Obs)
 
@@ -62,9 +62,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#16600-9 "Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe"
-* subject = Reference($Pat-B-UnknownGivenName)
+* subject = Reference($Pat-F-UnknownGivenName)
 * effectiveDateTime = "2026-04-17T13:49:29+00:00"
-* performer = Reference($Org-LaboratoryJJ)
+* performer = Reference($Org-Lab-B)
 * valueCodeableConcept = $sct#10828004 "Positive"
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($ChlamydiaPatientMissingNameGiven-Spec)
@@ -73,7 +73,7 @@ Alias: $ChlamydiaPatientMissingNameGiven-Spec = urn:uuid:2ce17e86-ebdd-48fb-8663
 Instance: ChlamydiaPatientMissingNameGiven-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-B-UnknownGivenName)
+* subject = Reference($Pat-F-UnknownGivenName)
 * collection.collectedDateTime = "2026-03-15T13:49:29+00:00"
 
 Alias: $ChlamydiaPatientMissingNameGiven-SR = urn:uuid:2409f9ee-7170-4f07-bc6c-d9319a8b2e17
@@ -85,6 +85,6 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#16600-9 "Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe"
-* subject = Reference($Pat-B-UnknownGivenName)
-* requester = Reference($PR-MusterTestArztName)
+* subject = Reference($Pat-F-UnknownGivenName)
+* requester = Reference($PR-Orderer-C)
 * specimen = Reference($ChlamydiaPatientMissingNameGiven-Spec)

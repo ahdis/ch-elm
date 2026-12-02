@@ -8,8 +8,8 @@ Description: "Example Document Measles Seroconversion"
 * type = #document
 * timestamp = "2024-08-05T12:00:00+02:00"
 * insert Entry(15Doc-Measles-Seroconversion-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(15Doc-Measles-Seroconversion-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:3401332d-6012-443f-9690-9291adb23aa3"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-08-05T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 2.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#44012-3
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-07-25T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $sct#1290194006
 * specimen = Reference($15Doc-Measles-Seroconversion-Spec)
@@ -54,7 +54,7 @@ Instance: 15Doc-Measles-Seroconversion-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-07-22T14:20:00+02:00"
 
 Alias: $15Doc-Measles-Seroconversion-SR = urn:uuid:d9c7aa42-7a5f-4ce1-8273-9ca5edcd84cb
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#44012-3
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($15Doc-Measles-Seroconversion-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($15Doc-Measles-Seroconversion-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($15Doc-Measles-Seroconversion-Spec)
 * result = Reference($15Doc-Measles-Seroconversion-Obs)

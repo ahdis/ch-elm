@@ -8,12 +8,12 @@ Description: "Example Document for Hepatite E"
 * type = #document
 * timestamp = "2024-08-14T11:00:00+02:00"
 * insert Entry(21Doc-HepatiteE-Comp)
-* insert Entry(Pat-AntoineDupont)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default)
+* insert Entry(Org-Lab)
 * insert Entry(21Doc-HepatiteE-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(21Doc-HepatiteE-Spec)
 * insert Entry(21Doc-HepatiteE-SR)
 * insert Entry(21Doc-HepatiteE-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:95e1941f-9e77-4c99-8b35-65e170d29694"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * date = "2024-08-14T11:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 14.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#91071-1
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($21Doc-HepatiteE-Spec)
@@ -54,7 +54,7 @@ Instance: 21Doc-HepatiteE-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-AntoineDupont)
+* subject = Reference($Pat-Default)
 * collection.collectedDateTime = "2024-08-10T09:15:00+02:00"
 
 Alias: $21Doc-HepatiteE-SR = urn:uuid:253d6655-2589-4ed0-9954-75919b36fc35
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#91071-1
-* subject = Reference($Pat-AntoineDupont)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-Default)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($21Doc-HepatiteE-Spec)
 
 Alias: $21Doc-HepatiteE-DR = urn:uuid:f2adcc80-6978-419b-b462-c6e276bb9205
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($21Doc-HepatiteE-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default)
+* performer = Reference($Org-Lab)
 * specimen = Reference($21Doc-HepatiteE-Spec)
 * result = Reference($21Doc-HepatiteE-Obs)

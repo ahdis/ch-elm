@@ -9,7 +9,7 @@ Description: "Example Document for HIV"
 * timestamp = "2024-11-06T12:00:00+02:00"
 * insert Entry(49Doc-HIV-Comp)
 * insert Entry(Pat-HIV-H5)
-* insert Entry(Org-SanLab)
+* insert Entry(Org-Lab)
 * insert Entry(49Doc-HIV-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -29,7 +29,7 @@ Usage: #inline
 * insert LabReportCompositionType
 * subject = Reference($Pat-HIV-H5)
 * date = "2024-11-06T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 6.11.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -44,7 +44,7 @@ Usage: #inline
 * code = $sct#89293008
 * subject = Reference($Pat-HIV-H5)
 * effectiveDateTime = "2024-11-04T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($49Doc-HIV-Spec)
@@ -80,6 +80,6 @@ Usage: #inline
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
 * subject = Reference($Pat-HIV-H5)
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * specimen = Reference($49Doc-HIV-Spec)
 * result = Reference($49Doc-HIV-Obs)

@@ -9,11 +9,11 @@ Description: "Laboratory Report collection material in addition to the leading L
 * timestamp = "2023-08-05T11:30:00+02:00"
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp)
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-DR)
-* insert Entry(Pat-VCT-Deprecated-Derendingen)
+* insert Entry(Pat-VCT-Deprecated-B)
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Obs)
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec)
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR)
-* insert Entry(Org-SanLab)
+* insert Entry(Org-Lab)
 * insert Entry(PR-PeterHauser)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,10 +27,10 @@ Usage: #inline
 * identifier.value = "urn:uuid:45d12e87-7fc8-44ad-9742-890bd4033834"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-VCT-Deprecated-Derendingen)
+* subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
 * date = "2023-08-05T11:30:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * author.type = "Organization"
 * title = "Laborbericht vom 05.08.2023"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
@@ -50,9 +50,9 @@ Usage: #inline
 * basedOn.type = "ServiceRequest"
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-VCT-Deprecated-Derendingen)
+* subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * performer.type = "Organization"
 * specimen = Reference($2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec)
 * specimen.type = "Specimen"
@@ -66,10 +66,10 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
-* subject = Reference($Pat-VCT-Deprecated-Derendingen)
+* subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
 * effectiveDateTime = "2023-08-04T08:25:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * performer.type = "Organization"
 * valueCodeableConcept = $sct#10828004 "Positive"
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
@@ -81,7 +81,7 @@ Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type = $sct#119393003 "Specimen from urethra (specimen)"
-* subject = Reference($Pat-VCT-Deprecated-Derendingen)
+* subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
 * collection.collectedDateTime = "2023-07-29"
 
@@ -93,7 +93,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
-* subject = Reference($Pat-VCT-Deprecated-Derendingen)
+* subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
 * requester = Reference($PR-PeterHauser)
 * requester.type = "PractitionerRole"

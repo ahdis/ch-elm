@@ -8,8 +8,8 @@ Description: "Document for Hepatite B"
 * type = #document
 * timestamp = "2024-04-10T12:00:00+02:00"
 * insert Entry(8Doc-HepatiteB-Comp)
-* insert Entry(Pat-MonikaDelemat)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-B)
+* insert Entry(Org-Lab)
 * insert Entry(8Doc-HepatiteB-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:2101332d-6012-443f-9690-9291adb23a5c"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-MonikaDelemat)
+* subject = Reference($Pat-B)
 * date = "2024-04-10T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 10.04.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#31204-1
-* subject = Reference($Pat-MonikaDelemat)
+* subject = Reference($Pat-B)
 * effectiveDateTime = "2024-04-10T12:00:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#10828004 "Positive (qualifier value)"
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($8Doc-HepatiteB-Spec)
@@ -54,7 +54,7 @@ Instance: 8Doc-HepatiteB-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-MonikaDelemat)
+* subject = Reference($Pat-B)
 * collection.collectedDateTime = "2024-04-09"
 
 Alias: $8Doc-HepatiteB-SR = urn:uuid:69dd2553-f40e-4c6c-85e6-1bacf84b9766
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#31204-1
-* subject = Reference($Pat-MonikaDelemat)
+* subject = Reference($Pat-B)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($8Doc-HepatiteB-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($8Doc-HepatiteB-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-MonikaDelemat)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-B)
+* performer = Reference($Org-Lab)
 * specimen = Reference($8Doc-HepatiteB-Spec)
 * result = Reference($8Doc-HepatiteB-Obs)

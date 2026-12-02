@@ -8,12 +8,12 @@ Description: "Example Document for Mpox"
 * type = #document
 * timestamp = "2024-04-28T07:35:00+02:00"
 * insert Entry(12Doc-Mpox-Comp)
-* insert Entry(Pat-FridaHildetter)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-C)
+* insert Entry(Org-Lab)
 * insert Entry(12Doc-Mpox-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(12Doc-Mpox-Spec)
 * insert Entry(12Doc-Mpox-SR)
 * insert Entry(12Doc-Mpox-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:1901332d-6041-443f-9690-9291adb2cb3b"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-FridaHildetter)
+* subject = Reference($Pat-C)
 * date = "2024-04-28T07:35:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 28.04.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#100383-9
-* subject = Reference($Pat-FridaHildetter)
+* subject = Reference($Pat-C)
 * effectiveDateTime = "2024-04-28T07:35:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#10828004 "Positive (qualifier value)"
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($12Doc-Mpox-Spec)
@@ -54,7 +54,7 @@ Instance: 12Doc-Mpox-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type = $sct#608969007
-* subject = Reference($Pat-FridaHildetter)
+* subject = Reference($Pat-C)
 * collection.collectedDateTime = "2024-04-26"
 
 Alias: $12Doc-Mpox-SR = urn:uuid:ad258e1e-18da-43ff-ba0c-122930545820
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#100383-9
-* subject = Reference($Pat-FridaHildetter)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-C)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($12Doc-Mpox-Spec)
 
 Alias: $12Doc-Mpox-DR = urn:uuid:acff667e-de1f-4c12-810c-9083752c6967
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($12Doc-Mpox-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-FridaHildetter)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-C)
+* performer = Reference($Org-Lab)
 * specimen = Reference($12Doc-Mpox-Spec)
 * result = Reference($12Doc-Mpox-Obs)

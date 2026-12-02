@@ -9,7 +9,7 @@ Description: "Example document for reporting mycobacterium culture"
 * timestamp = "2025-03-17T12:00:00+02:00"
 * insert Entry(65Doc-Tuberculosis-Comp)
 * insert Entry(Pat-006)
-* insert Entry(Org-SanLab)
+* insert Entry(Org-Lab)
 * insert Entry(65Doc-Tuberculosis-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -29,7 +29,7 @@ Usage: #inline
 * insert LabReportCompositionType
 * subject = Reference($Pat-006)
 * date = "2025-03-17T12:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 17.03.2025"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -44,7 +44,7 @@ Usage: #inline
 * code = $loinc#9823-6
 * subject = Reference($Pat-006)
 * effectiveDateTime = "2025-01-19T14:20:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#51320008
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($65Doc-Tuberculosis-Spec)
@@ -79,6 +79,6 @@ Usage: #inline
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
 * subject = Reference($Pat-006)
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * specimen = Reference($65Doc-Tuberculosis-Spec)
 * result = Reference($65Doc-Tuberculosis-Obs)

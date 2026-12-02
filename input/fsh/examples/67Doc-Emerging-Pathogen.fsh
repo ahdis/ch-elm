@@ -8,8 +8,8 @@ Description: "Example document for FOPH emerging pathogen reporting"
 * type = #document
 * timestamp = "2025-11-11T12:34:56+02:00"
 * insert Entry(67Doc-Emerging-Pathogen-Comp)
-* insert Entry(Pat-AntoineDupont-EmergingPathogen)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-Default-EmergingPathogen)
+* insert Entry(Org-Lab)
 * insert Entry(67Doc-Emerging-Pathogen-Obs)
 * insert Entry(Pract-PeterHauser)
 * insert Entry(Org-PeterHauser)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:ea0a27a6-7693-49df-83be-3b298143aef6"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-AntoineDupont-EmergingPathogen)
+* subject = Reference($Pat-Default-EmergingPathogen)
 * date = "2025-11-11T12:34:56+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 11.11.2025"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = urn:oid:2.16.756.5.30.1.129.1.5.1#EP-100100-7 "FOPH emerging pathogen placeholder 1"
-* subject = Reference($Pat-AntoineDupont-EmergingPathogen)
+* subject = Reference($Pat-Default-EmergingPathogen)
 * effectiveDateTime = "2025-11-11T10:34:56+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($67Doc-Emerging-Pathogen-Spec)
@@ -53,7 +53,7 @@ Alias: $67Doc-Emerging-Pathogen-Spec = urn:uuid:3137f19e-2c2d-49ea-a4e5-7e83e993
 Instance: 67Doc-Emerging-Pathogen-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
-* subject = Reference($Pat-AntoineDupont-EmergingPathogen)
+* subject = Reference($Pat-Default-EmergingPathogen)
 * collection.collectedDateTime = "2025-11-10T12:34:56+02:00"
 
 Alias: $67Doc-Emerging-Pathogen-SR = urn:uuid:39bbec36-b954-44ba-9829-9124ddc9cedb
@@ -64,7 +64,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = urn:oid:2.16.756.5.30.1.129.1.5.1#EP-100100-7 "FOPH emerging pathogen placeholder"
-* subject = Reference($Pat-AntoineDupont-EmergingPathogen)
+* subject = Reference($Pat-Default-EmergingPathogen)
 * requester = Reference($PR-PeterHauser)
 * specimen = Reference($67Doc-Emerging-Pathogen-Spec)
 
@@ -78,7 +78,7 @@ Usage: #inline
 * basedOn = Reference($67Doc-Emerging-Pathogen-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-AntoineDupont-EmergingPathogen)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-Default-EmergingPathogen)
+* performer = Reference($Org-Lab)
 * specimen = Reference($67Doc-Emerging-Pathogen-Spec)
 * result = Reference($67Doc-Emerging-Pathogen-Obs)

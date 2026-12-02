@@ -8,12 +8,12 @@ Description: "Example Document for Tick-borne encephalitis"
 * type = #document
 * timestamp = "2024-08-14T11:00:00+02:00"
 * insert Entry(25Doc-Tick-borne-encephalitis-Comp)
-* insert Entry(Pat-MonikaDelemat-Initials)
-* insert Entry(Org-SanLab)
+* insert Entry(Pat-B-Initials)
+* insert Entry(Org-Lab)
 * insert Entry(25Doc-Tick-borne-encephalitis-Obs)
-* insert Entry(Pract-MonikaGiacometti)
-* insert Entry(Org-KantonsspitalABC)
-* insert Entry(PR-MonikaGiacometti)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
 * insert Entry(25Doc-Tick-borne-encephalitis-Spec)
 * insert Entry(25Doc-Tick-borne-encephalitis-SR)
 * insert Entry(25Doc-Tick-borne-encephalitis-DR)
@@ -27,9 +27,9 @@ Usage: #inline
 * identifier.value = "urn:uuid:55031c6e-b6af-4a20-af80-66ce0845c4d8"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * date = "2024-08-14T11:00:00+02:00"
-* author = Reference($Org-SanLab)
+* author = Reference($Org-Lab)
 * title = "Laborbericht vom 14.8.2024"
 * section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
 * section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
@@ -42,9 +42,9 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#31828-7
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
-* performer = Reference($Org-SanLab)
+* performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#91508008
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($25Doc-Tick-borne-encephalitis-Spec)
@@ -54,7 +54,7 @@ Instance: 25Doc-Tick-borne-encephalitis-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-MonikaDelemat-Initials)
+* subject = Reference($Pat-B-Initials)
 * collection.collectedDateTime = "2024-08-10T09:15:00+02:00"
 
 Alias: $25Doc-Tick-borne-encephalitis-SR = urn:uuid:80bdbcf2-38ba-4064-a115-5114400c307c
@@ -65,8 +65,8 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#31828-7
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* requester = Reference($PR-MonikaGiacometti)
+* subject = Reference($Pat-B-Initials)
+* requester = Reference($PR-Orderer)
 * specimen = Reference($25Doc-Tick-borne-encephalitis-Spec)
 
 Alias: $25Doc-Tick-borne-encephalitis-DR = urn:uuid:f9ca31de-d25f-4d8e-9d65-c12efafe4918
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($25Doc-Tick-borne-encephalitis-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-MonikaDelemat-Initials)
-* performer = Reference($Org-SanLab)
+* subject = Reference($Pat-B-Initials)
+* performer = Reference($Org-Lab)
 * specimen = Reference($25Doc-Tick-borne-encephalitis-Spec)
 * result = Reference($25Doc-Tick-borne-encephalitis-Obs)
