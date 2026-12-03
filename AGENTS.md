@@ -23,8 +23,7 @@
 - `sushi-config.yaml`: SUSHI configuration and IG metadata.
 - `ig.ini`: IG Publisher configuration.
 - `template/`: HL7 CH IG Publisher template.
-- `scripts/`: IG build/update helpers (`_genonce.sh`, `_updatePublisher.sh`, `_gencontinuous.sh`).
-- `tests/`: HTTP test files for validation against FHIR servers.
+- `scripts/`: IG build/update helpers (`_genonce.sh`, `_updatePublisher.sh`, `_gencontinuous.sh`), the terminology download (`updateterminology.sh`) and example requests against the FOPH server (`requests.http`).
 - Generated: `fsh-generated/`, `output/`, `temp/`. Do not edit by hand.
 
 ## Build, Test, and Development Commands
@@ -46,7 +45,7 @@
 ## Testing Guidelines
 - Add example instances in `input/fsh/examples/` to demonstrate profile usage.
 - Validate examples against defined profiles before committing.
-- HTTP test files in `tests/` can be used to validate against FHIR servers.
+- `scripts/requests.http` validates the examples against the FOPH server and a public matchbox.
 
 ## Commit & Pull Request Guidelines
 - When creating a new PR or commit first run the IG build, this can take a few minutes, only commit when the error count is not bigger than 1, analyze output/qa.html for detailed error messages.

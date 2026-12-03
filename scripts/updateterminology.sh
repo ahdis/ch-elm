@@ -17,7 +17,7 @@
 # version. Resources the server does not resolve by canonical URL (most
 # CodeSystems and a few others) are read as of today, with a warning.
 #
-# Usage: ELM_CERT=/path/to/client.cer ELM_KEY=/path/to/client.key tests/updateterminology.sh [--all] [--date YYYY-MM-DD]
+# Usage: ELM_CERT=/path/to/client.cer ELM_KEY=/path/to/client.key scripts/updateterminology.sh [--all] [--date YYYY-MM-DD]
 # Requires curl and jq.
 #
 # To extract the certificate and key from a .p12 file (OpenSSL 3; omit -legacy
