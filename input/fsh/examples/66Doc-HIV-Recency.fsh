@@ -22,22 +22,17 @@ Alias: $66Pat = urn:uuid:64ab24ae-6919-4393-9614-e476421cb240
 Instance: 66Pat
 InstanceOf: ChElmPatientHIV
 Usage: #inline
-* identifier.system = "urn:oid:2.16.756.5.32"
-* identifier.value = "7561234567897"
+* insert Pat-HIV-H5-Person
 * name.extension[hivcode].url = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-ext-hiv-code"
 * name.extension[hivcode].valueString = "H5"
 * name.family.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.family.extension[dataabsentreason].valueCode = #masked
 * name.given.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.given.extension[dataabsentreason].valueCode = #masked
-* gender = #female
 * birthDate = "1981-02-07"
-* address.use = #home
-* address.city = "Carouge"
-* address.state = "GE"
-* address.postalCode = "1227"
-* address.country = "CH"
-* address.country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
+* address[home].use = #home
+* address[home].country = "CH"
+* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
 Alias: $66Comp-HivRecency = urn:uuid:bc059835-3a4d-4982-9bd9-c0e5ab1181a7
 Instance: 66Comp-HivRecency

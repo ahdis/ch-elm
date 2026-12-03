@@ -74,18 +74,13 @@ Usage: #inline
 Instance: 50d5deca-64e9-4a30-8cec-40ac1f015655
 InstanceOf: ChElmPatient
 Usage: #inline
-* identifier.system = "urn:oid:2.16.756.5.32"
-* identifier.value = "7561234567897"
+* insert Pat-002-Person
 * name.family = "F"
 * name.given = "H"
-* gender = #female
 * birthDate = "1985-10-17"
-* address[home].use = #home
-* address[home].city = "Derendingen"
-* address[home].state = "SO"
-* address[home].postalCode = "4552"
-* address[home].country = "CH"
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
+* address.use = #home
+* address.country = "CH"
+* address.country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
 Instance: 632a79ff-42d7-49e0-97ca-69a3a2015760
 InstanceOf: ChElmObservationResultsLaboratory
@@ -128,9 +123,7 @@ Usage: #inline
 Instance: 8b9163cc-4894-462c-8060-b9b01f705a8b // Organization: Author & Lab
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
-* identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601002331470"
-* name = "SanLab"
+* insert Org-Lab-Content
 
 Instance: c2be8e31-506b-42b2-adfc-7e47dd23cdb4 // PractitionerRole: Orderer
 InstanceOf: ChElmPractitionerRoleOrderer
@@ -143,23 +136,9 @@ Usage: #inline
 Instance: c3384814-b10a-4aea-b84c-a92e9a9f41e3 // Practitioner: Orderer
 InstanceOf: ChElmPractitionerOrderer
 Usage: #inline
-* identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000000514"
-* name.family = "Hauser"
-* name.given = "Peter"
-* telecom[0].system = #email
-* telecom[=].value = "peter.hauser@hauserpraxis.ch"
-* telecom[+].system = #phone
-* telecom[=].value = "+41 79 222 33 44"
+* insert Pract-Orderer-Practice-Content
 
 Instance: f18f5763-d9a4-4bb7-999e-959beaaba714 // Organization: Orderer
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
-* identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A74966168"
-* name = "Praxis Dr. Hauser"
-* address.line = "Hauptstrasse 10"
-* address.line.extension[streetName].valueString = "Hauptstrasse"
-* address.line.extension[houseNumber].valueString = "10"
-* address.city = "Solothurn"
-* address.postalCode = "4500"
+* insert Org-Practice-Content

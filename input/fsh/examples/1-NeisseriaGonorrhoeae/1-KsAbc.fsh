@@ -40,12 +40,7 @@ Usage: #example
 Title: "1Org - Kantonsspital ABC"
 Description: "Example for a CH ELM Organization: Orderer"
 * extension[department].valueString = "Abteilung 2"
-* name = "Kantonsspital ABC"
-* identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A99684215"
-* address.line = "Aortastrasse 22"
-* address.line.extension[streetName].valueString = "Aortastrasse"
-* address.line.extension[houseNumber].valueString = "22"
+* insert Org-Hospital-Content
 * address.line.extension[postOfficeBoxNumber].valueString = "18"
 * address.postalCode = "3000"
 * address.city = "Bern"

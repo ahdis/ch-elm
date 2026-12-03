@@ -22,21 +22,9 @@ Alias: $73Pat = urn:uuid:1a06d878-a5e5-4e91-a589-e651c7db7875
 Instance: 73Pat
 InstanceOf: ChElmPatient
 Usage: #inline
-* identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
-* name.family = "Lirena"
-* name.given = "Vostarel"
-* gender = #female
+* insert Pat-CPE-Content
 * birthDate = "1981-02-07"
-* telecom.system = #phone
-* telecom.value = "077000000"
 * address[home].use = #home
-* address[home].line = "Staginabet 2"
-* address[home].line.extension[streetName].valueString = "Staginabet"
-* address[home].line.extension[houseNumber].valueString = "2"
-* address[home].postalCode = "1227"
-* address[home].city = "Carouge"
-* address[home].state = "GE"
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 

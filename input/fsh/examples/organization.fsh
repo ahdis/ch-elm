@@ -27,16 +27,19 @@ Usage: #inline
 * address.city = "Genève"
 * address.postalCode = "1202"
 
-Alias: $Org-Hospital = urn:uuid:c00f16e0-c90d-447d-853d-7da323e5a992
-Instance: Org-Hospital
-InstanceOf: ChElmOrganizationOrderer
-Usage: #inline
+RuleSet: Org-Hospital-Content
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
 * identifier[BER].value = "A99684215"
 * name = "Kantonsspital ABC"
 * address.line = "Aortastrasse 22"
 * address.line.extension[streetName].valueString = "Aortastrasse"
 * address.line.extension[houseNumber].valueString = "22"
+
+Alias: $Org-Hospital = urn:uuid:c00f16e0-c90d-447d-853d-7da323e5a992
+Instance: Org-Hospital
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* insert Org-Hospital-Content
 * address.line.extension[postOfficeBoxNumber].valueString = "Postfach 18"
 * address.city = "Bern"
 * address.postalCode = "3000"
@@ -66,13 +69,21 @@ Usage: #inline
 * identifier[GLN].value = "7601002131193"
 * name = "Nationales Zentrum für Meningokokken"
 
+RuleSet: Org-Lab-Name
+* name = "SanLab"
+
+RuleSet: Org-Lab-Content
+* identifier[GLN].system = "urn:oid:2.51.1.3"
+* identifier[GLN].value = "7601002331470"
+* insert Org-Lab-Name
+
 Alias: $Org-Orderer-Lab = urn:uuid:f3ef665e-e095-4b56-b5f2-c759c1650ad1
 Instance: Org-Orderer-Lab
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
 * identifier[BER].value = "A99179004"
-* name = "SanLab"
+* insert Org-Lab-Name
 * address.line = "rue de l'église 10"
 * address.line.extension[streetName].valueString = "rue de l'église"
 * address.line.extension[houseNumber].valueString = "10"
@@ -83,9 +94,7 @@ Alias: $Org-Lab = urn:uuid:c233dd0e-7536-4b5f-91ac-407277f40742
 Instance: Org-Lab
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
-* identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601002331470"
-* name = "SanLab"
+* insert Org-Lab-Content
 
 RuleSet: Org-Practice-Content
 * name = "Praxis Dr. Hauser"

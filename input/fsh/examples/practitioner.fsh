@@ -9,18 +9,24 @@ Usage: #inline
 * telecom[email].system = #email
 * telecom[email].value = "andrea.gasser@sanlab.ch"
 
-Alias: $Pract-Orderer = urn:uuid:dc19c4b5-7f94-43eb-9dbe-8259b6790df5
-Instance: Pract-Orderer
-InstanceOf: ChElmPractitionerOrderer
-Usage: #inline
+RuleSet: Pract-Orderer-FamilyName
+* name.family = "Giacometti"
+
+RuleSet: Pract-Orderer-Content
 * identifier[GLN].system = "urn:oid:2.51.1.3"
 * identifier[GLN].value = "7601000234438"
-* name.family = "Giacometti"
+* insert Pract-Orderer-FamilyName
 * name.given = "Monika"
 * telecom[phone].system = #phone
 * telecom[phone].value = "+41 79 111 44 55"
 * telecom[email].system = #email
 * telecom[email].value = "m.giacometti@ks-abc.ch"
+
+Alias: $Pract-Orderer = urn:uuid:dc19c4b5-7f94-43eb-9dbe-8259b6790df5
+Instance: Pract-Orderer
+InstanceOf: ChElmPractitionerOrderer
+Usage: #inline
+* insert Pract-Orderer-Content
 
 Alias: $Pract-Orderer-C = urn:uuid:b26ed102-b069-4569-942e-cf0249d356fb
 Instance: Pract-Orderer-C
