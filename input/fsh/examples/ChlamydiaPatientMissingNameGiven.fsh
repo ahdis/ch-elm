@@ -21,8 +21,6 @@ Alias: $ChlamydiaPatientMissingNameGiven-Comp = urn:uuid:372ebc48-576d-4c66-940c
 Instance: ChlamydiaPatientMissingNameGiven-Comp
 InstanceOf: ChElmComposition
 Usage: #inline
-* meta.profile[0] = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-composition"
-* meta.profile[+] = "http://hl7.eu/fhir/laboratory/StructureDefinition/Composition-eu-lab"
 * language = #de-CH
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
@@ -42,7 +40,6 @@ Alias: $ChlamydiaPatientMissingNameGiven-DR = urn:uuid:5105f985-56a0-40fa-8baa-0
 Instance: ChlamydiaPatientMissingNameGiven-DR
 InstanceOf: ChElmDiagnosticReport
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-diagnosticreport"
 * extension[DiagnosticReportCompositionR5].valueReference = Reference($ChlamydiaPatientMissingNameGiven-Comp)
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
@@ -58,7 +55,6 @@ Alias: $ChlamydiaPatientMissingNameGiven-Obs = urn:uuid:0d518652-45a9-4945-98c5-
 Instance: ChlamydiaPatientMissingNameGiven-Obs
 InstanceOf: ChElmObservationResultsLaboratory
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-observation-results-laboratory"
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#16600-9 "Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe"
@@ -80,7 +76,6 @@ Alias: $ChlamydiaPatientMissingNameGiven-SR = urn:uuid:2409f9ee-7170-4f07-bc6c-d
 Instance: ChlamydiaPatientMissingNameGiven-SR
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-servicerequest-laboratory-order"
 * identifier.value = "6665554444"
 * status = #completed
 * intent = #order

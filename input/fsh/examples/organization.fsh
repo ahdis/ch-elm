@@ -45,7 +45,6 @@ Alias: $Org-Lab-B = urn:uuid:1a3029c7-e7ee-43de-8be7-51cc8ab2e4f6
 Instance: Org-Lab-B
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-organization-lab"
 * identifier[GLN].system = "urn:oid:2.51.1.3"
 * identifier[GLN].value = "7601000435903"
 * name = "Laboratory JJ"

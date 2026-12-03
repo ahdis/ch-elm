@@ -26,7 +26,6 @@ Alias: $Pract-Orderer-C = urn:uuid:b26ed102-b069-4569-942e-cf0249d356fb
 Instance: Pract-Orderer-C
 InstanceOf: ChElmPractitionerOrderer
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-practitioner-orderer"
 * identifier[GLN].system = "urn:oid:2.51.1.3"
 * identifier[GLN].value = "7601000435903"
 * name.family = "Test Arzt Name"
@@ -64,5 +63,4 @@ Alias: $PR-Orderer-C = urn:uuid:de5efc17-0a48-4d5c-836c-b8dba037d6d9
 Instance: PR-Orderer-C
 InstanceOf: ChElmPractitionerRoleOrderer
 Usage: #inline
-* meta.profile = "http://fhir.ch/ig/ch-elm/StructureDefinition/ch-elm-practitionerrole-orderer"
 * practitioner = Reference($Pract-Orderer-C)
