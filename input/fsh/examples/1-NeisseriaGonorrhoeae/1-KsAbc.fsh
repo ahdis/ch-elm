@@ -20,16 +20,9 @@ InstanceOf: ChElmPractitionerOrderer
 Usage: #example
 Title: "1Pract - Monika Giacometti"
 Description: "Example for a CH ELM Practitioner: Orderer"
-* identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000234438"
+* insert Pract-Orderer-Content
 * identifier[ZSR].system = "urn:oid:2.16.756.5.30.1.123.100.2.1.1"
 * identifier[ZSR].value = "Y604801"
-* name.family = "Giacometti"
-* name.given = "Monika"
-* telecom[email].system = #email
-* telecom[email].value = "m.giacometti@ks-abc.ch"
-* telecom[phone].system = #phone
-* telecom[phone].value = "+41 79 111 44 55"
 
 
 
@@ -41,6 +34,3 @@ Title: "1Org - Kantonsspital ABC"
 Description: "Example for a CH ELM Organization: Orderer"
 * extension[department].valueString = "Abteilung 2"
 * insert Org-Hospital-Content
-* address.line.extension[postOfficeBoxNumber].valueString = "18"
-* address.postalCode = "3000"
-* address.city = "Bern"

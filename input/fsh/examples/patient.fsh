@@ -131,18 +131,13 @@ Usage: #inline
 * address.country.extension.valueCoding = urn:iso:std:iso:3166#CH
 
 
-RuleSet: Pat-003-Person
+RuleSet: Pat-Default-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567866"
+* identifier[AHVN13].value = "7561234567897"
 * gender = #male
 * address[home].postalCode = "1227"
 * address[home].city = "Carouge"
 * address[home].state = "GE"
-
-RuleSet: Pat-003-Street
-* address[home].line = "Rue de la république 10"
-* address[home].line.extension[streetName].valueString = "Rue de la république"
-* address[home].line.extension[houseNumber].valueString = "10"
 
 RuleSet: Pat-Default-Name
 * name.family = "Dupont"
@@ -152,18 +147,23 @@ RuleSet: Pat-Default-Telecom
 * telecom.system = #phone
 * telecom.value = "+41 76 222 55 22"
 
+RuleSet: Pat-Default-Street
+* address[home].line = "Rue de la république 10"
+* address[home].line.extension[streetName].valueString = "Rue de la république"
+* address[home].line.extension[houseNumber].valueString = "10"
+
 Alias: $Pat-003 = urn:uuid:77978acf-7563-4875-9b7c-4efcebf6111e
 Instance: Pat-003
 InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont"
 Description: "Example for a CH ELM Patient - full name"
-* insert Pat-003-Person
+* insert Pat-Default-Person
 * insert Pat-Default-Name
 * birthDate = "1981-02-07"
 * insert Pat-Default-Telecom
 * address[home].use = #home
-* insert Pat-003-Street
+* insert Pat-Default-Street
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -173,7 +173,7 @@ InstanceOf: ChElmPatientInitials
 Usage: #example
 Title: "Pat - AD"
 Description: "Example for a CH ELM Patient - initials (Antoine Dupont)"
-* insert Pat-003-Person
+* insert Pat-Default-Person
 * name.family = "D"
 * name.given = "A"
 * birthDate = "1981-02-07"
@@ -186,13 +186,13 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (unknown birthdate)"
 Description: "Example for a CH ELM Patient - unknown birthdate"
-* insert Pat-003-Person
+* insert Pat-Default-Person
 * insert Pat-Default-Name
 * birthDate.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * birthDate.extension[dataabsentreason].valueCode = #unknown
 * insert Pat-Default-Telecom
 * address[home].use = #home
-* insert Pat-003-Street
+* insert Pat-Default-Street
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -201,12 +201,12 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (partial birthdate)"
 Description: "Example for a CH ELM Patient - partial birthdate"
-* insert Pat-003-Person
+* insert Pat-Default-Person
 * insert Pat-Default-Name
 * birthDate = "1981"
 * insert Pat-Default-Telecom
 * address[home].use = #home
-* insert Pat-003-Street
+* insert Pat-Default-Street
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -215,7 +215,7 @@ InstanceOf: ChElmPatient
 Usage: #example
 Title: "Pat - Antoine Dupont (unknown name)"
 Description: "Example for a CH ELM Patient - unknown name"
-* insert Pat-003-Person
+* insert Pat-Default-Person
 * name.family.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.family.extension[dataabsentreason].valueCode = #unknown
 * name.given.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
@@ -223,7 +223,7 @@ Description: "Example for a CH ELM Patient - unknown name"
 * birthDate = "1981-02-07"
 * insert Pat-Default-Telecom
 * address[home].use = #home
-* insert Pat-003-Street
+* insert Pat-Default-Street
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -248,19 +248,6 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
-RuleSet: Pat-Default-Person
-* identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
-* gender = #male
-* address[home].postalCode = "1227"
-* address[home].city = "Carouge"
-* address[home].state = "GE"
-
-RuleSet: Pat-Default-Street
-* address[home].line = "rue de la république 10"
-* address[home].line.extension[streetName].valueString = "rue de la république"
-* address[home].line.extension[houseNumber].valueString = "10"
-
 Alias: $Pat-Default-Initials = urn:uuid:6364a7b1-39f1-4866-8872-4af10abeaba1
 Instance: Pat-Default-Initials
 InstanceOf: ChElmPatientInitials
@@ -283,20 +270,6 @@ Usage: #inline
 * birthDate = "1981-02-07"
 * address[home].use = #home
 * insert Pat-Default-Street
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
-* address[home].country = "CH"
-
-Alias: $Pat-Default-EmergingPathogen = urn:uuid:22baf118-fffd-42d6-a688-2c1eed5bae4f
-Instance: Pat-Default-EmergingPathogen
-InstanceOf: ChElmPatient
-Usage: #inline
-* insert Pat-003-Person
-* insert Pat-Default-Name
-* telecom.system = #phone
-* telecom.value = "41762225522"
-* birthDate = "1981-02-07"
-* address[home].use = #home
-* insert Pat-003-Street
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
@@ -353,22 +326,6 @@ RuleSet: Pat-C-Person
 * address[home].city = "Derendingen"
 * address[home].state = "SO"
 
-RuleSet: Pat-C-Street
-* address[home].line = "Bahnhofstrasse 27"
-
-Alias: $Pat-E = urn:uuid:bcdd7c8f-1f8e-4efa-90c3-e8dff02e6ad0
-Instance: Pat-E
-InstanceOf: ChElmPatient
-Usage: #inline
-* insert Pat-C-Person
-* name.family = "Frimousse"
-* name.given = "Herber"
-* birthDate = "1985-10-17"
-* address[home].use = #home
-* insert Pat-C-Street
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
-* address[home].country = "CH"
-
 Alias: $Pat-C-Initials = urn:uuid:c087e573-4b0e-4d07-a51a-6cd1280fc1c5
 Instance: Pat-C-Initials
 InstanceOf: ChElmPatientInitials
@@ -390,20 +347,7 @@ Usage: #inline
 * name.given = "Frida"
 * birthDate = "1985-10-17"
 * address[home].use = #home
-* insert Pat-C-Street
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
-* address[home].country = "CH"
-
-Alias: $Pat-D = urn:uuid:e61eaeee-4af9-4057-a524-02b3552b2761
-Instance: Pat-D
-InstanceOf: ChElmPatient
-Usage: #inline
-* insert Pat-C-Person
-* name.family = "Meier"
-* name.given = "Donna"
-* birthDate = "1985-10-17"
-* address[home].use = #home
-* insert Pat-C-Street
+* address[home].line = "Bahnhofstrasse 27"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
@@ -411,20 +355,15 @@ Alias: $Pat-UnknownNameBirthDate = urn:uuid:51c8d2d5-baff-40e1-85ae-0f582e5935d3
 Instance: Pat-UnknownNameBirthDate
 InstanceOf: ChElmPatient
 Usage: #inline
-* identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
+* insert Pat-Default-Person
 * name.family.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.family.extension[dataabsentreason].valueCode = #unknown
 * name.given.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.given.extension[dataabsentreason].valueCode = #unknown
-* gender = #female
 * birthDate.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * birthDate.extension[dataabsentreason].valueCode = #unknown
 * address[home].use = #home
 * insert Pat-Default-Street
-* address[home].city = "Carouge"
-* address[home].state = "GE"
-* address[home].postalCode = "1227"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 

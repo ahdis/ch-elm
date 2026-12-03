@@ -8,7 +8,7 @@ Description: "Example Document for Legionella"
 * type = #document
 * timestamp = "2023-09-20T07:35:00+02:00"
 * insert Entry(10Doc-Legionella-Comp)
-* insert Entry(Pat-E)
+* insert Entry(Pat-C)
 * insert Entry(Org-Lab)
 * insert Entry(10Doc-Legionella-Obs)
 * insert Entry(Pract-Orderer)
@@ -27,7 +27,7 @@ Usage: #inline
 * identifier.value = "urn:uuid:1991332d-6012-443f-9690-9291d0b2cb3b"
 * status = #final
 * insert LabReportCompositionType
-* subject = Reference($Pat-E)
+* subject = Reference($Pat-C)
 * date = "2023-09-20T07:35:00+02:00"
 * author = Reference($Org-Lab)
 * title = "Laborbericht vom 20.09.2023"
@@ -42,7 +42,7 @@ Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
 * code = $loinc#32781-7
-* subject = Reference($Pat-E)
+* subject = Reference($Pat-C)
 * effectiveDateTime = "2023-09-20T17:50:00+02:00"
 * performer = Reference($Org-Lab)
 * valueCodeableConcept = $sct#103448007
@@ -54,7 +54,7 @@ Instance: 10Doc-Legionella-Spec
 InstanceOf: ChElmSpecimen
 Usage: #inline
 * type.text = "Material declared by Observation.code or non-mandatory"
-* subject = Reference($Pat-E)
+* subject = Reference($Pat-C)
 * collection.collectedDateTime = "2023-09-18"
 
 Alias: $10Doc-Legionella-SR = urn:uuid:585e3f36-e49e-48a0-b2e1-2982904b3da7
@@ -65,7 +65,7 @@ Usage: #inline
 * status = #completed
 * intent = #order
 * code = $loinc#32781-7
-* subject = Reference($Pat-E)
+* subject = Reference($Pat-C)
 * requester = Reference($PR-Orderer)
 * specimen = Reference($10Doc-Legionella-Spec)
 
@@ -79,7 +79,7 @@ Usage: #inline
 * basedOn = Reference($10Doc-Legionella-SR)
 * status = #final
 * code = $loinc#11502-2 "Laboratory report"
-* subject = Reference($Pat-E)
+* subject = Reference($Pat-C)
 * performer = Reference($Org-Lab)
 * specimen = Reference($10Doc-Legionella-Spec)
 * result = Reference($10Doc-Legionella-Obs)
