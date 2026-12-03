@@ -11,9 +11,9 @@ Description: "Example Document for Creutzfeldt-Jakob disease"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(35Doc-CJD-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(35Doc-CJD-Spec)
 * insert Entry(35Doc-CJD-SR)
 * insert Entry(35Doc-CJD-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#31989-7
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($35Doc-CJD-Spec)
 
 Alias: $35Doc-CJD-DR = urn:uuid:d3ef8358-5837-4b3e-91be-99d5fbb7366b

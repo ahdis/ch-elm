@@ -11,9 +11,9 @@ Description: "Example Document for Bacillus anthracis"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(38Doc-Anthrax-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(38Doc-Anthrax-Spec)
 * insert Entry(38Doc-Anthrax-SR)
 * insert Entry(38Doc-Anthrax-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#31726-3
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($38Doc-Anthrax-Spec)
 
 Alias: $38Doc-Anthrax-DR = urn:uuid:54fd75a8-edec-4b9a-bc6c-0cbb8e0b058c

@@ -14,9 +14,9 @@ Description: "Example document for reporting genotyping analysis (resistance mut
 * insert Entry(63Spec-Genotyping)
 * insert Entry(63SR-Genotyping)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $63Comp-Genotyping = urn:uuid:ac6d58f0-dd92-4061-b900-bb48c279bdea
 Instance: 63Comp-Genotyping
@@ -62,7 +62,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#94053-6 "Mycobacterium tuberculosis complex resistance panel by Molecular genetics method"
 * subject = Reference($Pat-003)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($63Spec-Genotyping)
 
 Alias: $63Spec-Genotyping = urn:uuid:546105f2-e349-4a12-8a71-af11259dd34b

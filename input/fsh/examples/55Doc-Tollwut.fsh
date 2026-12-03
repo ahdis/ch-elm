@@ -11,9 +11,9 @@ Description: "Example Document for Rabies-virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(55Doc-Tollwut-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(55Doc-Tollwut-Spec)
 * insert Entry(55Doc-Tollwut-SR)
 * insert Entry(55Doc-Tollwut-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#70858-6
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($55Doc-Tollwut-Spec)
 
 Alias: $55Doc-Tollwut-DR = urn:uuid:bf31a823-3c05-47f5-affa-ee72305e3991

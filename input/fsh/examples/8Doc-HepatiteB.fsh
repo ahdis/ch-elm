@@ -11,9 +11,9 @@ Description: "Document for Hepatite B"
 * insert Entry(Pat-B)
 * insert Entry(Org-Lab)
 * insert Entry(8Doc-HepatiteB-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(8Doc-HepatiteB-Spec)
 * insert Entry(8Doc-HepatiteB-SR)
 * insert Entry(8Doc-HepatiteB-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#31204-1
 * subject = Reference($Pat-B)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($8Doc-HepatiteB-Spec)
 
 Alias: $8Doc-HepatiteB-DR = urn:uuid:f5fd096b-51ec-4bb9-b7e1-117715d54f48

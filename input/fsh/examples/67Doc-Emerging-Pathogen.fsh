@@ -11,9 +11,9 @@ Description: "Example document for FOPH emerging pathogen reporting"
 * insert Entry(Pat-Default-EmergingPathogen)
 * insert Entry(Org-Lab)
 * insert Entry(67Doc-Emerging-Pathogen-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(67Doc-Emerging-Pathogen-Spec)
 * insert Entry(67Doc-Emerging-Pathogen-SR)
 * insert Entry(67Doc-Emerging-Pathogen-DR)
@@ -65,7 +65,7 @@ Usage: #inline
 * intent = #order
 * code = urn:oid:2.16.756.5.30.1.129.1.5.1#EP-100100-7 "FOPH emerging pathogen placeholder"
 * subject = Reference($Pat-Default-EmergingPathogen)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($67Doc-Emerging-Pathogen-Spec)
 
 Alias: $67Doc-Emerging-Pathogen-DR = urn:uuid:39fa44e2-3513-4c92-8f90-366de026a4a0

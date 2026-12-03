@@ -11,9 +11,9 @@ Description: "Example Document for West-Nile-Fever-virus using an organism-speci
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(57Doc-West-Nile-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(57Doc-West-Nile-Spec)
 * insert Entry(57Doc-West-Nile-SR)
 * insert Entry(57Doc-West-Nile-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#6584-7
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($57Doc-West-Nile-Spec)
 
 Alias: $57Doc-West-Nile-DR = urn:uuid:4e8e4c5f-6074-4caf-ab4d-d70ec31b44c7

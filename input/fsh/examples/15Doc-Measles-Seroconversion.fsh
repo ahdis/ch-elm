@@ -11,9 +11,9 @@ Description: "Example Document Measles Seroconversion"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(15Doc-Measles-Seroconversion-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(15Doc-Measles-Seroconversion-Spec)
 * insert Entry(15Doc-Measles-Seroconversion-SR)
 * insert Entry(15Doc-Measles-Seroconversion-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#44012-3
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($15Doc-Measles-Seroconversion-Spec)
 
 Alias: $15Doc-Measles-Seroconversion-DR = urn:uuid:2b5e9adb-521f-440d-b0b3-e80dd64d2e9f

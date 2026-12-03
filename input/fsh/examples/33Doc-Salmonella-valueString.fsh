@@ -11,9 +11,9 @@ Description: "Example Document for Salmonella reporting a (new) serotype for whi
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(33Doc-Salmonella-valueString-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(33Doc-Salmonella-valueString-Spec)
 * insert Entry(33Doc-Salmonella-valueString-SR)
 * insert Entry(33Doc-Salmonella-valueString-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#56475-7
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($33Doc-Salmonella-valueString-Spec)
 
 Alias: $33Doc-Salmonella-valueString-DR = urn:uuid:d3ae1b83-a74d-4646-b8dd-e317e9fc12c4

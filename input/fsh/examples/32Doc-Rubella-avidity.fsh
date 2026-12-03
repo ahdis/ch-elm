@@ -11,9 +11,9 @@ Description: "Example Document for reporting a rubella avidity"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(32Doc-Rubella-avidity-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(32Doc-Rubella-avidity-Spec)
 * insert Entry(32Doc-Rubella-avidity-SR)
 * insert Entry(32Doc-Rubella-avidity-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#52986-7
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($32Doc-Rubella-avidity-Spec)
 
 Alias: $32Doc-Rubella-avidity-DR = urn:uuid:9ffb0e8e-3b53-4367-bdb2-831543405a8c

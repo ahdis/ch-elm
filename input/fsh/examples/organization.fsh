@@ -86,3 +86,52 @@ Usage: #inline
 * identifier[GLN].system = "urn:oid:2.51.1.3"
 * identifier[GLN].value = "7601002331470"
 * name = "SanLab"
+
+RuleSet: Org-Practice-Content
+* name = "Praxis Dr. Hauser"
+* identifier[BER].system = "urn:oid:2.16.756.5.45"
+* identifier[BER].value = "A74966168"
+* address.line = "Hauptstrasse 10"
+* address.line.extension[streetName].valueString = "Hauptstrasse"
+* address.line.extension[houseNumber].valueString = "10"
+* address.city = "Solothurn"
+* address.postalCode = "4500"
+
+Alias: $Org-Practice = urn:uuid:cf67b8f0-48e3-4f36-b787-762e31adf5f7
+Instance: Org-Practice
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* insert Org-Practice-Content
+
+Instance: Org-Practice-Standalone
+InstanceOf: ChElmOrganizationOrderer
+Usage: #example
+Title: "Org - Praxis Dr. Hauser"
+Description: "Example for a CH ELM Organization: Orderer"
+* id = "Org-PeterHauser"
+* insert Org-Practice-Content
+
+RuleSet: Org-Hospital-B-Department-Content
+* extension[department].valueString = "Médecine interne"
+* name = "Hôpital régional soleil"
+* identifier[BER].system = "urn:oid:2.16.756.5.45"
+* identifier[BER].value = "A99086638"
+* address.line = "Rue des alpes 35"
+* address.line.extension[streetName].valueString = "Rue des alpes"
+* address.line.extension[houseNumber].valueString = "35"
+* address.city = "Genève"
+* address.postalCode = "1202"
+
+Alias: $Org-Hospital-B-Department = urn:uuid:cd8cc21b-1d06-406e-af73-cf70a81c8316
+Instance: Org-Hospital-B-Department
+InstanceOf: ChElmOrganizationOrderer
+Usage: #inline
+* insert Org-Hospital-B-Department-Content
+
+Instance: Org-Hospital-B-Department-Standalone
+InstanceOf: ChElmOrganizationOrderer
+Usage: #example
+Title: "Org - Hôpital régional soleil"
+Description: "Example for a CH ELM Organization: Orderer"
+* id = "Org-JeanneMoreau"
+* insert Org-Hospital-B-Department-Content

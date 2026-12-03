@@ -11,9 +11,9 @@ Description: "Example Document for Hepatite A"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(26Doc-HepatiteA-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(26Doc-HepatiteA-Spec)
 * insert Entry(26Doc-HepatiteA-SR)
 * insert Entry(26Doc-HepatiteA-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#22314-9
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($26Doc-HepatiteA-Spec)
 
 Alias: $26Doc-HepatiteA-DR = urn:uuid:284c6e41-dcc6-421c-8c19-3ad6ac0ab8a1

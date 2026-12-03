@@ -11,9 +11,9 @@ Description: "Example Document for Zika"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(37Doc-Zika-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(37Doc-Zika-Spec)
 * insert Entry(37Doc-Zika-SR)
 * insert Entry(37Doc-Zika-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#82731-1
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($37Doc-Zika-Spec)
 
 Alias: $37Doc-Zika-DR = urn:uuid:23c2bda2-ea60-400d-86af-6471e8fd4926

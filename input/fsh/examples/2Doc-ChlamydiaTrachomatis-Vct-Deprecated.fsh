@@ -14,9 +14,9 @@ Description: "Laboratory Report collection material in addition to the leading L
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec)
 * insert Entry(2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR)
 * insert Entry(Org-Lab)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp = urn:uuid:cda17e9e-051f-47ac-be52-131b5bd51e41
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Comp
@@ -95,7 +95,7 @@ Usage: #inline
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
 * subject = Reference($Pat-VCT-Deprecated-B)
 * subject.type = "Patient"
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * requester.type = "PractitionerRole"
 * specimen = Reference($2Doc-ChlamydiaTrachomatis-Vct-Deprecated-Spec)
 * specimen.type = "Specimen"

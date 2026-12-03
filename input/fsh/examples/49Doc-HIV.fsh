@@ -11,9 +11,9 @@ Description: "Example Document for HIV"
 * insert Entry(Pat-HIV-H5)
 * insert Entry(Org-Lab)
 * insert Entry(49Doc-HIV-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(49Doc-HIV-Spec)
 * insert Entry(49Doc-HIV-SR)
 * insert Entry(49Doc-HIV-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#89293008
 * subject = Reference($Pat-HIV-H5)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($49Doc-HIV-Spec)
 
 Alias: $49Doc-HIV-DR = urn:uuid:72918e42-02d9-4043-a2f0-0a66eabe90dc

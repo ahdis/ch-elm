@@ -11,9 +11,9 @@ Description: "Laboratory Report where patient name and birthdate are unknown"
 * insert Entry(Pat-UnknownNameBirthDate)
 * insert Entry(Org-Lab)
 * insert Entry(UnknownPatientNameBirthDate-Obs)
-* insert Entry(Pract-JeanneMoreau)
+* insert Entry(Pract-Orderer-Hospital-B)
 * insert Entry(Org-Hospital-B)
-* insert Entry(PR-JeanneMoreau-Hospital-B)
+* insert Entry(PR-Orderer-Hospital-B)
 * insert Entry(UnknownPatientNameBirthDate-Spec)
 * insert Entry(UnknownPatientNameBirthDate-SR)
 * insert Entry(UnknownPatientNameBirthDate-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#6811-4
 * subject = Reference($Pat-UnknownNameBirthDate)
-* requester = Reference($PR-JeanneMoreau-Hospital-B)
+* requester = Reference($PR-Orderer-Hospital-B)
 * specimen = Reference($UnknownPatientNameBirthDate-Spec)
 
 Alias: $UnknownPatientNameBirthDate-DR = urn:uuid:751788f0-22fb-4e61-a363-5ef662b4547f

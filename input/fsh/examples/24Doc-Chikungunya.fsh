@@ -11,9 +11,9 @@ Description: "Example Document for Chikungunya fever"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(24Doc-Chikungunya-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(24Doc-Chikungunya-Spec)
 * insert Entry(24Doc-Chikungunya-SR)
 * insert Entry(24Doc-Chikungunya-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#86515-4
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($24Doc-Chikungunya-Spec)
 
 Alias: $24Doc-Chikungunya-DR = urn:uuid:6a89b39a-6e01-4733-9cec-a91771224803

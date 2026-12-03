@@ -11,9 +11,9 @@ Description: "Example Document for Salmonella paratyphi"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(36Doc-Salmonella-paratyphi-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(36Doc-Salmonella-paratyphi-Spec)
 * insert Entry(36Doc-Salmonella-paratyphi-SR)
 * insert Entry(36Doc-Salmonella-paratyphi-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#82301-3
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($36Doc-Salmonella-paratyphi-Spec)
 
 Alias: $36Doc-Salmonella-paratyphi-DR = urn:uuid:68fa50ca-d060-4e19-8d58-372de2903c1b

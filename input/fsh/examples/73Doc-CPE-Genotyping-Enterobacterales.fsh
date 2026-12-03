@@ -14,9 +14,9 @@ Description: "Example for a CH ELM Document: CPE Genotyping with the leading cod
 * insert Entry(73Spec-Genotyping-Enterobacterales)
 * insert Entry(73SR-Genotyping-Enterobacterales)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $73Pat = urn:uuid:1a06d878-a5e5-4e91-a589-e651c7db7875
 Instance: 73Pat
@@ -84,7 +84,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#51281000087103 "Carbapenemase-producing Enterobacterales"
 * subject = Reference($73Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($73Spec-Genotyping-Enterobacterales)
 
 Alias: $73Spec-Genotyping-Enterobacterales = urn:uuid:b044d229-7903-4325-8a2e-002f96c00a40

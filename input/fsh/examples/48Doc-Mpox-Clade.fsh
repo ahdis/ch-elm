@@ -11,9 +11,9 @@ Description: "Example Document for Mpox Clade"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(48Doc-Mpox-Clade-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(48Doc-Mpox-Clade-Spec)
 * insert Entry(48Doc-Mpox-Clade-SR)
 * insert Entry(48Doc-Mpox-Clade-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#101003-2
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($48Doc-Mpox-Clade-Spec)
 
 Alias: $48Doc-Mpox-Clade-DR = urn:uuid:f9fe458b-b4fd-4953-92ef-492cb19c4488

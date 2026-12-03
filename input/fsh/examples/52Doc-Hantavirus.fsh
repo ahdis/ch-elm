@@ -11,9 +11,9 @@ Description: "Example Document for Hanta-virus"
 * insert Entry(Pat-Default-Initials)
 * insert Entry(Org-Lab)
 * insert Entry(52Doc-Hantavirus-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(52Doc-Hantavirus-Spec)
 * insert Entry(52Doc-Hantavirus-SR)
 * insert Entry(52Doc-Hantavirus-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#86520-4
 * subject = Reference($Pat-Default-Initials)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($52Doc-Hantavirus-Spec)
 
 Alias: $52Doc-Hantavirus-DR = urn:uuid:35038f04-4886-4ef7-bae4-344f7c761941

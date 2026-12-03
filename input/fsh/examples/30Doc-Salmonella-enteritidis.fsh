@@ -11,9 +11,9 @@ Description: "Example Document for Salmonella enteritidis"
 * insert Entry(Pat-Default-Phone)
 * insert Entry(Org-Lab)
 * insert Entry(30Doc-Salmonella-enteritidis-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(30Doc-Salmonella-enteritidis-Spec)
 * insert Entry(30Doc-Salmonella-enteritidis-SR)
 * insert Entry(30Doc-Salmonella-enteritidis-DR)
@@ -65,7 +65,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#49612-5
 * subject = Reference($Pat-Default-Phone)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($30Doc-Salmonella-enteritidis-Spec)
 
 Alias: $30Doc-Salmonella-enteritidis-DR = urn:uuid:ec68430c-c604-44ae-ad36-5034a0d452fd

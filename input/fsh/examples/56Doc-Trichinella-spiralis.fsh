@@ -11,9 +11,9 @@ Description: "Example Document for Trichinella"
 * insert Entry(Pat-Default-Initials)
 * insert Entry(Org-Lab)
 * insert Entry(56Doc-Trichinella-spiralis-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(56Doc-Trichinella-spiralis-Spec)
 * insert Entry(56Doc-Trichinella-spiralis-SR)
 * insert Entry(56Doc-Trichinella-spiralis-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#23499-7
 * subject = Reference($Pat-Default-Initials)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($56Doc-Trichinella-spiralis-Spec)
 
 Alias: $56Doc-Trichinella-spiralis-DR = urn:uuid:156e37d2-43fd-4bd9-b596-ff9856ea0360

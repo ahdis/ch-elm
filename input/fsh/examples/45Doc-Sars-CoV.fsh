@@ -11,9 +11,9 @@ Description: "Example Document for Sars coronavirus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(45Doc-Sars-CoV-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(45Doc-Sars-CoV-Spec)
 * insert Entry(45Doc-Sars-CoV-SR)
 * insert Entry(45Doc-Sars-CoV-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#41458-1
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($45Doc-Sars-CoV-Spec)
 
 Alias: $45Doc-Sars-CoV-DR = urn:uuid:f9cb7ba8-e086-413e-a0c3-0021e37244ae

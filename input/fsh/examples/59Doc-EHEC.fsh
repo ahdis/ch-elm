@@ -11,9 +11,9 @@ Description: "Example Document for reporting EHEC toxin"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(59Doc-EHEC-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(59Doc-EHEC-Spec)
 * insert Entry(59Doc-EHEC-SR)
 * insert Entry(59Doc-EHEC-DR)
@@ -65,7 +65,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#51940-5
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($59Doc-EHEC-Spec)
 
 Alias: $59Doc-EHEC-DR = urn:uuid:b70be0be-bc53-4775-aa0b-efff2c466cb5

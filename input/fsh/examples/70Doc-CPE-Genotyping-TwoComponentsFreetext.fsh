@@ -14,9 +14,9 @@ Description: "Example for a CH ELM Document: CPE Genotyping with leading code, 1
 * insert Entry(70Spec-Genotyping-Freetext)
 * insert Entry(70SR-Genotyping-Freetext)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $70Comp-Genotyping-Freetext = urn:uuid:affcb40b-33dc-494a-8584-e5c7289461d5
 Instance: 70Comp-Genotyping-Freetext
@@ -62,7 +62,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#737528008 "Carbapenemase-producing Escherichia coli (organism)"
 * subject = Reference($68Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($70Spec-Genotyping-Freetext)
 
 Alias: $70Spec-Genotyping-Freetext = urn:uuid:26188060-e4ac-4f51-b03c-a8f151226065

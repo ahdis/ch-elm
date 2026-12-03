@@ -11,9 +11,9 @@ Description: "Example Document Dengue with high IgG Ab-Titer"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(16Doc-Dengue-Titer-Obs)
-* insert Entry(Pract-JeanneMoreau)
+* insert Entry(Pract-Orderer-Hospital-B)
 * insert Entry(Org-Hospital-B)
-* insert Entry(PR-JeanneMoreau-Hospital-B)
+* insert Entry(PR-Orderer-Hospital-B)
 * insert Entry(16Doc-Dengue-Titer-Spec)
 * insert Entry(16Doc-Dengue-Titer-SR)
 * insert Entry(16Doc-Dengue-Titer-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#6811-4
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-JeanneMoreau-Hospital-B)
+* requester = Reference($PR-Orderer-Hospital-B)
 * specimen = Reference($16Doc-Dengue-Titer-Spec)
 
 Alias: $16Doc-Dengue-Titer-DR = urn:uuid:193e382c-db95-4b56-9373-5250ef8f4dc6

@@ -11,9 +11,9 @@ Description: "Example document for reporting mycobacterium culture"
 * insert Entry(Pat-006)
 * insert Entry(Org-Lab)
 * insert Entry(65Doc-Tuberculosis-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(65Doc-Tuberculosis-Spec)
 * insert Entry(65Doc-Tuberculosis-SR)
 * insert Entry(65Doc-Tuberculosis-DR)
@@ -65,7 +65,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#9823-6
 * subject = Reference($Pat-006)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($65Doc-Tuberculosis-Spec)
 
 Alias: $65Doc-Tuberculosis-DR = urn:uuid:330f2b77-2786-45d0-b6b0-f204d64c776e

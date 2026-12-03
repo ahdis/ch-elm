@@ -14,9 +14,9 @@ Description: "Example for a CH ELM Document: CPE Genotyping with leading code, 2
 * insert Entry(69Spec-Genotyping-TwoComponents)
 * insert Entry(69SR-Genotyping-TwoComponents)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $69Comp-Genotyping-TwoComponents = urn:uuid:3d8469f3-f1d3-4c20-b051-da9ed03a3423
 Instance: 69Comp-Genotyping-TwoComponents
@@ -62,7 +62,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#737528008 "Carbapenemase-producing Escherichia coli (organism)"
 * subject = Reference($68Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($69Spec-Genotyping-TwoComponents)
 
 Alias: $69Spec-Genotyping-TwoComponents = urn:uuid:8659a284-1ab4-4998-8aef-618e2776bef5

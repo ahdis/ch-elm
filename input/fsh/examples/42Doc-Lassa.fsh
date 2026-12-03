@@ -11,9 +11,9 @@ Description: "Example Document for Lassa virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(42Doc-Lassa-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(42Doc-Lassa-Spec)
 * insert Entry(42Doc-Lassa-SR)
 * insert Entry(42Doc-Lassa-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#97646-4
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($42Doc-Lassa-Spec)
 
 Alias: $42Doc-Lassa-DR = urn:uuid:fcd23698-f29d-492b-892c-afa34e74905b

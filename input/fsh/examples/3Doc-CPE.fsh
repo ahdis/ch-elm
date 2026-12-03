@@ -11,9 +11,9 @@ Description: "Example Document for reporting Carbapenemase-producing Enterobacte
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(3Doc-CPE-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(3Doc-CPE-Spec)
 * insert Entry(3Doc-CPE-SR)
 * insert Entry(3Doc-CPE-DR)
@@ -65,7 +65,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#734351004
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($3Doc-CPE-Spec)
 
 Alias: $3Doc-CPE-DR = urn:uuid:396c8c64-5557-43d2-8765-ab6bab09cb16

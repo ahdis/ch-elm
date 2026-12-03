@@ -11,9 +11,9 @@ Description: "Example Document for reporting titer ratio"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(58Doc-Coxiella-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(58Doc-Coxiella-Spec)
 * insert Entry(58Doc-Coxiella-SR)
 * insert Entry(58Doc-Coxiella-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#9709-7
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($58Doc-Coxiella-Spec)
 
 Alias: $58Doc-Coxiella-DR = urn:uuid:43533a85-803a-4b4f-9698-439dd5cf5485

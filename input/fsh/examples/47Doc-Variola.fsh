@@ -11,9 +11,9 @@ Description: "Example Document for Variola"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(47Doc-Variola-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(47Doc-Variola-Spec)
 * insert Entry(47Doc-Variola-SR)
 * insert Entry(47Doc-Variola-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#41856-6
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($47Doc-Variola-Spec)
 
 Alias: $47Doc-Variola-DR = urn:uuid:03f3bed9-709f-4279-9953-3e5470c83cc3

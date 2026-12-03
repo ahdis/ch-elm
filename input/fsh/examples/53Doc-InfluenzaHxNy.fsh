@@ -11,9 +11,9 @@ Description: "Example Document for Influenza A virus reporting a specific subtyp
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(53Doc-InfluenzaHxNy-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(53Doc-InfluenzaHxNy-Spec)
 * insert Entry(53Doc-InfluenzaHxNy-SR)
 * insert Entry(53Doc-InfluenzaHxNy-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#59423-4
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($53Doc-InfluenzaHxNy-Spec)
 
 Alias: $53Doc-InfluenzaHxNy-DR = urn:uuid:8242cb53-3ab4-4ec2-9861-5bf37b3ea0a5

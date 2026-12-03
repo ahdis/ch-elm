@@ -11,9 +11,9 @@ Description: "Example Document for Hepatite C"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(9Doc-HepatiteC-Obs)
-* insert Entry(Pract-JeanneMoreau)
+* insert Entry(Pract-Orderer-Hospital-B)
 * insert Entry(Org-Hospital-B)
-* insert Entry(PR-JeanneMoreau-Hospital-B)
+* insert Entry(PR-Orderer-Hospital-B)
 * insert Entry(9Doc-HepatiteC-Spec)
 * insert Entry(9Doc-HepatiteC-SR)
 * insert Entry(9Doc-HepatiteC-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#5199-5
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-JeanneMoreau-Hospital-B)
+* requester = Reference($PR-Orderer-Hospital-B)
 * specimen = Reference($9Doc-HepatiteC-Spec)
 
 Alias: $9Doc-HepatiteC-DR = urn:uuid:700c06e2-d701-4e4b-8bbd-f4797a98be62

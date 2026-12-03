@@ -11,9 +11,9 @@ Description: "Example Document for Rubella"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(29Doc-Rubella-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(29Doc-Rubella-Spec)
 * insert Entry(29Doc-Rubella-SR)
 * insert Entry(29Doc-Rubella-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#20458-6
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($29Doc-Rubella-Spec)
 
 Alias: $29Doc-Rubella-DR = urn:uuid:e8f3b326-16c0-4c89-a9a6-4d7be7ad3aad

@@ -14,9 +14,9 @@ Description: "Example document for reporting microbial susceptibility panels (an
 * insert Entry(61Spec-Susceptibility)
 * insert Entry(61SR-Susceptibility)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $61Comp-Susceptibility = urn:uuid:41ce0a71-7bb5-4547-99e6-56c5c30941eb
 Instance: 61Comp-Susceptibility
@@ -62,7 +62,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#29579-0 "Mycobacterial susceptibility panel by Method for Slow-growing mycobacteria"
 * subject = Reference($Pat-003)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($61Spec-Susceptibility)
 
 Alias: $61Spec-Susceptibility = urn:uuid:d6688b8d-fe1c-4e47-bab6-4f6022184386

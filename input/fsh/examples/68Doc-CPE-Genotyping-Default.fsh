@@ -14,9 +14,9 @@ Description: "Example for a CH ELM Document: CPE Genotyping with leading code, n
 * insert Entry(68Spec-Genotyping-Default)
 * insert Entry(68SR-Genotyping-Default)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $68Pat = urn:uuid:217a8c2a-d6d2-43d3-b066-91d857d95a33
 Instance: 68Pat
@@ -84,7 +84,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#737528008 "Carbapenemase-producing Escherichia coli (organism)"
 * subject = Reference($68Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($68Spec-Genotyping-Default)
 
 Alias: $68Spec-Genotyping-Default = urn:uuid:9569f9bb-8d6d-4f66-8d0a-c8ebb7353936

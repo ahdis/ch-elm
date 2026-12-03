@@ -11,9 +11,9 @@ Description: "Example Document for Clostridium botulinum"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(39Doc-Botulims-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(39Doc-Botulims-Spec)
 * insert Entry(39Doc-Botulims-SR)
 * insert Entry(39Doc-Botulims-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#33696-6
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($39Doc-Botulims-Spec)
 
 Alias: $39Doc-Botulims-DR = urn:uuid:6cab76ab-18ba-4615-a6e4-d5d8b48874b2

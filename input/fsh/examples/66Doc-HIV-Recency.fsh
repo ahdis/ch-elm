@@ -14,9 +14,9 @@ Description: "Example document for HIV Recency"
 * insert Entry(66Spec-HivRecency)
 * insert Entry(66SR-HivRecency)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $66Pat = urn:uuid:64ab24ae-6919-4393-9614-e476421cb240
 Instance: 66Pat
@@ -83,7 +83,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#77685-6 "HIV 1 and 2 IgG Ab [Identifier] in Serum or Plasma by Immunoblot"
 * subject = Reference($66Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($66Spec-HivRecency)
 
 Alias: $66Spec-HivRecency = urn:uuid:73eb6963-a3c8-48c6-b937-3939a9a09005

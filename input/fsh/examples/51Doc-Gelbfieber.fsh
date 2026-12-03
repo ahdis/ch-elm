@@ -11,9 +11,9 @@ Description: "Example Document for Yellow fever-virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(51Doc-Gelbfieber-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(51Doc-Gelbfieber-Spec)
 * insert Entry(51Doc-Gelbfieber-SR)
 * insert Entry(51Doc-Gelbfieber-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#41216-3
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($51Doc-Gelbfieber-Spec)
 
 Alias: $51Doc-Gelbfieber-DR = urn:uuid:5996bea7-f349-4847-99aa-5d4dd6821fe6

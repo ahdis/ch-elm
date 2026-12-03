@@ -11,9 +11,9 @@ Description: "Example Document for Yersinia pestis"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(46Doc-Yersinia-pestis-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(46Doc-Yersinia-pestis-Spec)
 * insert Entry(46Doc-Yersinia-pestis-SR)
 * insert Entry(46Doc-Yersinia-pestis-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#33685-9
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($46Doc-Yersinia-pestis-Spec)
 
 Alias: $46Doc-Yersinia-pestis-DR = urn:uuid:82c85952-1ae3-4fba-9898-7b847774df32

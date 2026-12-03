@@ -14,9 +14,9 @@ Description: "Example for a CH ELM Document: negative CPE result with the leadin
 * insert Entry(74Spec-Negative-Enterobacterales)
 * insert Entry(74SR-Negative-Enterobacterales)
 * insert Entry(1Org-Labor)
-* insert Entry(PR-PeterHauser)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
+* insert Entry(PR-Orderer-Practice)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
 
 Alias: $74Pat = urn:uuid:bff5ff39-38a4-44ba-b511-41e46b202eda
 Instance: 74Pat
@@ -84,7 +84,7 @@ Usage: #inline
 * intent = #order
 * code = $sct#51281000087103 "Carbapenemase-producing Enterobacterales"
 * subject = Reference($74Pat)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($74Spec-Negative-Enterobacterales)
 
 Alias: $74Spec-Negative-Enterobacterales = urn:uuid:a66595c0-f795-4f67-9d49-7fb57e45d977

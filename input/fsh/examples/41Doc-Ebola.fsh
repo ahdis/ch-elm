@@ -11,9 +11,9 @@ Description: "Example Document for Ebola virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(41Doc-Ebola-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(41Doc-Ebola-Spec)
 * insert Entry(41Doc-Ebola-SR)
 * insert Entry(41Doc-Ebola-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#86518-8
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($41Doc-Ebola-Spec)
 
 Alias: $41Doc-Ebola-DR = urn:uuid:0dc0f3ce-2436-4e42-b1a7-e3ea710739a5

@@ -11,9 +11,9 @@ Description: "Example Document for Listeria monocytogenes"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(28Doc-Listeria-monocytogenes-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(28Doc-Listeria-monocytogenes-Spec)
 * insert Entry(28Doc-Listeria-monocytogenes-SR)
 * insert Entry(28Doc-Listeria-monocytogenes-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#82184-3
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($28Doc-Listeria-monocytogenes-Spec)
 
 Alias: $28Doc-Listeria-monocytogenes-DR = urn:uuid:6f532785-1e18-4c41-ab62-02539f192259

@@ -11,9 +11,9 @@ Description: "Example Document for Marburg virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(43Doc-Marburg-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(43Doc-Marburg-Spec)
 * insert Entry(43Doc-Marburg-SR)
 * insert Entry(43Doc-Marburg-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#86574-1
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($43Doc-Marburg-Spec)
 
 Alias: $43Doc-Marburg-DR = urn:uuid:3e645270-0626-4468-8721-084a935ccbdd

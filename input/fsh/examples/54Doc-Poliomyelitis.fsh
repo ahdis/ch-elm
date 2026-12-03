@@ -11,9 +11,9 @@ Description: "Example Document for Polio"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(54Doc-Poliomyelitis-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(54Doc-Poliomyelitis-Spec)
 * insert Entry(54Doc-Poliomyelitis-SR)
 * insert Entry(54Doc-Poliomyelitis-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#73907-8
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($54Doc-Poliomyelitis-Spec)
 
 Alias: $54Doc-Poliomyelitis-DR = urn:uuid:c0fdffc7-f4b1-44c6-8d34-a25cb80a2ecf

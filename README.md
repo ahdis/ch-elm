@@ -33,7 +33,7 @@ Files where only the version date changed are skipped, `--all` rewrites them any
 
 ## Examples
 
-The example document Bundles of the IG are FSH instances in [`input/fsh/examples/`](input/fsh/examples/). Patients, organizations, practitioners and practitioner roles used by several Bundles are in [`patient.fsh`](input/fsh/examples/patient.fsh), [`organization.fsh`](input/fsh/examples/organization.fsh) and [`practitioner.fsh`](input/fsh/examples/practitioner.fsh) in the same folder. They are named by their role, not by the person or organization, e.g. `Pat-Default`, `Org-Lab` or `PR-Orderer`, so their data can be replaced without touching the Bundles that use them.
+The example document Bundles of the IG are FSH instances in [`input/fsh/examples/`](input/fsh/examples/). Patients, organizations, practitioners and practitioner roles used by several Bundles are in [`patient.fsh`](input/fsh/examples/patient.fsh), [`organization.fsh`](input/fsh/examples/organization.fsh) and [`practitioner.fsh`](input/fsh/examples/practitioner.fsh) in the same folder. They are named by their role, not by the person or organization, e.g. `Pat-Default`, `Org-Lab` or `PR-Orderer`, so their data can be replaced without touching the Bundles that use them. Where a shared instance also has its own example page, its `-Standalone` instance keeps the id of that page, e.g. `Pract-Orderer-Practice-Standalone` has the id `Pract-PeterHauser`.
 
 ### New example
 

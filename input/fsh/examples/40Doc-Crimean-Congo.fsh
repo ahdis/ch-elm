@@ -11,9 +11,9 @@ Description: "Example Document for Crimean-congo virus"
 * insert Entry(Pat-Default)
 * insert Entry(Org-Lab)
 * insert Entry(40Doc-Crimean-Congo-Obs)
-* insert Entry(Pract-PeterHauser)
-* insert Entry(Org-PeterHauser)
-* insert Entry(PR-PeterHauser)
+* insert Entry(Pract-Orderer-Practice)
+* insert Entry(Org-Practice)
+* insert Entry(PR-Orderer-Practice)
 * insert Entry(40Doc-Crimean-Congo-Spec)
 * insert Entry(40Doc-Crimean-Congo-SR)
 * insert Entry(40Doc-Crimean-Congo-DR)
@@ -66,7 +66,7 @@ Usage: #inline
 * intent = #order
 * code = $loinc#88192-0
 * subject = Reference($Pat-Default)
-* requester = Reference($PR-PeterHauser)
+* requester = Reference($PR-Orderer-Practice)
 * specimen = Reference($40Doc-Crimean-Congo-Spec)
 
 Alias: $40Doc-Crimean-Congo-DR = urn:uuid:e644ab99-d7e8-4f27-95a0-3a5112408b29
