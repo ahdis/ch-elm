@@ -1,3 +1,4 @@
+Alias: $Pat-001 = urn:uuid:741eedc1-e600-4410-bff9-95e45804880c
 Instance: Pat-001
 InstanceOf: ChElmPatient
 Usage: #example

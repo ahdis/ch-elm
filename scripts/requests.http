@@ -1,0 +1,96 @@
+# Requests against the FOPH ELM server and a public matchbox, for httpYac
+# (VS Code extension anweber.vscode-httpyac, or npx httpyac).
+#
+# The bodies are the IG examples in fsh-generated/resources. Generate them in
+# the repository root with:
+#   npx -y fsh-sushi .
+#
+# The FOPH server needs the client certificate (see scripts/updateterminology.sh
+# for how to extract it from the .p12 file). Configure it in a .httpyac.json in
+# the repository root, which is not committed:
+#   {
+#     "clientCertificates": {
+#       "ws.infreport-a.bag.admin.ch": {
+#         "cert": "/path/to/client.cer",
+#         "key": "/path/to/client.key"
+#       }
+#     }
+#   }
+
+@base = https://ws.infreport-a.bag.admin.ch/ch-elm/v1/fhir
+@matchbox = https://test.ahdis.ch/matchboxv3/fhir
+@sd = http://fhir.ch/ig/ch-elm/StructureDefinition
+
+### CapabilityStatement
+GET {{base}}/metadata
+Accept: application/fhir+json
+
+### Validate a DocumentReference without submitting it
+POST {{base}}/DocumentReference/$validate
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/DocumentReference-2-DocumentReferenceStrict.json
+
+### Validate against the non-strict profiles
+POST {{base}}/DocumentReference/$validate?_strict=false
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/DocumentReference-2-DocumentReference.json
+
+### Validate a document Bundle
+POST {{base}}/Bundle/$validate
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/Bundle-2Doc-ChlamydiaTrachomatis.json
+
+### Validate a document Bundle without anonymizing the patient first
+POST {{base}}/Bundle/$validate?_validatorAnonymizePatientPriorToValidation=false
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/Bundle-2Doc-ChlamydiaTrachomatis.json
+
+### Submit a report
+# @name submit
+POST {{base}}/DocumentReference
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/DocumentReference-2-DocumentReferenceStrict.json
+
+### Processing state of the submitted report
+GET {{base}}/DocumentReference/{{submit.id}}
+Accept: application/fhir+json
+
+### Failed reports since a date
+GET {{base}}/DocumentReference?_lastUpdated=gt2026-01-01&elm-status=failed&_sort=-_lastUpdated
+Accept: application/fhir+json
+
+### Report by identifier
+GET {{base}}/DocumentReference?identifier=urn:uuid:1301332d-6012-443f-9690-929132b2e155
+Accept: application/fhir+json
+
+### Terminology: ValueSets on the server (scripts/updateterminology.sh downloads them)
+GET {{base}}/ValueSet?_count=100&_summary=true
+Accept: application/fhir+json
+
+### Terminology: a ValueSet as it will be on a date
+GET {{base}}/ValueSet?url=http://fhir.ch/ig/ch-elm/ValueSet/ch-elm-results-laboratory-observation|2027-01-01
+Accept: application/fhir+json
+
+### Public matchbox, no certificate needed
+POST {{matchbox}}/$validate?profile={{sd}}/PublishDocumentReferenceStrict
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/DocumentReference-2-DocumentReferenceStrict.json
+
+### Public matchbox, document Bundle
+POST {{matchbox}}/$validate?profile={{sd}}/ch-elm-document-strict
+Content-Type: application/fhir+json
+Accept: application/fhir+json
+
+< ../fsh-generated/resources/Bundle-2Doc-ChlamydiaTrachomatis.json

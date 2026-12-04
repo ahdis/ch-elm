@@ -1,0 +1,85 @@
+Instance: 10Doc-Legionella
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "10Doc - Legionella"
+Description: "Example Document for Legionella"
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:1991332d-6012-443f-9690-9291d0b2cb3b"
+* type = #document
+* timestamp = "2023-09-20T07:35:00+02:00"
+* insert Entry(10Doc-Legionella-Comp)
+* insert Entry(Pat-C)
+* insert Entry(Org-Lab)
+* insert Entry(10Doc-Legionella-Obs)
+* insert Entry(Pract-Orderer)
+* insert Entry(Org-Hospital)
+* insert Entry(PR-Orderer)
+* insert Entry(10Doc-Legionella-Spec)
+* insert Entry(10Doc-Legionella-SR)
+* insert Entry(10Doc-Legionella-DR)
+
+Alias: $10Doc-Legionella-Comp = urn:uuid:59176e81-70f9-4740-bb07-45ccfab59a04
+Instance: 10Doc-Legionella-Comp
+InstanceOf: ChElmComposition
+Usage: #inline
+* language = #de-CH
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:1991332d-6012-443f-9690-9291d0b2cb3b"
+* status = #final
+* insert LabReportCompositionType
+* subject = Reference($Pat-C)
+* date = "2023-09-20T07:35:00+02:00"
+* author = Reference($Org-Lab)
+* title = "Laborbericht vom 20.09.2023"
+* section[lab-no-subsections].title = "Analyseergebnisse der mikrobiologischen Untersuchung"
+* section[lab-no-subsections].code = $loinc#18725-2 "Microbiology studies (set)"
+* section[lab-no-subsections].entry = Reference($10Doc-Legionella-Obs)
+
+Alias: $10Doc-Legionella-Obs = urn:uuid:b5714e91-baad-4e65-b44d-455bbf889c19
+Instance: 10Doc-Legionella-Obs
+InstanceOf: ChElmObservationResultsLaboratory
+Usage: #inline
+* status = #final
+* category[laboratory] = $observation-category#laboratory "Laboratory"
+* code = $loinc#32781-7
+* subject = Reference($Pat-C)
+* effectiveDateTime = "2023-09-20T17:50:00+02:00"
+* performer = Reference($Org-Lab)
+* valueCodeableConcept = $sct#103448007
+* interpretation = $v3-ObservationInterpretation#POS "Positive"
+* specimen = Reference($10Doc-Legionella-Spec)
+
+Alias: $10Doc-Legionella-Spec = urn:uuid:97a83ce7-658b-4908-b97a-82977f16c1b2
+Instance: 10Doc-Legionella-Spec
+InstanceOf: ChElmSpecimen
+Usage: #inline
+* type.text = "Material declared by Observation.code or non-mandatory"
+* subject = Reference($Pat-C)
+* collection.collectedDateTime = "2023-09-18"
+
+Alias: $10Doc-Legionella-SR = urn:uuid:585e3f36-e49e-48a0-b2e1-2982904b3da7
+Instance: 10Doc-Legionella-SR
+InstanceOf: ChElmServiceRequestLaboratoryOrder
+Usage: #inline
+* identifier.value = "26955847714"
+* status = #completed
+* intent = #order
+* code = $loinc#32781-7
+* subject = Reference($Pat-C)
+* requester = Reference($PR-Orderer)
+* specimen = Reference($10Doc-Legionella-Spec)
+
+Alias: $10Doc-Legionella-DR = urn:uuid:c9146147-ca00-402b-a1eb-a0c3f6b05077
+Instance: 10Doc-Legionella-DR
+InstanceOf: ChElmDiagnosticReport
+Usage: #inline
+* extension[DiagnosticReportCompositionR5].valueReference = Reference($10Doc-Legionella-Comp)
+* identifier.system = "urn:ietf:rfc:3986"
+* identifier.value = "urn:uuid:1991332d-6012-443f-9690-9291d0b2cb3b"
+* basedOn = Reference($10Doc-Legionella-SR)
+* status = #final
+* code = $loinc#11502-2 "Laboratory report"
+* subject = Reference($Pat-C)
+* performer = Reference($Org-Lab)
+* specimen = Reference($10Doc-Legionella-Spec)
+* result = Reference($10Doc-Legionella-Obs)

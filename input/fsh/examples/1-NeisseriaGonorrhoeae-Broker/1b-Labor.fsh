@@ -1,3 +1,4 @@
+Alias: $1bOrg-Labor = urn:uuid:613af600-c60a-4c85-b002-035fa772a033
 Instance: 1bOrg-Labor
 InstanceOf: ChElmOrganizationLab
 Usage: #example

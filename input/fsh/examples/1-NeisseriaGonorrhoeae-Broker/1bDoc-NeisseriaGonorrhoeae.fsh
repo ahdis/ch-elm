@@ -9,29 +9,29 @@ Description: "Example for a CH ELM Document: Laboratory Report (where the 'Lab' 
 * type = #document
 * timestamp = "2023-07-14T12:10:00+02:00"
 
-* entry[Composition].fullUrl = "http://test.fhir.ch/r4/Composition/1bComp-NeisseriaGonorrhoeae"
+* entry[Composition].fullUrl = $1bComp-NeisseriaGonorrhoeae
 * entry[Composition].resource = 1bComp-NeisseriaGonorrhoeae
-* entry[DiagnosticReport].fullUrl = "http://test.fhir.ch/r4/DiagnosticReport/1bDR-NeisseriaGonorrhoeae"
+* entry[DiagnosticReport].fullUrl = $1bDR-NeisseriaGonorrhoeae
 * entry[DiagnosticReport].resource = 1bDR-NeisseriaGonorrhoeae
-* entry[Patient].fullUrl = "http://test.fhir.ch/r4/Patient/Pat-001"
+* entry[Patient].fullUrl = $Pat-001
 * entry[Patient].resource = Pat-001
-* entry[Observation].fullUrl = "http://test.fhir.ch/r4/Observation/1bObs-NeisseriaGonorrhoeae"
+* entry[Observation].fullUrl = $1bObs-NeisseriaGonorrhoeae
 * entry[Observation].resource = 1bObs-NeisseriaGonorrhoeae
-* entry[Specimen][0].fullUrl = "http://test.fhir.ch/r4/Specimen/1bSpec-Specimen"
+* entry[Specimen][0].fullUrl = $1bSpec-Specimen
 * entry[Specimen][=].resource = 1bSpec-Specimen
-* entry[ServiceRequest][0].fullUrl = "http://test.fhir.ch/r4/ServiceRequest/1bSR-Order"
+* entry[ServiceRequest][0].fullUrl = $1bSR-Order
 * entry[ServiceRequest][=].resource = 1bSR-Order
 
-* entry[PractitionerRole][0].fullUrl = "http://test.fhir.ch/r4/PractitionerRole/1PR-KsAbc"
+* entry[PractitionerRole][0].fullUrl = $1PR-KsAbc
 * entry[PractitionerRole][=].resource = 1PR-KsAbc
 
-* entry[Practitioner][0].fullUrl = "http://test.fhir.ch/r4/Practitioner/1Pract-KsAbc"
+* entry[Practitioner][0].fullUrl = $1Pract-KsAbc
 * entry[Practitioner][=].resource = 1Pract-KsAbc
 
-* entry[Organization][0].fullUrl = "http://test.fhir.ch/r4/Organization/1bOrg-Broker"
+* entry[Organization][0].fullUrl = $1bOrg-Broker
 * entry[Organization][=].resource = 1bOrg-Broker
-* entry[Organization][+].fullUrl = "http://test.fhir.ch/r4/Organization/1bOrg-Labor"
+* entry[Organization][+].fullUrl = $1bOrg-Labor
 * entry[Organization][=].resource = 1bOrg-Labor
-* entry[Organization][+].fullUrl = "http://test.fhir.ch/r4/Organization/1Org-KsAbc"
+* entry[Organization][+].fullUrl = $1Org-KsAbc
 * entry[Organization][=].resource = 1Org-KsAbc
 
