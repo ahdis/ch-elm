@@ -1,16 +1,16 @@
 Instance: 1cDoc-NeisseriaGonorrhoeae
 InstanceOf: ChElmDocumentStrict
 Usage: #example
-Title: "1 Doc - Neisseria Gonorrhoeae"
-Description: "Example for a CH ELM Document: Laboratory Report (where the 'Lab' is the same as the 'Author')"
+Title: "1cDoc - Neisseria Gonorrhoeae"
+Description: "Example for a CH ELM Document: Laboratory Report with minimal orderer information (name, postal code, city)"
 
 * identifier.system = "urn:ietf:rfc:3986"
-* identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb2e19d"
+* identifier.value = "urn:uuid:fa3f51bb-22ac-4cba-9e25-482a3bccb00b"
 * type = #document
 * timestamp = "2023-07-14T16:00:00+02:00"
 
-* entry[Composition].fullUrl = $1Comp-NeisseriaGonorrhoeae
-* entry[Composition].resource = 1Comp-NeisseriaGonorrhoeae
+* entry[Composition].fullUrl = $1cComp-NeisseriaGonorrhoeae
+* entry[Composition].resource = 1cComp-NeisseriaGonorrhoeae
 * entry[DiagnosticReport].fullUrl = $1cDR-NeisseriaGonorrhoeae
 * entry[DiagnosticReport].resource = 1cDR-NeisseriaGonorrhoeae
 * entry[Patient].fullUrl = $Pat-001
