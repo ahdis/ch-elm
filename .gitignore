@@ -31,3 +31,6 @@ www/*
 /_genonce.sh
 /_updatePublisher.bat
 /_updatePublisher.sh
+
+# httpYac configuration with local certificate paths
+.httpyac.json

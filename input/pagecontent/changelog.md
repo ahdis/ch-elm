@@ -1,5 +1,9 @@
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
+### 1.17.0 2026/xx/xx
+
+* [#243](https://github.com/ahdis/ch-elm/issues/243) examples converted from XML and JSON to FSH for maintainability and reusability, fullUrls and references in all example documents as urn:uuid. Data fixes in the examples: each example document has its own identifier, swapped family and given names are corrected, Monika Delemat is female and Antoine Dupont male, SanLab Fribourg (14Doc) has its own BER, 72Doc uses Kantonsspital ABC, 10Doc and 13Doc use Frida Hildetter as patient, and persons and organizations that appear in several examples have the same data in all of them
+
 ### 1.16.0 2026/11/30
 
 * build fixes for SUSHI 3.20.1, the current CH IG template and IG Publisher 3.0.0: dependency on hl7.fhir.uv.xver-r5.r4 for the R5 DiagnosticReport.composition extension, unique titles in the table of contents, package download links
