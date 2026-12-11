@@ -1,6 +1,6 @@
 RuleSet: Pat-006-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
+* identifier[AHVN13].value = "7561111111113"
 * gender = #male
 * address[home].postalCode = "3000"
 * address[home].city = "Bern"
@@ -111,7 +111,7 @@ Description: "Example for a CH ELM Patient - IDN Liechtenstein"
 
 RuleSet: Pat-002-Person
 * identifier.system = "urn:oid:2.16.756.5.32"
-* identifier.value = "7561234567897"
+* identifier.value = "7567777777779"
 * gender = #female
 * address.postalCode = "4552"
 * address.city = "Derendingen"
@@ -229,7 +229,7 @@ Description: "Example for a CH ELM Patient - unknown name"
 
 RuleSet: Pat-HIV-H5-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
+* identifier[AHVN13].value = "7568888888880"
 * gender = #female
 * address[home].postalCode = "1227"
 * address[home].city = "Carouge"
@@ -287,7 +287,7 @@ Usage: #inline
 
 RuleSet: Pat-B-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7562295883070"
+* identifier[AHVN13].value = "7565555555557"
 * gender = #female
 * address[home].postalCode = "3000"
 * address[home].city = "Bern"
@@ -320,7 +320,7 @@ Usage: #inline
 
 RuleSet: Pat-C-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561733446723"
+* identifier[AHVN13].value = "7563333333335"
 * gender = #female
 * address[home].postalCode = "4552"
 * address[home].city = "Derendingen"
@@ -387,7 +387,7 @@ Usage: #inline
 
 RuleSet: Pat-F-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
+* identifier[AHVN13].value = "7564444444446"
 * gender = #female
 * address[home].postalCode = "8000"
 * address[home].city = "Zürich"
@@ -432,7 +432,7 @@ Usage: #inline
 
 RuleSet: Pat-CPE-Content
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
-* identifier[AHVN13].value = "7561234567897"
+* identifier[AHVN13].value = "7566666666668"
 * name.family = "Lirena"
 * name.given = "Vostarel"
 * gender = #female

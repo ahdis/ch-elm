@@ -3,7 +3,7 @@ Instance: Pract-Orderer-B
 InstanceOf: ChElmPractitionerOrderer
 Usage: #inline
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601002331470"
+* identifier[GLN].value = "7601999999042"
 * name.family = "Gasser"
 * name.given = "Andrea"
 * telecom[email].system = #email
@@ -14,7 +14,7 @@ RuleSet: Pract-Orderer-FamilyName
 
 RuleSet: Pract-Orderer-Content
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000234438"
+* identifier[GLN].value = "7601999999028"
 * insert Pract-Orderer-FamilyName
 * name.given = "Monika"
 * telecom[phone].system = #phone
@@ -33,7 +33,7 @@ Instance: Pract-Orderer-C
 InstanceOf: ChElmPractitionerOrderer
 Usage: #inline
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000435903"
+* identifier[GLN].value = "7601999999103"
 * name.family = "Test Arzt Name"
 * name.given = "Muster"
 * telecom[phone].system = #phone
@@ -89,7 +89,7 @@ Description: "Example for a CH ELM PractitionerRole: Orderer"
 
 RuleSet: Pract-Orderer-Practice-Content
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000000514"
+* identifier[GLN].value = "7601999999011"
 * name.family = "Hauser"
 * name.given = "Peter"
 * telecom[0].system = #email
@@ -129,7 +129,7 @@ Description: "Example for a CH ELM PractitionerRole: Orderer"
 
 RuleSet: Pract-Orderer-Hospital-B-Content
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000121219"
+* identifier[GLN].value = "7601999999035"
 * name.family = "Moreau"
 * name.given = "Jeanne"
 * telecom[0].system = #email

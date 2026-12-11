@@ -4,12 +4,12 @@ Usage: #example
 Title: "Org: Orderer with BER and UIDB"
 Description: "Example for a CH ELM Organization: Orderer"
 * identifier[UIDB].system = "urn:oid:2.16.756.5.35"
-* identifier[UIDB].value = "CHE109322551"
+* identifier[UIDB].value = "CHE999999996"
 * insert Org-Practice-Content
 
 RuleSet: Org-Hospital-B-Content
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A99086638"
+* identifier[BER].value = "A77777777"
 * name = "Hôpital régional soleil"
 * address.line = "Rue des alpes 35"
 * address.line.extension[streetName].valueString = "Rue des alpes"
@@ -25,7 +25,7 @@ Usage: #inline
 
 RuleSet: Org-Hospital-Content
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A99684215"
+* identifier[BER].value = "A88888888"
 * name = "Kantonsspital ABC"
 * address.line = "Aortastrasse 22"
 * address.line.extension[streetName].valueString = "Aortastrasse"
@@ -45,7 +45,7 @@ Instance: Org-Lab-B
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601000435903"
+* identifier[GLN].value = "7601999999066"
 * name = "Laboratory JJ"
 * telecom[0].system = #phone
 * telecom[=].value = "+41 00 111 11 00"
@@ -62,7 +62,7 @@ Instance: Org-ReferenceLab
 InstanceOf: ChElmOrganizationLab
 Usage: #inline
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601002131193"
+* identifier[GLN].value = "7601999999073"
 * name = "Nationales Zentrum für Meningokokken"
 
 RuleSet: Org-Lab-Name
@@ -70,7 +70,7 @@ RuleSet: Org-Lab-Name
 
 RuleSet: Org-Lab-Content
 * identifier[GLN].system = "urn:oid:2.51.1.3"
-* identifier[GLN].value = "7601002331470"
+* identifier[GLN].value = "7601999999059"
 * insert Org-Lab-Name
 
 Alias: $Org-Orderer-Lab = urn:uuid:f3ef665e-e095-4b56-b5f2-c759c1650ad1
@@ -78,7 +78,7 @@ Instance: Org-Orderer-Lab
 InstanceOf: ChElmOrganizationOrderer
 Usage: #inline
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A99179004"
+* identifier[BER].value = "A66666666"
 * insert Org-Lab-Name
 * address.line = "rue de l'église 10"
 * address.line.extension[streetName].valueString = "rue de l'église"
@@ -95,7 +95,7 @@ Usage: #inline
 RuleSet: Org-Practice-Content
 * name = "Praxis Dr. Hauser"
 * identifier[BER].system = "urn:oid:2.16.756.5.45"
-* identifier[BER].value = "A74966168"
+* identifier[BER].value = "A99999999"
 * address.line = "Hauptstrasse 10"
 * address.line.extension[streetName].valueString = "Hauptstrasse"
 * address.line.extension[houseNumber].valueString = "10"
