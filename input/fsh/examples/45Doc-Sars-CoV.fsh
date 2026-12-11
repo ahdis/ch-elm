@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "45Doc - SARS-CoV"
 Description: "Example Document for Sars coronavirus"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3124bce7-ea66-4c6b-8c17-f01f7d76fcd1"
 * type = #document

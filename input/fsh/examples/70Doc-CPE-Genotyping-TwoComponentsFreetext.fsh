@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "70Doc - CPE Genotyping Freetext"
 Description: "Example for a CH ELM Document: CPE Genotyping with leading code, 1 coded component and 1 generic component code with freetext valueString"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:b9a8b9ee-9157-44af-b46e-afef3c69d6bd"
 * type = #document

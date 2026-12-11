@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "24Doc - Chikungunya fever"
 Description: "Example Document for Chikungunya fever"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3401332d-6012-443f-9690-9331adb23aab"
 * type = #document

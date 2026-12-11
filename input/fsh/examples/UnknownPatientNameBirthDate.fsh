@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "Example Document with unknown patient name and birthdate"
 Description: "Laboratory Report where patient name and birthdate are unknown"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:a701332d-6012-443f-9690-9291adb2aa89"
 * type = #document

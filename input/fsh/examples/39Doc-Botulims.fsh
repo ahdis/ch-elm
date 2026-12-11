@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "39Doc - Botulism"
 Description: "Example Document for Clostridium botulinum"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:d790458b-560f-47aa-8220-b9bdb44b7479"
 * type = #document

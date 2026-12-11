@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "59Doc - EHEC"
 Description: "Example Document for reporting EHEC toxin"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:82f99df7-24c8-4e0e-8240-74f9d6e030d0"
 * type = #document

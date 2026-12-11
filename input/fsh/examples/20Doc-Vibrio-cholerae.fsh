@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "20Doc - Vibrio cholerae"
 Description: "Example Document for Vibrio cholerae"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:080492a8-5665-4ccf-93d8-0c5f66bdba3c"
 * type = #document

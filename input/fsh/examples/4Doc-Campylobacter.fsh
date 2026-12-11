@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "4Doc - Campylobacter coli"
 Description: "Example for a CH ELM Document: Laboratory Report"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb2cb3b"
 * type = #document
@@ -92,6 +93,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 4Doc-Campylobacter"
 Description: "Reporting Campylobacter coli"
+* insert TestDataLabel
 * contained = 4Doc-Campylobacter
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

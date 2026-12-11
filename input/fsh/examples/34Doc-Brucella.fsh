@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "34Doc - Brucella"
 Description: "Example Document for Brucella"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:eecd5db9-077c-458f-8412-53ae7147b12b"
 * type = #document
