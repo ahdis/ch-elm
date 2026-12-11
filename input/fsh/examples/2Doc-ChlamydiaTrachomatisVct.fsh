@@ -112,7 +112,7 @@ Alias: $2Doc-ChlamydiaTrachomatis-Vct-SR = urn:uuid:cfecb79a-7bb8-45a3-8b1e-9d02
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-SR
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
-* identifier.value = "7601002331521"
+* identifier.value = "26500923622"
 * status = #completed
 * intent = #order
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
