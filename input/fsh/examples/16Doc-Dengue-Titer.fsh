@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "16Doc - Dengue Titer"
 Description: "Example Document Dengue with high IgG Ab-Titer"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:ae659833-0162-47b7-a2f9-41a7d90f3f9d"
 * type = #document

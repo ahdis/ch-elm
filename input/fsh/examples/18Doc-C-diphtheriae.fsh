@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "18Doc - Corynebacterium diphtheriae"
 Description: "Example Document for Corynebacterium diphtheriae with specimen specification"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:92fa46d6-05fb-4ada-aab3-d75e18cc9f6c"
 * type = #document

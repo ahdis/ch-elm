@@ -17,11 +17,11 @@ Description: "This CH ELM base profile constrains the Practitioner resource for 
 * name.family.extension contains $data-absent-reason named dataabsentreason 0..0
 * telecom[email] MS
 * telecom[email].value ^example.label = "CH ELM"
-* telecom[email].value ^example.valueString = "info@domain.ch"
+* telecom[email].value ^example.valueString = "info@domain.example"
 * telecom[email].value ^maxLength = 255
 * telecom[phone] MS
 * telecom[phone].value ^example.label = "CH ELM"
-* telecom[phone].value ^example.valueString = "+41 79 999 55 66"
+* telecom[phone].value ^example.valueString = "+41 78 999 55 66"
 * telecom[phone].value ^maxLength = 25
 * address ..1 MS
 * address.postalCode MS

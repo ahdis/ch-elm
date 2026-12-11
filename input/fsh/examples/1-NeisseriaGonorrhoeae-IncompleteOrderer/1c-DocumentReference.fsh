@@ -3,6 +3,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 1cDoc-NeisseriaGonorrhoeae (Strict)"
 Description: "Reporting Neisseria Gonorhoeae with minimal orderer information (name, plz, city)"
+* insert TestDataLabel
 * contained = 1cDoc-NeisseriaGonorrhoeae
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "2Doc - Chlamydia Trachomatis"
 Description: "Example for a CH ELM Document: Laboratory Report (collection material in addition to the leading LOINC code)"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1301332d-6012-443f-9690-929132b2e155"
 * type = #document
@@ -92,7 +93,7 @@ Alias: $2Doc-ChlamydiaTrachomatis-SR = urn:uuid:9d409938-5af8-4fae-88d1-541f3511
 Instance: 2Doc-ChlamydiaTrachomatis-SR
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
-* identifier.value = "7601002331521"
+* identifier.value = "26500923622"
 * status = #completed
 * intent = #order
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"

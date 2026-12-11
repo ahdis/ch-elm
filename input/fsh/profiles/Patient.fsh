@@ -75,7 +75,7 @@ Description: "This CH ELM base profile constrains the Patient resource for the p
 
 * telecom[phone] ..1
 * telecom[phone].value ^example.label = "CH ELM"
-* telecom[phone].value ^example.valueString = "+41 79 999 55 66"
+* telecom[phone].value ^example.valueString = "+41 78 999 55 66"
 * telecom[phone].value ^maxLength = 25
 
 Profile: ChElmPatientVCT

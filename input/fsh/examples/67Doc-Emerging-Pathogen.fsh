@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "67Doc-Emerging-Pathogen"
 Description: "Example document for FOPH emerging pathogen reporting"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:ea0a27a6-7693-49df-83be-3b298143aef6"
 * type = #document

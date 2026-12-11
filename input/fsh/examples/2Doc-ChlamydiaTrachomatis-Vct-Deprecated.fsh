@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "2Doc - Chlamydia Trachomatis (VCT Deprecated)"
 Description: "Laboratory Report collection material in addition to the leading LOINC code and Patient with Patient VCT code, note VCT code is deprecated in name.extension, use identifier"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:45d12e87-7fc8-44ad-9742-890bd4033834"
 * type = #document
@@ -89,7 +90,7 @@ Alias: $2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR = urn:uuid:b4905e3c-e5dc-479
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
-* identifier.value = "7601002331521"
+* identifier.value = "26500923622"
 * status = #completed
 * intent = #order
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"

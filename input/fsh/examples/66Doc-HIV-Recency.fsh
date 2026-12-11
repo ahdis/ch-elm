@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "66Doc - HIV Recency"
 Description: "Example document for HIV Recency"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:b9a8b9ee-9157-44af-b46e-8c683c69d6bd"
 * type = #document

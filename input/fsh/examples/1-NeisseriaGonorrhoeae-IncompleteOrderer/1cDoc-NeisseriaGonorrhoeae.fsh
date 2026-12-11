@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "1cDoc - Neisseria Gonorrhoeae"
 Description: "Example for a CH ELM Document: Laboratory Report with minimal orderer information (name, postal code, city)"
+* insert TestData
 
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:fa3f51bb-22ac-4cba-9e25-482a3bccb00b"

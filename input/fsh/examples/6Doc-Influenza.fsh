@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "6Doc - Influenza"
 Description: "Example for a CH ELM Document: Laboratory Report"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb23a5c"
 * type = #document
@@ -91,6 +92,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 6Doc-Influenza"
 Description: "Reporting Influenza"
+* insert TestDataLabel
 * contained = 6Doc-Influenza
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

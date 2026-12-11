@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "51Doc - Gelbfieber"
 Description: "Example Document for Yellow fever-virus"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:63820266-2a8b-4a7d-8fad-6426de23cda5"
 * type = #document

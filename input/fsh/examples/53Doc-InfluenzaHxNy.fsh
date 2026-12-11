@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "53Doc - Influenza HxNy"
 Description: "Example Document for Influenza A virus reporting a specific subtype"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:44c4f804-ee10-47e6-9df8-4bf7d2b28d94"
 * type = #document

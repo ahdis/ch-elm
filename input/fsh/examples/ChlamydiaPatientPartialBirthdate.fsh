@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "Chlamydia - Patient with partial birthdate"
 Description: "Example document for Chlamydiosis where patient birthdate is partial (year-month only)"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:09389231-1de1-4aa5-9997-853fd04facfb"
 * type = #document

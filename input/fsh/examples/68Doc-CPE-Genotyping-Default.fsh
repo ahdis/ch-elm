@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "68Doc - CPE Genotyping Default"
 Description: "Example for a CH ELM Document: CPE Genotyping with leading code, no observation.value, 1 component code"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:b9a8b9ee-9157-44af-b46e-8fef3c69d6bd"
 * type = #document

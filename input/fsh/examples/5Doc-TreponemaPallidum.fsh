@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "5Doc - Treponema pallidum"
 Description: "Example for a CH ELM Document: Laboratory Report (SNOMED CT as leading code)"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb234fe"
 * type = #document
@@ -91,6 +92,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 5Doc-TreponemaPallidum"
 Description: "Reporting Treponema pallidum"
+* insert TestDataLabel
 * contained = 5Doc-TreponemaPallidum
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

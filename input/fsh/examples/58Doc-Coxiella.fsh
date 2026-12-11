@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "58Doc - Coxiella"
 Description: "Example Document for reporting titer ratio"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:a55cb56b-12f2-4b59-9316-f6f0ff27d89d"
 * type = #document

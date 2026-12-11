@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "38Doc - Anthrax"
 Description: "Example Document for Bacillus anthracis"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:567b86db-a704-43e8-82e2-5d7fdef9c24b"
 * type = #document

@@ -20,7 +20,7 @@ This reporting pathway applies to pathogens such as [Neisseria gonorrhoeae](#nei
 
 #### Chlamydia trachomatis
 
-Mrs Hanna Felber, born on 17.10.1985, resident in 4552 Derendingen, consults her family doctor Dr Peter Hauser at his practice in Solothurn on 29.7.2023. Mrs Felber complains of burning when urinating and vaginal discharge. As a urinary tract infection is suspected, a urethral sample is taken using a sterile procedure and sent to the laboratory. Chlamydia trachomatis (LOINC 6349-5) is detected by culture on 4 August 2023. The laboratory reports the positive [**reportable laboratory result**](Bundle-2Doc-ChlamydiaTrachomatis.html) to the Federal Office of Public Health, stating the sample material used (SNOMED CT 119393003).
+Mrs Hanna Felber, born on 17.10.1985, resident in 4051 Basel, consults her family doctor Dr Peter Hauser at his practice in Solothurn on 29.7.2023. Mrs Felber complains of burning when urinating and vaginal discharge. As a urinary tract infection is suspected, a urethral sample is taken using a sterile procedure and sent to the laboratory. Chlamydia trachomatis (LOINC 6349-5) is detected by culture on 4 August 2023. The laboratory reports the positive [**reportable laboratory result**](Bundle-2Doc-ChlamydiaTrachomatis.html) to the Federal Office of Public Health, stating the sample material used (SNOMED CT 119393003).
 
 ### Scenario 2 - Reporting pathway for confirmation tests
 

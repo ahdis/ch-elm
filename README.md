@@ -35,10 +35,27 @@ Files where only the version date changed are skipped, `--all` rewrites them any
 
 The example document Bundles of the IG are FSH instances in [`input/fsh/examples/`](input/fsh/examples/). Patients, organizations, practitioners and practitioner roles used by several Bundles are in [`patient.fsh`](input/fsh/examples/patient.fsh), [`organization.fsh`](input/fsh/examples/organization.fsh) and [`practitioner.fsh`](input/fsh/examples/practitioner.fsh) in the same folder. They are named by their role, not by the person or organization, e.g. `Pat-Default`, `Org-Lab` or `PR-Orderer`, so their data can be replaced without touching the Bundles that use them. Where a shared instance also has its own example page, its `-Standalone` instance keeps the id of that page, e.g. `Pract-Orderer-Practice-Standalone` has the id `Pract-PeterHauser`.
 
+### Test values
+
+Examples use only test values. Reuse a patient, organization or practitioner from [`patient.fsh`](input/fsh/examples/patient.fsh), [`organization.fsh`](input/fsh/examples/organization.fsh) or [`practitioner.fsh`](input/fsh/examples/practitioner.fsh) where you can. A new one gets values that no other one has:
+
+| Value | Pattern | Next free |
+|---|---|---|
+| AHV | `756` + a repeated digit + [check digit](https://fhir.ch/ig/ch-core/6.0.0/StructureDefinition-ch-core-ahvn13-identifier.html) | `7569999999991` |
+| GLN | `7601999999` + running number + [check digit](https://fhir.ch/ig/ch-core/6.0.0/StructureDefinition-ch-core-gln-identifier.html) | `7601999999110`, `7601999999127` |
+| UID | `CHE` + a repeated digit + [check digit](https://fhir.ch/ig/ch-core/6.0.0/StructureDefinition-ch-core-uidb-identifier.html) | `CHE888888889` |
+| BER | `A` + a repeated digit + [check digit](https://fhir.ch/ig/ch-core/6.0.0/StructureDefinition-ch-core-ber-identifier.html) | `A55555555` |
+| ZSR | letter + 6 digits, the letter is the [check digit](https://fhir.ch/ig/ch-core/6.0.0/StructureDefinition-ch-core-zsr-identifier.html) | `F999998` |
+| Phone | `+41 78 999 xx xx` (block not allocated in the [BAKOM number register](https://www.egov.swiss/de/nummernbloecke/e164-nummernblock-suchen-formular)) | `+41 78 999 00 03` |
+| E-mail | domain ends in `.example` ([RFC 6761](https://www.rfc-editor.org/rfc/rfc6761)) | |
+| Address | `Teststrasse` or `Rue du Test`, real postcode and city of Genève, Bern, Basel or Zürich | |
+
+The GLN, UID and ZSR values in the table are checked as unassigned in the [Refdata partner database](https://www.refdata.ch/de/partner/abfrage/partner-refdatabase-gln), the [UID register](https://www.uid.admin.ch) and the [ZSR register](https://apps.sasis.ch/zsr/de/kurzversion). A new GLN, UID or ZSR outside them needs the same check. A wrong check digit shows up as an error in the IG build.
+
 ### New example
 
 1. Copy the FSH file of a similar example, e.g. [`input/fsh/examples/3Doc-CPE.fsh`](input/fsh/examples/3Doc-CPE.fsh), and adapt it. Resources that only belong to this Bundle get the id `<bundle id>-<type>`, e.g. `3Doc-CPE-Obs`, with the types `Comp` (Composition), `Obs` (Observation), `Spec` (Specimen), `SR` (ServiceRequest) and `DR` (DiagnosticReport). Each of them gets a new UUID (`uuidgen | tr A-Z a-z`) as alias above the instance, e.g. `Alias: $3Doc-CPE-Obs = urn:uuid:...`. The Bundle adds them with `insert Entry(3Doc-CPE-Obs)`, which uses the alias as fullUrl, and references use the alias too, e.g. `Reference($3Doc-CPE-Obs)`. A resource that is also a standalone example with its own page, like [`1Obs-NeisseriaGonorrhoeae`](input/fsh/examples/1-NeisseriaGonorrhoeae/1Obs-NeisseriaGonorrhoeae.fsh), has a second instance `<name>-Standalone` with the same `id` and relative references, the shared rules are in the RuleSet `<name>-Content`.
-2. Give the Bundle instance a `Title` and `Description`. SUSHI uses them as name and description of the example in the IG.
+2. Give the Bundle instance a `Title` and `Description`. SUSHI uses them as name and description of the example in the IG, and add `* insert TestData` below them. Use the existing patients, organizations and practitioners, or a new one with values from [Test values](#test-values).
 3. Add the example in [`input/pagecontent/document.md`](input/pagecontent/document.md) for the xml and json versions.
 4. Run the IG Publisher and check that no errors have been created.
 5. If the example causes new warnings that are intended, add them to [`input/ignoreWarnings.txt`](input/ignoreWarnings.txt). Copy them from `output/qa.txt` instead of `qa.html`.

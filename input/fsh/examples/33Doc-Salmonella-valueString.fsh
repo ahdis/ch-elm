@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "33Doc - Salmonella valueString"
 Description: "Example Document for Salmonella reporting a (new) serotype for which no coding exists"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3401332d-6012-443f-9a90-6331adb23aab"
 * type = #document

@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "12Doc - Mpox"
 Description: "Example Document for Mpox"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6041-443f-9690-9291adb2cb3b"
 * type = #document

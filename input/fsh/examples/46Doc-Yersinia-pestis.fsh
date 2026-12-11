@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "46Doc - Yersinia pestis"
 Description: "Example Document for Yersinia pestis"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:8ccb3323-aa13-4089-82c4-d8ce1107e28f"
 * type = #document
