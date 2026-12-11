@@ -6,7 +6,7 @@ The website of the Federal Office of Public Health (FOPH) ([EN](https://www.bag.
 The reporting obligation is the key systemic element for the surveillance of communicable diseases in Switzerland. Notifiable laboratory findings must comply with the legal provisions regarding reporting criteria, reporting deadlines and reporting data in accordance with the Ordinance of the FDHA on the Reporting of Observations of Communicable human diseases (SR 818.101.126) ([DE](https://www.fedlex.admin.ch/eli/cc/2015/892/de), [FR](https://www.fedlex.admin.ch/eli/cc/2015/892/fr), [IT](https://www.fedlex.admin.ch/eli/cc/2015/892/it)).
 
 ### Personal Data (Patient)
-Depending on the organism (leading code), the requirement for how the patient’s personal data, such as name or address, (e.g. Ernst Karl Tanner, Tannenstrasse 10a, 3000 Bern) is reported varies. There are different [patient schemas](CodeSystem-ch-elm-foph-patient-name-representation.html) to be used:
+Depending on the organism (leading code), the requirement for how the patient’s personal data, such as name or address, (e.g. Ernst Karl Tanner, Teststrasse 10a, 3000 Bern) is reported varies. There are different [patient schemas](CodeSystem-ch-elm-foph-patient-name-representation.html) to be used:
 * **Full Name**
    * Organism: SARS-CoV-2, Legionella spp., etc.
    * see Profile [CH ELM Patient](StructureDefinition-ch-elm-patient.html) 

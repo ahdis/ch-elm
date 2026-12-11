@@ -7,7 +7,7 @@ Usage: #inline
 * name.family = "Gasser"
 * name.given = "Andrea"
 * telecom[email].system = #email
-* telecom[email].value = "andrea.gasser@sanlab.ch"
+* telecom[email].value = "andrea.gasser@sanlab.example"
 
 RuleSet: Pract-Orderer-FamilyName
 * name.family = "Giacometti"
@@ -18,9 +18,9 @@ RuleSet: Pract-Orderer-Content
 * insert Pract-Orderer-FamilyName
 * name.given = "Monika"
 * telecom[phone].system = #phone
-* telecom[phone].value = "+41 79 111 44 55"
+* telecom[phone].value = "+41 78 999 00 12"
 * telecom[email].system = #email
-* telecom[email].value = "m.giacometti@ks-abc.ch"
+* telecom[email].value = "m.giacometti@ks-abc.example"
 
 Alias: $Pract-Orderer = urn:uuid:dc19c4b5-7f94-43eb-9dbe-8259b6790df5
 Instance: Pract-Orderer
@@ -37,11 +37,11 @@ Usage: #inline
 * name.family = "Test Arzt Name"
 * name.given = "Muster"
 * telecom[phone].system = #phone
-* telecom[phone].value = "0310000000"
+* telecom[phone].value = "+41 78 999 00 14"
 * address.use = #work
-* address.line = "Koagulat 55"
-* address.city = "Hermaphrodikon"
-* address.postalCode = "2222"
+* address.line = "Teststrasse 55"
+* address.city = "Solothurn"
+* address.postalCode = "4500"
 * address.country = "CH"
 
 Alias: $PR-Orderer-B = urn:uuid:3b48e9fd-a997-42bc-9331-e62b5d477be8
@@ -93,9 +93,9 @@ RuleSet: Pract-Orderer-Practice-Content
 * name.family = "Hauser"
 * name.given = "Peter"
 * telecom[0].system = #email
-* telecom[=].value = "peter.hauser@hauserpraxis.ch"
+* telecom[=].value = "peter.hauser@hauserpraxis.example"
 * telecom[+].system = #phone
-* telecom[=].value = "+41 79 222 33 44"
+* telecom[=].value = "+41 78 999 00 11"
 
 Alias: $Pract-Orderer-Practice = urn:uuid:27da1129-6c3f-48f0-b4a7-b1b7de3b6f5c
 Instance: Pract-Orderer-Practice
@@ -133,9 +133,9 @@ RuleSet: Pract-Orderer-Hospital-B-Content
 * name.family = "Moreau"
 * name.given = "Jeanne"
 * telecom[0].system = #email
-* telecom[=].value = "jm@hr-soleil.ch"
+* telecom[=].value = "jm@hr-soleil.example"
 * telecom[+].system = #phone
-* telecom[=].value = "+41 79 111 88 99"
+* telecom[=].value = "+41 78 999 00 13"
 
 Alias: $Pract-Orderer-Hospital-B = urn:uuid:da551209-64c2-432a-82f7-8bbbc57c75a2
 Instance: Pract-Orderer-Hospital-B

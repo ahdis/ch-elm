@@ -76,9 +76,9 @@ Usage: #inline
 * gender = #female
 * birthDate = "1985-10-17"
 * address[home].use = #home
-* address[home].city = "Derendingen"
-* address[home].state = "SO"
-* address[home].postalCode = "4552"
+* address[home].city = "Basel"
+* address[home].state = "BS"
+* address[home].postalCode = "4051"
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
