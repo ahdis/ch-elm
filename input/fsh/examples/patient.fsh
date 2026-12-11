@@ -367,6 +367,16 @@ Usage: #inline
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
+RuleSet: Pat-VCT-B-Person
+* gender = #female
+* birthDate = "1985-10-17"
+* address[home].use = #home
+* address[home].city = "Basel"
+* address[home].state = "BS"
+* address[home].postalCode = "4051"
+* address[home].country = "CH"
+* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
+
 Alias: $Pat-VCT-Deprecated-B = urn:uuid:4d6d1079-078a-4f89-935e-79361947af56
 Instance: Pat-VCT-Deprecated-B
 InstanceOf: ChElmPatientVCT
@@ -376,14 +386,7 @@ Usage: #inline
 * name.family.extension[dataabsentreason].valueCode = #masked
 * name.given.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.given.extension[dataabsentreason].valueCode = #masked
-* gender = #female
-* birthDate = "1985-10-17"
-* address[home].use = #home
-* address[home].city = "Basel"
-* address[home].state = "BS"
-* address[home].postalCode = "4051"
-* address[home].country = "CH"
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
+* insert Pat-VCT-B-Person
 
 RuleSet: Pat-F-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"

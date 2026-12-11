@@ -74,14 +74,7 @@ Usage: #inline
 * name.family.extension[dataabsentreason].valueCode = #unknown
 * name.given.extension[dataabsentreason].url = "http://hl7.org/fhir/StructureDefinition/data-absent-reason"
 * name.given.extension[dataabsentreason].valueCode = #unknown
-* gender = #female
-* birthDate = "1985-10-17"
-* address[home].use = #home
-* address[home].city = "Basel"
-* address[home].state = "BS"
-* address[home].postalCode = "4051"
-* address[home].country = "CH"
-* address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
+* insert Pat-VCT-B-Person
 
 Alias: $2Doc-ChlamydiaTrachomatis-Vct-Obs = urn:uuid:1ed18b09-bd72-4825-86c4-adfb102a260c
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Obs
