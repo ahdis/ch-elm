@@ -1,8 +1,4 @@
-Instance: 7Doc-SARSCoV2
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "7Doc - SARS-CoV-2"
-Description: "Example for a CH ELM Document: Laboratory Report (document in French, patient with initials)"
+RuleSet: 7Doc-SARSCoV2-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb2aa34"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report (document in Fren
 * insert Entry(PR-Orderer-Hospital-B-Department)
 * insert Entry(Pract-Orderer-Hospital-B)
 * insert Entry(Org-Hospital-B-Department)
+
+Instance: 7Doc-SARSCoV2
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 7Doc-SARSCoV2-Content
+
+Instance: 7Doc-SARSCoV2-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "7Doc - SARS-CoV-2"
+Description: "Example for a CH ELM Document: Laboratory Report (document in French, patient with initials)"
+* id = "7Doc-SARSCoV2"
+* insert TestData
+* insert 7Doc-SARSCoV2-Content
 
 Alias: $7Comp-SARSCoV2 = urn:uuid:88d80a4c-2fb1-4bfc-be23-42128add759f
 Instance: 7Comp-SARSCoV2
@@ -91,6 +101,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 7Doc-SARSCoV2"
 Description: "Reporting SARSCoV2"
+* insert TestDataLabel
 * contained = 7Doc-SARSCoV2
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

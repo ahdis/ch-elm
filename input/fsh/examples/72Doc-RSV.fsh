@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "72Doc-RSV"
 Description: "Example Document for RSV with Specimen"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:84edb280-1ee5-408f-bc8c-44fe6fddbb67"
 * type = #document

@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "74Doc - CPE Negative Enterobacterales"
 Description: "Example for a CH ELM Document: negative CPE result with the leading code 51281000087103 in a Microbiology studies section"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3c7e2a10-5b8d-4f6e-9a74-000000000074"
 * type = #document

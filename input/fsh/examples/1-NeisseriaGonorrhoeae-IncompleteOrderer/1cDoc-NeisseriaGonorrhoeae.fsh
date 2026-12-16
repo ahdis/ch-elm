@@ -1,9 +1,4 @@
-Instance: 1cDoc-NeisseriaGonorrhoeae
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "1cDoc - Neisseria Gonorrhoeae"
-Description: "Example for a CH ELM Document: Laboratory Report with minimal orderer information (name, postal code, city)"
-
+RuleSet: 1cDoc-NeisseriaGonorrhoeae-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:fa3f51bb-22ac-4cba-9e25-482a3bccb00b"
 * type = #document
@@ -30,3 +25,17 @@ Description: "Example for a CH ELM Document: Laboratory Report with minimal orde
 
 * entry[Organization][0].fullUrl = $1Org-Labor
 * entry[Organization][=].resource = 1Org-Labor
+
+Instance: 1cDoc-NeisseriaGonorrhoeae
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 1cDoc-NeisseriaGonorrhoeae-Content
+
+Instance: 1cDoc-NeisseriaGonorrhoeae-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "1cDoc - Neisseria Gonorrhoeae"
+Description: "Example for a CH ELM Document: Laboratory Report with minimal orderer information (name, postal code, city)"
+* id = "1cDoc-NeisseriaGonorrhoeae"
+* insert TestData
+* insert 1cDoc-NeisseriaGonorrhoeae-Content

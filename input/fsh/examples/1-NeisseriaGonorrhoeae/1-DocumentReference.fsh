@@ -3,6 +3,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 1Doc-NeisseriaGonorrhoeae (Strict)"
 Description: "Reporting Neisseria Gonorhoeae"
+* insert TestDataLabel
 * contained = 1Doc-NeisseriaGonorrhoeae
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"
@@ -15,6 +16,7 @@ InstanceOf: PublishDocumentReference
 Usage: #example
 Title: "Publish 1Doc-NeisseriaGonorrhoeae"
 Description: "Reporting Neisseria Gonorhoeae"
+* insert TestDataLabel
 * contained = 1Doc-NeisseriaGonorrhoeae
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

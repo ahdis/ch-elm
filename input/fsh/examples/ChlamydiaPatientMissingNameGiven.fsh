@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "Chlamydia - Patient missing name.given"
 Description: "Example document for Chlamydiosis where patient name.given is missing"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3081ffe1-adb7-4b1e-904d-db8acc332154"
 * type = #document

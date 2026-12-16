@@ -120,7 +120,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
 
 ### Example FHIR documents
 
-The examples use test data. Identifiers, phone numbers and e-mail addresses are test values, and the addresses are those of public buildings.
+The examples use test data. Identifiers, phone numbers and e-mail addresses are test values, and the addresses are those of public buildings. The example documents carry the security label `HTEST` (test health data). Real reports must not carry this label: remove it when you use an example as a template.
 
 #### Default scenario
 

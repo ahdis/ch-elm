@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "73Doc - CPE Genotyping Enterobacterales"
 Description: "Example for a CH ELM Document: CPE Genotyping with the leading code 51281000087103, which can also be reported as negative (see 74Doc)"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3c7e2a10-5b8d-4f6e-9a73-000000000073"
 * type = #document

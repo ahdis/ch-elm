@@ -1,8 +1,4 @@
-Instance: 2Doc-ChlamydiaTrachomatis
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "2Doc - Chlamydia Trachomatis"
-Description: "Example for a CH ELM Document: Laboratory Report (collection material in addition to the leading LOINC code)"
+RuleSet: 2Doc-ChlamydiaTrachomatis-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1301332d-6012-443f-9690-929132b2e155"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report (collection mater
 * insert Entry(PR-Orderer-Practice)
 * insert Entry(Pract-Orderer-Practice)
 * insert Entry(Org-Practice)
+
+Instance: 2Doc-ChlamydiaTrachomatis
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 2Doc-ChlamydiaTrachomatis-Content
+
+Instance: 2Doc-ChlamydiaTrachomatis-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "2Doc - Chlamydia Trachomatis"
+Description: "Example for a CH ELM Document: Laboratory Report (collection material in addition to the leading LOINC code)"
+* id = "2Doc-ChlamydiaTrachomatis"
+* insert TestData
+* insert 2Doc-ChlamydiaTrachomatis-Content
 
 Alias: $2Doc-ChlamydiaTrachomatis-Comp = urn:uuid:da065461-34df-4e2e-b69f-4181908575d0
 Instance: 2Doc-ChlamydiaTrachomatis-Comp

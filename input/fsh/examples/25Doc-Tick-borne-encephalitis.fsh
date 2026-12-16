@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "25Doc - Tick-borne encephalitis"
 Description: "Example Document for Tick-borne encephalitis"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:55031c6e-b6af-4a20-af80-66ce0845c4d8"
 * type = #document

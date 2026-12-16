@@ -1,9 +1,4 @@
-Instance: 1Doc-NeisseriaGonorrhoeae
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "1Doc - Neisseria Gonorrhoeae"
-Description: "Example for a CH ELM Document: Laboratory Report (where the 'Lab' is the same as the 'Author')"
-
+RuleSet: 1Doc-NeisseriaGonorrhoeae-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb2e19d"
 * type = #document
@@ -32,4 +27,18 @@ Description: "Example for a CH ELM Document: Laboratory Report (where the 'Lab' 
 * entry[Organization][=].resource = 1Org-Labor
 * entry[Organization][+].fullUrl = $1Org-KsAbc
 * entry[Organization][=].resource = 1Org-KsAbc
+
+Instance: 1Doc-NeisseriaGonorrhoeae
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 1Doc-NeisseriaGonorrhoeae-Content
+
+Instance: 1Doc-NeisseriaGonorrhoeae-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "1Doc - Neisseria Gonorrhoeae"
+Description: "Example for a CH ELM Document: Laboratory Report (where the 'Lab' is the same as the 'Author')"
+* id = "1Doc-NeisseriaGonorrhoeae"
+* insert TestData
+* insert 1Doc-NeisseriaGonorrhoeae-Content
 

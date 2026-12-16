@@ -1,8 +1,4 @@
-Instance: 4Doc-Campylobacter
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "4Doc - Campylobacter coli"
-Description: "Example for a CH ELM Document: Laboratory Report"
+RuleSet: 4Doc-Campylobacter-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb2cb3b"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report"
 * insert Entry(1PR-KsAbc)
 * insert Entry(1Pract-KsAbc)
 * insert Entry(1Org-KsAbc)
+
+Instance: 4Doc-Campylobacter
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 4Doc-Campylobacter-Content
+
+Instance: 4Doc-Campylobacter-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "4Doc - Campylobacter coli"
+Description: "Example for a CH ELM Document: Laboratory Report"
+* id = "4Doc-Campylobacter"
+* insert TestData
+* insert 4Doc-Campylobacter-Content
 
 Alias: $4Comp-Campylobacter = urn:uuid:92a64d8e-649e-4da7-a57a-d4f88066e6f5
 Instance: 4Comp-Campylobacter
@@ -92,6 +102,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 4Doc-Campylobacter"
 Description: "Reporting Campylobacter coli"
+* insert TestDataLabel
 * contained = 4Doc-Campylobacter
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

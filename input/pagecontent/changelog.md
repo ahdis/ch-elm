@@ -4,6 +4,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 
 * [#243](https://github.com/ahdis/ch-elm/issues/243) examples converted from XML and JSON to FSH for maintainability and reusability, fullUrls and references in all example documents as urn:uuid. Data fixes in the examples: each example document has its own identifier, swapped family and given names are corrected, Monika Delemat is female and Antoine Dupont male, SanLab Fribourg (14Doc) has its own BER, 72Doc uses Kantonsspital ABC, 10Doc and 13Doc use Frida Hildetter as patient, and persons and organizations that appear in several examples have the same data in all of them
 * [#245](https://github.com/ahdis/ch-elm/issues/245) examples use one catalogue of test values: each person and organization has its own identifiers, addresses are those of public buildings in larger towns, phone numbers are from +41 78 999, e-mail domains are .example. The ServiceRequest identifier of the 2Doc examples is an order number instead of a GLN
+* [#247](https://github.com/ahdis/ch-elm/issues/247) example documents carry the security label HTEST (test health data) in meta.security, the Publish DocumentReferences in securityLabel
 
 ### 1.16.0 2026/11/30
 
