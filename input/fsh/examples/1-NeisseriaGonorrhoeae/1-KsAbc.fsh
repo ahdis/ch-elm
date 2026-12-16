@@ -22,7 +22,7 @@ Title: "1Pract - Monika Giacometti"
 Description: "Example for a CH ELM Practitioner: Orderer"
 * insert Pract-Orderer-Content
 * identifier[ZSR].system = "urn:oid:2.16.756.5.30.1.123.100.2.1.1"
-* identifier[ZSR].value = "Y604801"
+* identifier[ZSR].value = "G999999"
 
 
 

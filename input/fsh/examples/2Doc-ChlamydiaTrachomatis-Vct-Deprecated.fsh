@@ -89,7 +89,7 @@ Alias: $2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR = urn:uuid:b4905e3c-e5dc-479
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Deprecated-SR
 InstanceOf: ChElmServiceRequestLaboratoryOrder
 Usage: #inline
-* identifier.value = "7601002331521"
+* identifier.value = "26500923622"
 * status = #completed
 * intent = #order
 * code = $loinc#6349-5 "Chlamydia trachomatis [Presence] in Specimen by Organism specific culture"
