@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "40Doc - Crimean-Congo"
 Description: "Example Document for Crimean-congo virus"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:ed9ed405-56c2-4b36-b979-e350b84b63b3"
 * type = #document

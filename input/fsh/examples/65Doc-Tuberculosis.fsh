@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "65Doc-Tuberculosis"
 Description: "Example document for reporting mycobacterium culture"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:2e83093f-ff6b-42d3-8188-8ff8fdda3182"
 * type = #document

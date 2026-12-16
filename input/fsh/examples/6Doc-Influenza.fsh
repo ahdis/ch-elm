@@ -1,8 +1,4 @@
-Instance: 6Doc-Influenza
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "6Doc - Influenza"
-Description: "Example for a CH ELM Document: Laboratory Report"
+RuleSet: 6Doc-Influenza-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb23a5c"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report"
 * insert Entry(PR-Orderer-Practice)
 * insert Entry(Pract-Orderer-Practice)
 * insert Entry(Org-Practice)
+
+Instance: 6Doc-Influenza
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 6Doc-Influenza-Content
+
+Instance: 6Doc-Influenza-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "6Doc - Influenza"
+Description: "Example for a CH ELM Document: Laboratory Report"
+* id = "6Doc-Influenza"
+* insert TestData
+* insert 6Doc-Influenza-Content
 
 Alias: $6Comp-Influenza = urn:uuid:a250d7c8-c53e-49e2-903e-1e337b150c3d
 Instance: 6Comp-Influenza
@@ -91,6 +101,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 6Doc-Influenza"
 Description: "Reporting Influenza"
+* insert TestDataLabel
 * contained = 6Doc-Influenza
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

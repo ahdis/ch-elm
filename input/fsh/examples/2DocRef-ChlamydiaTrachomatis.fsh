@@ -3,6 +3,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 2Doc-ChlamydiaTrachomatis (Strict)"
 Description: "Reporting Chlamydia Trachomatis"
+* insert TestDataLabel
 * contained = 2Doc-ChlamydiaTrachomatis
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"
@@ -15,6 +16,7 @@ InstanceOf: PublishDocumentReference
 Usage: #example
 Title: "Publish 2Doc-ChlamydiaTrachomatis"
 Description: "Reporting Chlamydia Trachomatis"
+* insert TestDataLabel
 * contained = 2Doc-ChlamydiaTrachomatis
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"
@@ -27,6 +29,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 2Doc-ChlamydiaTrachomatis with Patient VCT Code (Strict)"
 Description: "Reporting Chlamydia Trachomatis"
+* insert TestDataLabel
 * contained = 2Doc-ChlamydiaTrachomatis-Vct
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"
@@ -39,6 +42,7 @@ InstanceOf: PublishDocumentReference
 Usage: #example
 Title: "Publish 2Doc-ChlamydiaTrachomatis with Patient VCT Code"
 Description: "Reporting Chlamydia Trachomatis"
+* insert TestDataLabel
 * contained = 2Doc-ChlamydiaTrachomatis-Vct
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

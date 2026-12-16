@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "9Doc - HepatiteC"
 Description: "Example Document for Hepatite C"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901862d-6012-443f-9690-9291adb2aa34"
 * type = #document

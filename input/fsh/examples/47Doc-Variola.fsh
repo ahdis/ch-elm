@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "47Doc - Variola"
 Description: "Example Document for Variola"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:d6d0384d-a77c-461f-905d-158e62837759"
 * type = #document

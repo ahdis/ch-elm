@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "Carbapenemase-producing Enterobacteriaceae"
 Description: "Example Document for reporting Carbapenemase-producing Enterobacteriaceae"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:54013a2d-6012-443f-9a90-6331adb23aab"
 * type = #document

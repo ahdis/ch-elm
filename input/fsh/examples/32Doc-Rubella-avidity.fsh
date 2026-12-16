@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "32Doc - Rubella avidity"
 Description: "Example Document for reporting a rubella avidity"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:3401332d-6012-443f-9690-6331adb23aab"
 * type = #document

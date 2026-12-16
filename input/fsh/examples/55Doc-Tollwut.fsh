@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "55Doc - Tollwut"
 Description: "Example Document for Rabies-virus"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:f7c2ac91-ce6f-47d4-bc1d-6f4f50527135"
 * type = #document

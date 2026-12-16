@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "17Doc - Neisseria meningitidis – microscopic finding"
 Description: "Example Document for a microscopic observation of Neisseria meningitidis by primary lab"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:ac01252d-6012-443f-9690-9291adb23433"
 * type = #document

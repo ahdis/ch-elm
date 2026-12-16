@@ -1,8 +1,4 @@
-Instance: 2Doc-ChlamydiaTrachomatis-Vct
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "2Doc - Chlamydia Trachomatis (VCT)"
-Description: "Example for a CH ELM Document: Laboratory Report collection material in addition to the leading LOINC code and Patient with Patient VCT code"
+RuleSet: 2Doc-ChlamydiaTrachomatis-Vct-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:a3d2d16d-27dd-4cd4-aa13-8e916c8b7840"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report collection materi
 * insert Entry(PR-Orderer-Practice)
 * insert Entry(Pract-Orderer-Practice)
 * insert Entry(Org-Practice)
+
+Instance: 2Doc-ChlamydiaTrachomatis-Vct
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 2Doc-ChlamydiaTrachomatis-Vct-Content
+
+Instance: 2Doc-ChlamydiaTrachomatis-Vct-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "2Doc - Chlamydia Trachomatis (VCT)"
+Description: "Example for a CH ELM Document: Laboratory Report collection material in addition to the leading LOINC code and Patient with Patient VCT code"
+* id = "2Doc-ChlamydiaTrachomatis-Vct"
+* insert TestData
+* insert 2Doc-ChlamydiaTrachomatis-Vct-Content
 
 Alias: $2Doc-ChlamydiaTrachomatis-Vct-Comp = urn:uuid:7d9126ab-df2c-47ce-93f8-4ca4f4353b39
 Instance: 2Doc-ChlamydiaTrachomatis-Vct-Comp

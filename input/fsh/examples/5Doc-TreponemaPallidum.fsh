@@ -1,8 +1,4 @@
-Instance: 5Doc-TreponemaPallidum
-InstanceOf: ChElmDocumentStrict
-Usage: #example
-Title: "5Doc - Treponema pallidum"
-Description: "Example for a CH ELM Document: Laboratory Report (SNOMED CT as leading code)"
+RuleSet: 5Doc-TreponemaPallidum-Content
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901332d-6012-443f-9690-9291adb234fe"
 * type = #document
@@ -17,6 +13,20 @@ Description: "Example for a CH ELM Document: Laboratory Report (SNOMED CT as lea
 * insert Entry(1PR-KsAbc)
 * insert Entry(1Pract-KsAbc)
 * insert Entry(1Org-KsAbc)
+
+Instance: 5Doc-TreponemaPallidum
+InstanceOf: ChElmDocumentStrict
+Usage: #inline
+* insert 5Doc-TreponemaPallidum-Content
+
+Instance: 5Doc-TreponemaPallidum-Standalone
+InstanceOf: ChElmDocumentStrict
+Usage: #example
+Title: "5Doc - Treponema pallidum"
+Description: "Example for a CH ELM Document: Laboratory Report (SNOMED CT as leading code)"
+* id = "5Doc-TreponemaPallidum"
+* insert TestData
+* insert 5Doc-TreponemaPallidum-Content
 
 Alias: $5Comp-TreponemaPallidum = urn:uuid:379a46c4-7bf7-4c00-ab65-bd262ec47c48
 Instance: 5Comp-TreponemaPallidum
@@ -91,6 +101,7 @@ InstanceOf: PublishDocumentReferenceStrict
 Usage: #example
 Title: "Publish 5Doc-TreponemaPallidum"
 Description: "Reporting Treponema pallidum"
+* insert TestDataLabel
 * contained = 5Doc-TreponemaPallidum
 * status = #current
 * identifier[0].system = "urn:ietf:rfc:3986"

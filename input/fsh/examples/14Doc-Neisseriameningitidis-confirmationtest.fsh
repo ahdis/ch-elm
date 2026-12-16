@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "14Doc - Neisseria meningitidis - confirmation test"
 Description: "Example Document for a confirmation test of Neisseria meningitidis by secondary lab (reference laboratory)"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:1901252d-6012-443f-9690-9291adb234fe"
 * type = #document

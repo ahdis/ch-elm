@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "57Doc - West Nile"
 Description: "Example Document for West-Nile-Fever-virus using an organism-specification code"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:e9b582c0-2fc7-4ee3-85da-33b071a6c4c4"
 * type = #document

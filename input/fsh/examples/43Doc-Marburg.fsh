@@ -3,6 +3,7 @@ InstanceOf: ChElmDocumentStrict
 Usage: #example
 Title: "43Doc - Marburg"
 Description: "Example Document for Marburg virus"
+* insert TestData
 * identifier.system = "urn:ietf:rfc:3986"
 * identifier.value = "urn:uuid:533e8f16-bdff-4e80-9360-415c0eaf3065"
 * type = #document
