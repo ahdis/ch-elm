@@ -20,5 +20,5 @@ Title: "1Pract - Giacometti"
 Description: "Example for a CH ELM Practitioner: Orderer where only the name, plz and city is known"
 * insert Pract-Orderer-FamilyName
 * name.given.extension[dataabsentreason].valueCode = #unknown
-* address.postalCode = "3000"
+* address.postalCode = "3011"
 * address.city = "Bern"

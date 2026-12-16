@@ -11,7 +11,7 @@ Description: "Example for a CH ELM Patient (only with initials)"
 * name.given = "D"
 * birthDate = "1960-08-22"
 * address[home].use = #home
-* address[home].postalCode = "3000"
+* address[home].postalCode = "3011"
 * address[home].city = "Bern"
 * address[home].state = "BE"
 * address[home].country = "CH"

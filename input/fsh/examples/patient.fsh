@@ -2,7 +2,7 @@ RuleSet: Pat-006-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561111111113"
 * gender = #male
-* address[home].postalCode = "3000"
+* address[home].postalCode = "3011"
 * address[home].city = "Bern"
 * address[home].state = "BE"
 
@@ -17,9 +17,9 @@ Description: "Example for a CH ELM Patient - full name (and full address)"
 * name.given = "Ernst Karl"
 * birthDate = "1966-08-22"
 * address[home].use = #home
-* address[home].line = "Tannenstrasse 10a"
-* address[home].line.extension[streetName].valueString = "Tannenstrasse"
-* address[home].line.extension[houseNumber].valueString = "10a"
+* address[home].line = "Bahnhofplatz 10"
+* address[home].line.extension[streetName].valueString = "Bahnhofplatz"
+* address[home].line.extension[houseNumber].valueString = "10"
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -52,7 +52,7 @@ Description: "Example for a CH ELM Patient with VCT Code"
 * name.given.extension[dataabsentreason].valueCode = #unknown
 * birthDate = "1966-08-22"
 * address[home].use = #home
-* address[home].postalCode = "3000"
+* address[home].postalCode = "3011"
 * address[home].city = "Bern"
 * address[home].state = "BE"
 * address[home].country = "CH"
@@ -71,7 +71,7 @@ Description: "Example for a CH ELM Patient with VCT Code (Deprecated)"
 * name.given.extension[dataabsentreason].valueCode = #masked
 * birthDate = "1966-08-22"
 * address[home].use = #home
-* address[home].postalCode = "3000"
+* address[home].postalCode = "3011"
 * address[home].city = "Bern"
 * address[home].state = "BE"
 * address[home].country = "CH"
@@ -113,9 +113,9 @@ RuleSet: Pat-002-Person
 * identifier.system = "urn:oid:2.16.756.5.32"
 * identifier.value = "7567777777779"
 * gender = #female
-* address.postalCode = "4552"
-* address.city = "Derendingen"
-* address.state = "SO"
+* address.postalCode = "4051"
+* address.city = "Basel"
+* address.state = "BS"
 
 Alias: $Pat-002 = urn:uuid:5d0a2124-112e-4be1-821a-f3b1b7c0af00
 Instance: Pat-002
@@ -135,8 +135,8 @@ RuleSet: Pat-Default-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7561234567897"
 * gender = #male
-* address[home].postalCode = "1227"
-* address[home].city = "Carouge"
+* address[home].postalCode = "1201"
+* address[home].city = "Genève"
 * address[home].state = "GE"
 
 RuleSet: Pat-Default-Name
@@ -145,12 +145,12 @@ RuleSet: Pat-Default-Name
 
 RuleSet: Pat-Default-Telecom
 * telecom.system = #phone
-* telecom.value = "+41 76 222 55 22"
+* telecom.value = "+41 78 999 00 01"
 
 RuleSet: Pat-Default-Street
-* address[home].line = "Rue de la république 10"
-* address[home].line.extension[streetName].valueString = "Rue de la république"
-* address[home].line.extension[houseNumber].valueString = "10"
+* address[home].line = "Place de Cornavin 7"
+* address[home].line.extension[streetName].valueString = "Place de Cornavin"
+* address[home].line.extension[houseNumber].valueString = "7"
 
 Alias: $Pat-003 = urn:uuid:77978acf-7563-4875-9b7c-4efcebf6111e
 Instance: Pat-003
@@ -231,8 +231,8 @@ RuleSet: Pat-HIV-H5-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7568888888880"
 * gender = #female
-* address[home].postalCode = "1227"
-* address[home].city = "Carouge"
+* address[home].postalCode = "1201"
+* address[home].city = "Genève"
 * address[home].state = "GE"
 
 Alias: $Pat-HIV-H5 = urn:uuid:6e895489-3d83-42f1-98a4-b67ac2588aee
@@ -289,7 +289,7 @@ RuleSet: Pat-B-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7565555555557"
 * gender = #female
-* address[home].postalCode = "3000"
+* address[home].postalCode = "3011"
 * address[home].city = "Bern"
 * address[home].state = "BE"
 
@@ -302,7 +302,7 @@ Usage: #inline
 * name.given = "Monika"
 * birthDate = "1960-08-22"
 * address[home].use = #home
-* address[home].line = "Bahnhofstrasse 27"
+* address[home].line = "Bahnhofplatz 10"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
@@ -322,9 +322,9 @@ RuleSet: Pat-C-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7563333333335"
 * gender = #female
-* address[home].postalCode = "4552"
-* address[home].city = "Derendingen"
-* address[home].state = "SO"
+* address[home].postalCode = "4051"
+* address[home].city = "Basel"
+* address[home].state = "BS"
 
 Alias: $Pat-C-Initials = urn:uuid:c087e573-4b0e-4d07-a51a-6cd1280fc1c5
 Instance: Pat-C-Initials
@@ -347,7 +347,7 @@ Usage: #inline
 * name.given = "Frida"
 * birthDate = "1985-10-17"
 * address[home].use = #home
-* address[home].line = "Bahnhofstrasse 27"
+* address[home].line = "Centralbahnstrasse 10"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 * address[home].country = "CH"
 
@@ -371,9 +371,9 @@ RuleSet: Pat-VCT-B-Person
 * gender = #female
 * birthDate = "1985-10-17"
 * address[home].use = #home
-* address[home].city = "Derendingen"
-* address[home].state = "SO"
-* address[home].postalCode = "4552"
+* address[home].city = "Basel"
+* address[home].state = "BS"
+* address[home].postalCode = "4051"
 * address[home].country = "CH"
 * address[home].country.extension[countrycode].valueCoding = urn:iso:std:iso:3166#CH
 
@@ -392,7 +392,7 @@ RuleSet: Pat-F-Person
 * identifier[AHVN13].system = "urn:oid:2.16.756.5.32"
 * identifier[AHVN13].value = "7564444444446"
 * gender = #female
-* address[home].postalCode = "8000"
+* address[home].postalCode = "8001"
 * address[home].city = "Zürich"
 
 Alias: $Pat-F-UnknownGivenName = urn:uuid:f3292538-08ec-4851-9bc5-f1fa0f5d584c
@@ -440,10 +440,10 @@ RuleSet: Pat-CPE-Content
 * name.given = "Vostarel"
 * gender = #female
 * telecom.system = #phone
-* telecom.value = "077000000"
-* address[home].line = "Staginabet 2"
-* address[home].line.extension[streetName].valueString = "Staginabet"
-* address[home].line.extension[houseNumber].valueString = "2"
-* address[home].postalCode = "1227"
-* address[home].city = "Carouge"
+* telecom.value = "+41 78 999 00 02"
+* address[home].line = "Place de Cornavin 7"
+* address[home].line.extension[streetName].valueString = "Place de Cornavin"
+* address[home].line.extension[houseNumber].valueString = "7"
+* address[home].postalCode = "1201"
+* address[home].city = "Genève"
 * address[home].state = "GE"
