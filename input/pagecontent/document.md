@@ -120,6 +120,8 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
 
 ### Example FHIR documents
 
+The examples use test data. Identifiers, phone numbers and e-mail addresses are test values, and the addresses are those of public buildings.
+
 #### Default scenario
 
 ##### Examples of basic FHIR documents (no additional codes for organism or specimen)
