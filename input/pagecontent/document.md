@@ -380,7 +380,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>33685-9</td>
             <td>
                 <a href="Bundle-46Doc-Yersinia-pestis.json.html">JSON</a>, 
-                <a href="Bundle-46Doc-Yersinia-pestis.json.html">XML</a>
+                <a href="Bundle-46Doc-Yersinia-pestis.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -389,7 +389,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>20489-1</td>
             <td>
                 <a href="Bundle-19Doc-S-pneumoniae.json.html">JSON</a>, 
-                <a href="Bundle-19Doc-S-pneumoniae.json.html">XML</a>
+                <a href="Bundle-19Doc-S-pneumoniae.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -416,7 +416,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>20458-6</td>
             <td>
                 <a href="Bundle-29Doc-Rubella.json.html">JSON</a>, 
-                <a href="Bundle-29Doc-Rubella.json.html">XML</a>
+                <a href="Bundle-29Doc-Rubella.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -425,7 +425,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>52986-7</td>
             <td>
                 <a href="Bundle-32Doc-Rubella-avidity.json.html">JSON</a>, 
-                <a href="Bundle-32Doc-Rubella-avidity.json.html">XML</a>
+                <a href="Bundle-32Doc-Rubella-avidity.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -443,7 +443,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>41458-1</td>
             <td>
                 <a href="Bundle-45Doc-Sars-CoV.json.html">JSON</a>, 
-                <a href="Bundle-45Doc-Sars-CoV.json.html">XML</a>
+                <a href="Bundle-45Doc-Sars-CoV.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -452,7 +452,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>41856-6</td>
             <td>
                 <a href="Bundle-47Doc-Variola.json.html">JSON</a>, 
-                <a href="Bundle-47Doc-Variola.json.html">XML</a>
+                <a href="Bundle-47Doc-Variola.xml.html">XML</a>
             </td>
         </tr>
         <tr>
@@ -549,6 +549,15 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
                 <a href="Bundle-49Doc-HIV.xml.html">XML</a>
             </td>
         </tr>
+        <tr>
+            <td>CPE - negative result</td>
+            <td>Carbapenemase-producing Enterobacterales</td>
+            <td>51281000087103</td>
+            <td>
+                <a href="Bundle-74Doc-CPE-Negative-Enterobacterales.json.html">JSON</a>,
+                <a href="Bundle-74Doc-CPE-Negative-Enterobacterales.xml.html">XML</a>
+            </td>
+        </tr>
     </tbody>
 </table>
 
@@ -573,7 +582,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
         <tr>
             <td>Hanta fever</td>
             <td>Hantavirus RNA [Presence] in Blood by NAA with probe detection</td>
-            <td>18725-2</td>
+            <td>86520-4</td>
             <td>
                 <a href="Bundle-52Doc-Hantavirus.json.html">JSON</a>, 
                 <a href="Bundle-52Doc-Hantavirus.xml.html">XML</a>
@@ -893,7 +902,7 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
            <tr>
             <th>Disease</th>
             <th>observation.code display</th>
-            <th>LOINC observation.code<br />(leading code)</th>
+            <th>LOINC / SNOMED CT observation.code<br />(leading code)</th>
             <th>FHIR Document</th>
         </tr>
     </thead>
@@ -932,6 +941,15 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
             <td>
                 <a href="Bundle-70Doc-CPE-Genotyping-TwoComponentsFreetext.json.html">JSON</a>,
                 <a href="Bundle-70Doc-CPE-Genotyping-TwoComponentsFreetext.xml.html">XML</a>
+            </td>
+        </tr>
+        <tr>
+            <td>CPE - Enterobacterales</td>
+            <td>Carbapenemase-producing Enterobacterales</td>
+            <td>51281000087103</td>
+            <td>
+                <a href="Bundle-73Doc-CPE-Genotyping-Enterobacterales.json.html">JSON</a>,
+                <a href="Bundle-73Doc-CPE-Genotyping-Enterobacterales.xml.html">XML</a>
             </td>
         </tr>
     </tbody>
@@ -1019,8 +1037,8 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
     <tbody>
         <tr>
             <td>Chlamydiosis - patient missing given name</td>
-            <td>Chlamydia trachomatis [Presence] in Specimen by Organism specific culture</td>
-            <td>6349-5</td>
+            <td>Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe</td>
+            <td>16600-9</td>
             <td>
                 <a href="Bundle-ChlamydiaPatientMissingNameGiven.json.html">JSON</a>, 
                 <a href="Bundle-ChlamydiaPatientMissingNameGiven.xml.html">XML</a>
@@ -1028,8 +1046,8 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
         </tr>
         <tr>
             <td>Chlamydiosis - patient missing birthdate</td>
-            <td>Chlamydia trachomatis [Presence] in Specimen by Organism specific culture</td>
-            <td>6349-5</td>
+            <td>Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe</td>
+            <td>16600-9</td>
             <td>
                 <a href="Bundle-ChlamydiaPatientMissingBirthdate.json.html">JSON</a>, 
                 <a href="Bundle-ChlamydiaPatientMissingBirthdate.xml.html">XML</a>
@@ -1037,8 +1055,8 @@ See the examples in chapter 2.2 to learn how to use the resource profiles for di
         </tr>
         <tr>
             <td>Chlamydiosis - patient with partial birthdate</td>
-            <td>Chlamydia trachomatis [Presence] in Specimen by Organism specific culture</td>
-            <td>6349-5</td>
+            <td>Chlamydia trachomatis rRNA [Presence] in Genital specimen by Probe</td>
+            <td>16600-9</td>
             <td>
                 <a href="Bundle-ChlamydiaPatientPartialBirthdate.json.html">JSON</a>, 
                 <a href="Bundle-ChlamydiaPatientPartialBirthdate.xml.html">XML</a>

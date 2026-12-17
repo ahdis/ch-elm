@@ -10,7 +10,7 @@ Depending on the organism (leading code), the requirement for how the patient’
 * **Full Name**
    * Organism: SARS-CoV-2, Legionella spp., etc.
    * see Profile [CH ELM Patient](StructureDefinition-ch-elm-patient.html) 
-   * [Example](Patient-Pat-006.json.html): Ernst Karl Tanner (Patient.name.family = Tanner, Patient.name.given = Ernst, Karl, Patient.address)
+   * [Example](Patient-Pat-006.json.html): Ernst Karl Tanner (Patient.name.family = Tanner, Patient.name.given = Ernst Karl, Patient.address)
 * **Initials**
    * Organism: Organism: Neisseria gonorrhoeae, Chlamydia trachomatis, etc
    * see Profile [CH ELM Patient Initials](StructureDefinition-ChElmPatientInitials.html) 
