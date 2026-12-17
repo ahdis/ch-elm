@@ -3,6 +3,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 ### 1.16.1 2026/xx/xx
 
 * [#250](https://github.com/ahdis/ch-elm/issues/250) guidance: SARS-CoV-2 is an example for initials instead of full name
+* IG template pinned to the published version ch.fhir.ig.template#0.7.1 instead of `current`
 
 ### 1.16.0 2026/11/30
 
