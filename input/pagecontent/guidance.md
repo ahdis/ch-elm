@@ -8,11 +8,11 @@ The reporting obligation is the key systemic element for the surveillance of com
 ### Personal Data (Patient)
 Depending on the organism (leading code), the requirement for how the patient’s personal data, such as name or address, (e.g. Ernst Karl Tanner, Tannenstrasse 10a, 3000 Bern) is reported varies. There are different [patient schemas](CodeSystem-ch-elm-foph-patient-name-representation.html) to be used:
 * **Full Name**
-   * Organism: SARS-CoV-2, Legionella spp., etc.
+   * Organism: Measles virus, Legionella spp., etc.
    * see Profile [CH ELM Patient](StructureDefinition-ch-elm-patient.html) 
    * [Example](Patient-Pat-006.json.html): Ernst Karl Tanner (Patient.name.family = Tanner, Patient.name.given = Ernst, Karl, Patient.address)
 * **Initials**
-   * Organism: Organism: Neisseria gonorrhoeae, Chlamydia trachomatis, etc
+   * Organism: SARS-CoV-2, Neisseria gonorrhoeae, Chlamydia trachomatis, etc.
    * see Profile [CH ELM Patient Initials](StructureDefinition-ChElmPatientInitials.html) 
    * [Example](Patient-Pat-005.json.html): ET (Patient.name.family = T, Patient.name.given = E, no telecom and no street address)
 * **VCT Code**
