@@ -41,11 +41,11 @@ InstanceOf: ChElmObservationResultsLaboratory
 Usage: #inline
 * status = #final
 * category[laboratory] = $observation-category#laboratory "Laboratory"
-* code = $loinc#31828-7
+* code = $loinc#97920-3
 * subject = Reference($Pat-B-Initials)
 * effectiveDateTime = "2024-08-12T09:15:00+02:00"
 * performer = Reference($Org-Lab)
-* valueCodeableConcept = $sct#91508008
+* dataAbsentReason = $data-absent-reason-cs#not-applicable
 * interpretation = $v3-ObservationInterpretation#POS "Positive"
 * specimen = Reference($25Doc-Tick-borne-encephalitis-Spec)
 
@@ -64,7 +64,7 @@ Usage: #inline
 * identifier.value = "50002755"
 * status = #completed
 * intent = #order
-* code = $loinc#31828-7
+* code = $loinc#97920-3
 * subject = Reference($Pat-B-Initials)
 * requester = Reference($PR-Orderer)
 * specimen = Reference($25Doc-Tick-borne-encephalitis-Spec)
