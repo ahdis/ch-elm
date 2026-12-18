@@ -1,6 +1,9 @@
 All significant changes to this FHIR implementation guide will be documented on this page.   
 
-### 1.17.0 2026/xx/xx
+### 1.17.0 2026/12/18
+
+* dependencies updated to the versions published on 2026-12-18: CH Core 7.0.0, CH Term 3.5.x, CH LAB-Report 2.0.1, CH IPS 2.0.1, IPS 2.0.1, so that the IG only uses one version of CH Core
+* STU Note box removed from the home page, its text stays
 
 * [#243](https://github.com/ahdis/ch-elm/issues/243) examples converted from XML and JSON to FSH for maintainability and reusability, fullUrls and references in all example documents as urn:uuid. Data fixes in the examples: each example document has its own identifier, swapped family and given names are corrected, Monika Delemat is female and Antoine Dupont male, SanLab Fribourg (14Doc) has its own BER, 72Doc uses Kantonsspital ABC, 10Doc and 13Doc use Frida Hildetter as patient, and persons and organizations that appear in several examples have the same data in all of them
 * IG template pinned to the published version ch.fhir.ig.template#0.7.1 instead of `current`
