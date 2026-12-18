@@ -4,9 +4,13 @@ A report is created as a specialized Clinical Document based on the HL7® FHIR®
 
 The expected content of the FHIR document, based on the ordinance of the Federal Office of Public Health ([DE](https://www.fedlex.admin.ch/eli/cc/2015/892/de), [FR](https://www.fedlex.admin.ch/eli/cc/2015/892/fr), [IT](https://www.fedlex.admin.ch/eli/cc/2015/892/it)), is defined in the [logical model](StructureDefinition-LaboratoryReport.html). A [mapping](StructureDefinition-LaboratoryReport-mappings.html) shows how to access the data from the FHIR document. In addition, further documentation for specific topics can be found on the [guidance](guidance.html) page and the [use cases](usecase.html) describe the different scenarios with respective examples for specific organisms.
 
+<div markdown="1" class="stu-note">
+
 The specification herewith documented is work in progress. No liability can be inferred from the use or misuse of this specification, or its consequences.
 
 [Changelog](changelog.html) with significant changes, open and closed issues.
+
+</div>
 
 **Download**: You can download this implementation guide in [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
 
